@@ -1,0 +1,1017 @@
+{
+  "sender_id": "sap",
+  "receiver_id": "dhl",
+  "generated_at": "2026-06-20T15:46:48.088990+00:00",
+  "provider": "mock",
+  "model": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+  "sender_source_pdf": "01_sap_business_ai_jx_202403.pdf",
+  "receiver_source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+  "evidence_packs": [
+    {
+      "pack_id": "pack_0001",
+      "title": "Offerings for Challenges",
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "score": 25.95
+    },
+    {
+      "pack_id": "pack_0002",
+      "title": "Offerings for Operations",
+      "receiver_categories": [
+        "operations"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00011",
+        "evidence_00039"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_terms": [
+        "income",
+        "other",
+        "operations",
+        "normal",
+        "million",
+        "freight",
+        "year",
+        "working",
+        "warehouses",
+        "vehicle",
+        "transport",
+        "supply",
+        "statement",
+        "sorting",
+        "solutions",
+        "services"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "score": 23.95
+    },
+    {
+      "pack_id": "pack_0003",
+      "title": "Use Cases for Challenges",
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "use_cases"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00003",
+        "evidence_00001"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "transportation",
+        "services",
+        "save",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "receipt",
+        "provides",
+        "products",
+        "processing",
+        "predictive",
+        "ordering",
+        "note",
+        "management",
+        "intelligent",
+        "highly"
+      ],
+      "score": 23.7
+    },
+    {
+      "pack_id": "pack_0004",
+      "title": "Use Cases for Operations",
+      "receiver_categories": [
+        "operations"
+      ],
+      "sender_categories": [
+        "use_cases"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00011",
+        "evidence_00039"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00003",
+        "evidence_00001"
+      ],
+      "receiver_terms": [
+        "income",
+        "other",
+        "operations",
+        "normal",
+        "million",
+        "freight",
+        "year",
+        "working",
+        "warehouses",
+        "vehicle",
+        "transport",
+        "supply",
+        "statement",
+        "sorting",
+        "solutions",
+        "services"
+      ],
+      "sender_terms": [
+        "transportation",
+        "services",
+        "save",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "receipt",
+        "provides",
+        "products",
+        "processing",
+        "predictive",
+        "ordering",
+        "note",
+        "management",
+        "intelligent",
+        "highly"
+      ],
+      "score": 23.45
+    },
+    {
+      "pack_id": "pack_0005",
+      "title": "Value Propositions for Challenges",
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "value_propositions"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00002",
+        "evidence_00026"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "only",
+        "value",
+        "unlock",
+        "three",
+        "stated",
+        "state",
+        "sources",
+        "source",
+        "shown",
+        "seeing",
+        "revenue",
+        "responsible",
+        "respondents",
+        "reliable",
+        "relevant",
+        "performance"
+      ],
+      "score": 23.2
+    },
+    {
+      "pack_id": "pack_0006",
+      "title": "Technologies for Challenges",
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "technologies"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00004",
+        "evidence_00005"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "provide",
+        "natural",
+        "language",
+        "analytics",
+        "trusted",
+        "services",
+        "ready",
+        "questions",
+        "queries",
+        "partner",
+        "integration",
+        "generative",
+        "enterprise",
+        "data",
+        "compliant",
+        "cloud"
+      ],
+      "score": 22.2
+    },
+    {
+      "pack_id": "pack_0007",
+      "title": "Offerings for Strategy Initiatives",
+      "receiver_categories": [
+        "strategy_initiatives"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00008",
+        "evidence_00015"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_terms": [
+        "strategy",
+        "initiatives",
+        "divisions",
+        "solutions",
+        "increase",
+        "growth",
+        "focus",
+        "efficiency",
+        "digitalization",
+        "digital",
+        "years",
+        "world",
+        "volatile",
+        "upgrade",
+        "unusual",
+        "things"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "score": 22.2
+    },
+    {
+      "pack_id": "pack_0008",
+      "title": "Technologies for Operations",
+      "receiver_categories": [
+        "operations"
+      ],
+      "sender_categories": [
+        "technologies"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00011",
+        "evidence_00039"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00004",
+        "evidence_00005"
+      ],
+      "receiver_terms": [
+        "income",
+        "other",
+        "operations",
+        "normal",
+        "million",
+        "freight",
+        "year",
+        "working",
+        "warehouses",
+        "vehicle",
+        "transport",
+        "supply",
+        "statement",
+        "sorting",
+        "solutions",
+        "services"
+      ],
+      "sender_terms": [
+        "provide",
+        "natural",
+        "language",
+        "analytics",
+        "trusted",
+        "services",
+        "ready",
+        "questions",
+        "queries",
+        "partner",
+        "integration",
+        "generative",
+        "enterprise",
+        "data",
+        "compliant",
+        "cloud"
+      ],
+      "score": 21.95
+    },
+    {
+      "pack_id": "pack_0009",
+      "title": "Offerings for Technologies",
+      "receiver_categories": [
+        "technologies"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00009",
+        "evidence_00025"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_terms": [
+        "data",
+        "security",
+        "information",
+        "cybersecurity",
+        "systems",
+        "strategy",
+        "personal",
+        "including",
+        "ensure",
+        "actions",
+        "without",
+        "sustainability",
+        "supported",
+        "suppliers",
+        "strict",
+        "store"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "score": 21.7
+    },
+    {
+      "pack_id": "pack_0010",
+      "title": "Technologies for Technologies",
+      "receiver_categories": [
+        "technologies"
+      ],
+      "sender_categories": [
+        "technologies"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00009",
+        "evidence_00025"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00004",
+        "evidence_00005"
+      ],
+      "receiver_terms": [
+        "data",
+        "security",
+        "information",
+        "cybersecurity",
+        "systems",
+        "strategy",
+        "personal",
+        "including",
+        "ensure",
+        "actions",
+        "without",
+        "sustainability",
+        "supported",
+        "suppliers",
+        "strict",
+        "store"
+      ],
+      "sender_terms": [
+        "provide",
+        "natural",
+        "language",
+        "analytics",
+        "trusted",
+        "services",
+        "ready",
+        "questions",
+        "queries",
+        "partner",
+        "integration",
+        "generative",
+        "enterprise",
+        "data",
+        "compliant",
+        "cloud"
+      ],
+      "score": 21.45
+    }
+  ],
+  "opportunity_topics": [
+    {
+      "topic_id": "topic_01_offerings-for-challenges",
+      "rank": 1,
+      "selected_for_article": true,
+      "title": "Offerings for Challenges",
+      "receiver_problem": "The contract logistics market is expected to continue its growth in 2025. The main drivers include the ongoing complexity of supply chains, the expansion of omnichannel e-commerce, and the need for flexible and agile logistics solutions. In volatile economic times, companies increase their outsourcing of logistics processes in order to reduce costs and improve efficiency. Inflation, the general economic situation and labor shortages present challenges and opportunities in equal measure for the contract logistics...",
+      "sender_capability": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+      "business_impact": "Potential to improve receiver operations by applying sender capabilities to the cited business context.",
+      "why_now": "The receiver evidence indicates current operational, strategic, or market pressure.",
+      "article_angle": "How sap can support dhl with Offerings for Challenges.",
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "sender_logo",
+          "reason": "Curated sender visual asset for this opportunity."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "receiver_logo",
+          "reason": "Curated receiver visual asset for this opportunity."
+        }
+      ],
+      "score": {
+        "total": 25.95,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 4.0,
+        "asset_support": 2.0,
+        "rationale": "Mock score based on deterministic evidence-pack ranking."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0001"
+    },
+    {
+      "topic_id": "topic_02_offerings-for-operations",
+      "rank": 2,
+      "selected_for_article": true,
+      "title": "Offerings for Operations",
+      "receiver_problem": "DHL Group's normal business operations consist of the provision of logistics services comprising express delivery, freight transport, supply chain management, e-commerce solutions and letter and parcel dispatch in Germany. All income relating to normal business operations is recognized as revenue in the income statement. All other income is reported as other operating income. The net asset base as of the reporting date rose by €2,150 million to €44,051 million. Intangible assets and property, plant and equipment...",
+      "sender_capability": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+      "business_impact": "Potential to improve receiver operations by applying sender capabilities to the cited business context.",
+      "why_now": "The receiver evidence indicates current operational, strategic, or market pressure.",
+      "article_angle": "How sap can support dhl with Offerings for Operations.",
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00011",
+        "evidence_00039"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "sender_logo",
+          "reason": "Curated sender visual asset for this opportunity."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "receiver_logo",
+          "reason": "Curated receiver visual asset for this opportunity."
+        }
+      ],
+      "score": {
+        "total": 23.95,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 4.0,
+        "asset_support": 2.0,
+        "rationale": "Mock score based on deterministic evidence-pack ranking."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0002"
+    },
+    {
+      "topic_id": "topic_03_use-cases-for-challenges",
+      "rank": 3,
+      "selected_for_article": true,
+      "title": "Use Cases for Challenges",
+      "receiver_problem": "The contract logistics market is expected to continue its growth in 2025. The main drivers include the ongoing complexity of supply chains, the expansion of omnichannel e-commerce, and the need for flexible and agile logistics solutions. In volatile economic times, companies increase their outsourcing of logistics processes in order to reduce costs and improve efficiency. Inflation, the general economic situation and labor shortages present challenges and opportunities in equal measure for the contract logistics...",
+      "sender_capability": "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+      "business_impact": "Potential to improve receiver operations by applying sender capabilities to the cited business context.",
+      "why_now": "The receiver evidence indicates current operational, strategic, or market pressure.",
+      "article_angle": "How sap can support dhl with Use Cases for Challenges.",
+      "sender_evidence_ids": [
+        "evidence_00003",
+        "evidence_00001"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "sender_logo",
+          "reason": "Curated sender visual asset for this opportunity."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "receiver_logo",
+          "reason": "Curated receiver visual asset for this opportunity."
+        }
+      ],
+      "score": {
+        "total": 23.7,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 4.0,
+        "asset_support": 2.0,
+        "rationale": "Mock score based on deterministic evidence-pack ranking."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0003"
+    },
+    {
+      "topic_id": "topic_04_use-cases-for-operations",
+      "rank": 4,
+      "selected_for_article": true,
+      "title": "Use Cases for Operations",
+      "receiver_problem": "DHL Group's normal business operations consist of the provision of logistics services comprising express delivery, freight transport, supply chain management, e-commerce solutions and letter and parcel dispatch in Germany. All income relating to normal business operations is recognized as revenue in the income statement. All other income is reported as other operating income. The net asset base as of the reporting date rose by €2,150 million to €44,051 million. Intangible assets and property, plant and equipment...",
+      "sender_capability": "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+      "business_impact": "Potential to improve receiver operations by applying sender capabilities to the cited business context.",
+      "why_now": "The receiver evidence indicates current operational, strategic, or market pressure.",
+      "article_angle": "How sap can support dhl with Use Cases for Operations.",
+      "sender_evidence_ids": [
+        "evidence_00003",
+        "evidence_00001"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00011",
+        "evidence_00039"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "sender_logo",
+          "reason": "Curated sender visual asset for this opportunity."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "receiver_logo",
+          "reason": "Curated receiver visual asset for this opportunity."
+        }
+      ],
+      "score": {
+        "total": 23.45,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 4.0,
+        "asset_support": 2.0,
+        "rationale": "Mock score based on deterministic evidence-pack ranking."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0004"
+    },
+    {
+      "topic_id": "topic_05_value-propositions-for-challenges",
+      "rank": 5,
+      "selected_for_article": true,
+      "title": "Value Propositions for Challenges",
+      "receiver_problem": "The contract logistics market is expected to continue its growth in 2025. The main drivers include the ongoing complexity of supply chains, the expansion of omnichannel e-commerce, and the need for flexible and agile logistics solutions. In volatile economic times, companies increase their outsourcing of logistics processes in order to reduce costs and improve efficiency. Inflation, the general economic situation and labor shortages present challenges and opportunities in equal measure for the contract logistics...",
+      "sender_capability": "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance 1 Source: McKinsey, State of AI in 2023, 1,684 participants globally. Answers shown above only respondents who stated seeing increase in revenue or decrease in costs",
+      "business_impact": "Potential to improve receiver operations by applying sender capabilities to the cited business context.",
+      "why_now": "The receiver evidence indicates current operational, strategic, or market pressure.",
+      "article_angle": "How sap can support dhl with Value Propositions for Challenges.",
+      "sender_evidence_ids": [
+        "evidence_00002",
+        "evidence_00026"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "sender_logo",
+          "reason": "Curated sender visual asset for this opportunity."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "receiver_logo",
+          "reason": "Curated receiver visual asset for this opportunity."
+        }
+      ],
+      "score": {
+        "total": 23.2,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 4.0,
+        "asset_support": 2.0,
+        "rationale": "Mock score based on deterministic evidence-pack ranking."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0005"
+    },
+    {
+      "topic_id": "topic_06_technologies-for-challenges",
+      "rank": 6,
+      "selected_for_article": false,
+      "title": "Technologies for Challenges",
+      "receiver_problem": "The contract logistics market is expected to continue its growth in 2025. The main drivers include the ongoing complexity of supply chains, the expansion of omnichannel e-commerce, and the need for flexible and agile logistics solutions. In volatile economic times, companies increase their outsourcing of logistics processes in order to reduce costs and improve efficiency. Inflation, the general economic situation and labor shortages present challenges and opportunities in equal measure for the contract logistics...",
+      "sender_capability": "Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data.",
+      "business_impact": "Potential to improve receiver operations by applying sender capabilities to the cited business context.",
+      "why_now": "The receiver evidence indicates current operational, strategic, or market pressure.",
+      "article_angle": "How sap can support dhl with Technologies for Challenges.",
+      "sender_evidence_ids": [
+        "evidence_00004",
+        "evidence_00005"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "sender_logo",
+          "reason": "Curated sender visual asset for this opportunity."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "receiver_logo",
+          "reason": "Curated receiver visual asset for this opportunity."
+        }
+      ],
+      "score": {
+        "total": 22.2,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 4.0,
+        "asset_support": 2.0,
+        "rationale": "Mock score based on deterministic evidence-pack ranking."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0006"
+    },
+    {
+      "topic_id": "topic_07_offerings-for-strategy-initiatives",
+      "rank": 7,
+      "selected_for_article": false,
+      "title": "Offerings for Strategy Initiatives",
+      "receiver_problem": "To accelerate growth at Group level and better capitalize on the strengths of each division, we are launching joint initiatives as part of Strategy 2030 to expand into new markets and industry sectors, reinforcing our focus on e-commerce and seizing growth opportunities linked to digitalization. At the end of 2019, we announced the 'Strategy 2025: Delivering Excellence in a Digital World' to the public. With its focus on profitable core business in all divisions, the strategy has helped us over the past five years...",
+      "sender_capability": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+      "business_impact": "Potential to improve receiver operations by applying sender capabilities to the cited business context.",
+      "why_now": "The receiver evidence indicates current operational, strategic, or market pressure.",
+      "article_angle": "How sap can support dhl with Offerings for Strategy Initiatives.",
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00008",
+        "evidence_00015"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "sender_logo",
+          "reason": "Curated sender visual asset for this opportunity."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "receiver_logo",
+          "reason": "Curated receiver visual asset for this opportunity."
+        }
+      ],
+      "score": {
+        "total": 22.2,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 4.0,
+        "asset_support": 2.0,
+        "rationale": "Mock score based on deterministic evidence-pack ranking."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0007"
+    },
+    {
+      "topic_id": "topic_08_technologies-for-operations",
+      "rank": 8,
+      "selected_for_article": false,
+      "title": "Technologies for Operations",
+      "receiver_problem": "DHL Group's normal business operations consist of the provision of logistics services comprising express delivery, freight transport, supply chain management, e-commerce solutions and letter and parcel dispatch in Germany. All income relating to normal business operations is recognized as revenue in the income statement. All other income is reported as other operating income. The net asset base as of the reporting date rose by €2,150 million to €44,051 million. Intangible assets and property, plant and equipment...",
+      "sender_capability": "Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data.",
+      "business_impact": "Potential to improve receiver operations by applying sender capabilities to the cited business context.",
+      "why_now": "The receiver evidence indicates current operational, strategic, or market pressure.",
+      "article_angle": "How sap can support dhl with Technologies for Operations.",
+      "sender_evidence_ids": [
+        "evidence_00004",
+        "evidence_00005"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00011",
+        "evidence_00039"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "sender_logo",
+          "reason": "Curated sender visual asset for this opportunity."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "receiver_logo",
+          "reason": "Curated receiver visual asset for this opportunity."
+        }
+      ],
+      "score": {
+        "total": 21.95,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 4.0,
+        "asset_support": 2.0,
+        "rationale": "Mock score based on deterministic evidence-pack ranking."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0008"
+    },
+    {
+      "topic_id": "topic_09_offerings-for-technologies",
+      "rank": 9,
+      "selected_for_article": false,
+      "title": "Offerings for Technologies",
+      "receiver_problem": "As laid out in our Strategy 2030, our goal is to accelerate growth without compromising profitability or sustainability, for example through automation and digital customer solutions. This is supported by reliable and resilient implementation, strict compliance with all applicable regulations and robust cybersecurity actions. We use, create and store a significant amount of data in the course of our business activities, including personal data, and must ensure that the confidentiality, integrity and availability...",
+      "sender_capability": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+      "business_impact": "Potential to improve receiver operations by applying sender capabilities to the cited business context.",
+      "why_now": "The receiver evidence indicates current operational, strategic, or market pressure.",
+      "article_angle": "How sap can support dhl with Offerings for Technologies.",
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00009",
+        "evidence_00025"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "sender_logo",
+          "reason": "Curated sender visual asset for this opportunity."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "receiver_logo",
+          "reason": "Curated receiver visual asset for this opportunity."
+        }
+      ],
+      "score": {
+        "total": 21.7,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 4.0,
+        "asset_support": 2.0,
+        "rationale": "Mock score based on deterministic evidence-pack ranking."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0009"
+    },
+    {
+      "topic_id": "topic_10_technologies-for-technologies",
+      "rank": 10,
+      "selected_for_article": false,
+      "title": "Technologies for Technologies",
+      "receiver_problem": "As laid out in our Strategy 2030, our goal is to accelerate growth without compromising profitability or sustainability, for example through automation and digital customer solutions. This is supported by reliable and resilient implementation, strict compliance with all applicable regulations and robust cybersecurity actions. We use, create and store a significant amount of data in the course of our business activities, including personal data, and must ensure that the confidentiality, integrity and availability...",
+      "sender_capability": "Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data.",
+      "business_impact": "Potential to improve receiver operations by applying sender capabilities to the cited business context.",
+      "why_now": "The receiver evidence indicates current operational, strategic, or market pressure.",
+      "article_angle": "How sap can support dhl with Technologies for Technologies.",
+      "sender_evidence_ids": [
+        "evidence_00004",
+        "evidence_00005"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00009",
+        "evidence_00025"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "sender_logo",
+          "reason": "Curated sender visual asset for this opportunity."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "receiver_logo",
+          "reason": "Curated receiver visual asset for this opportunity."
+        }
+      ],
+      "score": {
+        "total": 21.45,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 4.0,
+        "asset_support": 2.0,
+        "rationale": "Mock score based on deterministic evidence-pack ranking."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0010"
+    }
+  ],
+  "warnings": [
+    "Mock provider output. Use provider=unsloth for LLM synthesis."
+  ],
+  "schema_name": "pair_opportunity_report_v1"
+}

@@ -1,0 +1,85 @@
+{
+  "schema_name": "b2b_prompt_article_request_v1",
+  "generation_mode": "human_prompt",
+  "article_prompt": "Write a concise article for DHL about using SAP Business AI to reduce manual logistics workload.",
+  "prompt_evidence_count": 4,
+  "sender_curated_path": "data\\runs\\sap-dhl\\20260621-122147\\curated\\sender\\sap_sender_curated.json",
+  "receiver_curated_path": "data\\runs\\sap-dhl\\20260621-122147\\curated\\receiver\\dhl_receiver_curated.json",
+  "created_at": "2026-06-21T12:23:56.692668+00:00",
+  "synthetic_opportunity_map": {
+    "schema_name": "b2b_prompt_opportunity_map_v1",
+    "sender_id": "sap",
+    "receiver_id": "dhl",
+    "sender_source_pdf": "01_sap_business_ai_jx_202403.pdf",
+    "receiver_source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+    "generation_mode": "human_prompt",
+    "opportunity_topics": [
+      {
+        "topic_id": "custom_prompt",
+        "rank": 1,
+        "selected_for_article": true,
+        "title": "DHL about using SAP Business AI to reduce manual logistics workload.",
+        "receiver_problem": "Write a concise article for DHL about using SAP Business AI to reduce manual logistics workload.",
+        "sender_capability": "Use the cited sender capabilities most relevant to the human article brief.",
+        "business_impact": "Tailored business impact based on the human article brief and cited evidence.",
+        "why_now": "Human-requested tailored article brief.",
+        "article_angle": "Write a concise article for DHL about using SAP Business AI to reduce manual logistics workload.",
+        "human_prompt": "Write a concise article for DHL about using SAP Business AI to reduce manual logistics workload.",
+        "confidence": "prompt_driven",
+        "sender_evidence_ids": [
+          "evidence_00002",
+          "evidence_00004",
+          "evidence_00005",
+          "evidence_00009"
+        ],
+        "receiver_evidence_ids": [
+          "evidence_00002",
+          "evidence_00010",
+          "evidence_00011",
+          "evidence_00020"
+        ],
+        "recommended_sender_assets": [
+          {
+            "asset_id": "asset_00002",
+            "role": "sender",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          },
+          {
+            "asset_id": "asset_00001",
+            "role": "sender",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          },
+          {
+            "asset_id": "asset_00024",
+            "role": "sender",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          }
+        ],
+        "recommended_receiver_assets": [
+          {
+            "asset_id": "asset_00001",
+            "role": "receiver",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          },
+          {
+            "asset_id": "asset_00024",
+            "role": "receiver",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          },
+          {
+            "asset_id": "asset_00023",
+            "role": "receiver",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": []
+}

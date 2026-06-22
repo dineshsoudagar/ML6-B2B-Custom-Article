@@ -1,0 +1,12 @@
+data/generated/
+data/parsed/
+data/curated/
+data/enriched/
+data/matched/
+data/articles/
+data/runs/
+data/uploads/
+data/logs/
+.venv/
+__pycache__/
+*.py[cod]

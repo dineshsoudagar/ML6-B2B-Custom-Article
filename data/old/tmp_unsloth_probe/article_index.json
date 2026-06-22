@@ -1,0 +1,21 @@
+{
+  "schema_name": "b2b_article_index_v1",
+  "sender_id": "sap",
+  "receiver_id": "dhl",
+  "article_count": 1,
+  "articles": [
+    {
+      "topic_id": "topic_01_automate-replenishment-to-offset-labor-shortages",
+      "topic_rank": 1,
+      "topic_title": "Automate Replenishment to Offset Labor Shortages",
+      "headline": "Automate Replenishment to Offset DHL Labor Shortages",
+      "generation_mode": "opportunity_topic",
+      "human_prompt": "",
+      "provider": "unsloth",
+      "model": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+      "source_count": 7,
+      "asset_count": 3,
+      "warning_count": 5
+    }
+  ]
+}

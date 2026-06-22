@@ -1,0 +1,3040 @@
+{
+  "company_id": "azure",
+  "role": "sender",
+  "source_pdf": "sender.pdf",
+  "curated_at": "2026-06-21T17:21:19.430732+00:00",
+  "input_stats": {
+    "chunks": 211,
+    "images": 13
+  },
+  "sections": [
+    {
+      "section_id": "sender_overview",
+      "title": "Overview",
+      "category": "overview",
+      "role": "sender",
+      "description": "Extracted company positioning and high-level context.",
+      "evidence_ids": [
+        "evidence_00055",
+        "evidence_00056",
+        "evidence_00005",
+        "evidence_00006",
+        "evidence_00019",
+        "evidence_00020",
+        "evidence_00021",
+        "evidence_00058",
+        "evidence_00046",
+        "evidence_00047",
+        "evidence_00048",
+        "evidence_00059",
+        "evidence_00060",
+        "evidence_00011",
+        "evidence_00012",
+        "evidence_00034",
+        "evidence_00035",
+        "evidence_00064",
+        "evidence_00065",
+        "evidence_00066"
+      ],
+      "highlights": [
+        "Many journeys begin with top-down enthusiasm (driven by AI buzz), leading to a manageable pilot project to test what's possible. Choosing the right first use case is critical - it should be something impactful enough to demonstrate value, yet feasible enough...",
+        "By encouraging model experimentation, grounding with knowledge, integrating agentic capabilities, and embracing the broader Azure ecosystem to support AI app and agent deployment, enterprises can turn pilots into transformative solutions. The journey is...",
+        "Piloting low-risk internal scenarios: Nearly all initial AI solutions are internal-facing. A recurring theme is starting with an employee-facing Q&A bot or document summarization tool. One customer noted they chose an internal pilot because 'it gave us time...",
+        "Measure and communicate value at every stage: Establish KPIs early (even if rough), such as time saved, accuracy improved, or user satisfaction, and track them. Share quick wins from Stages 1 and 2, and later, substantial ROI from Stages 3 and 4. For example,...",
+        "Retrieval-augmented generation (RAG) in apps: Many started with a simple chatbot in Stage 1, and then evolved it by injecting relevant context from business data. A financial services team described that once they stood up an internal chat, users immediately..."
+      ]
+    },
+    {
+      "section_id": "sender_offerings",
+      "title": "Offerings",
+      "category": "offerings",
+      "role": "sender",
+      "description": "Products, services, platforms, and capabilities the sender can pitch.",
+      "evidence_ids": [
+        "evidence_00001",
+        "evidence_00002",
+        "evidence_00003",
+        "evidence_00016",
+        "evidence_00017",
+        "evidence_00018",
+        "evidence_00022",
+        "evidence_00021",
+        "evidence_00036",
+        "evidence_00004",
+        "evidence_00041",
+        "evidence_00044",
+        "evidence_00005",
+        "evidence_00007",
+        "evidence_00019",
+        "evidence_00023",
+        "evidence_00024",
+        "evidence_00049",
+        "evidence_00048",
+        "evidence_00050"
+      ],
+      "highlights": [
+        "At this stage, companies are often transitioning to a more scaled stage, meaning AI is becoming a key part of their digital transformation and more departments or products are coming on board. These organizations typically have multiple concurrent AI...",
+        "Stage 4 - Deploying and scaling in production: Attach cloud services and implement monitoring and governance so AI can become an enterprise-grade solution.",
+        "Stage 4 is reached when an organization treats its AI solutions not as experiments or isolated apps, but as integral, production-grade systems. At this point, the goal is to scale up adoption across the organization and ensure that the AI is managed with the...",
+        "At this final stage, organizations are empowered to deploy AI solutions at enterprise scale with robust observability. Having used Azure Machine Learning to train custom models, they can deploy solutions to Azure App Services, Azure Container Apps, and Azure...",
+        "One storefront for pre-built cloud solutions and services"
+      ]
+    },
+    {
+      "section_id": "sender_use_cases",
+      "title": "Use Cases",
+      "category": "use_cases",
+      "role": "sender",
+      "description": "Concrete business scenarios, workflows, and application areas.",
+      "evidence_ids": [
+        "evidence_00025",
+        "evidence_00042",
+        "evidence_00005",
+        "evidence_00007",
+        "evidence_00019",
+        "evidence_00020",
+        "evidence_00026",
+        "evidence_00027",
+        "evidence_00028",
+        "evidence_00046",
+        "evidence_00047",
+        "evidence_00050",
+        "evidence_00037",
+        "evidence_00038",
+        "evidence_00039",
+        "evidence_00004",
+        "evidence_00053",
+        "evidence_00044",
+        "evidence_00055",
+        "evidence_00057"
+      ],
+      "highlights": [
+        "Show quick wins with a specific scenario: To encourage adoption of the knowledge-powered system, evangelize a particularly successful use case. For example, highlight how a salesperson used the internal assistant to find an answer in seconds that previously...",
+        "Start with a targeted, low-risk use case: Identify a genuine business problem that a small generative AI solution could help (e.g., internal knowledge lookup, automating part of a workflow). Start with a targeted use case - successful implementation of one...",
+        "Piloting low-risk internal scenarios: Nearly all initial AI solutions are internal-facing. A recurring theme is starting with an employee-facing Q&A bot or document summarization tool. One customer noted they chose an internal pilot because 'it gave us time...",
+        "Scaling infrastructure and integrations: As usage grows, so does the need for scalable infrastructure. Organizations in Stage 4 often deploy AI services across Azure Kubernetes Service (AKS) or use Azure Functions or Azure Container Apps for serverless...",
+        "Retrieval-augmented generation (RAG) in apps: Many started with a simple chatbot in Stage 1, and then evolved it by injecting relevant context from business data. A financial services team described that once they stood up an internal chat, users immediately..."
+      ]
+    },
+    {
+      "section_id": "sender_value_propositions",
+      "title": "Value Propositions",
+      "category": "value_propositions",
+      "role": "sender",
+      "description": "Business outcomes, efficiency gains, and measurable value claims.",
+      "evidence_ids": [
+        "evidence_00006",
+        "evidence_00029",
+        "evidence_00030",
+        "evidence_00051",
+        "evidence_00048",
+        "evidence_00036",
+        "evidence_00052",
+        "evidence_00008",
+        "evidence_00022",
+        "evidence_00020",
+        "evidence_00031",
+        "evidence_00028",
+        "evidence_00061",
+        "evidence_00047",
+        "evidence_00062",
+        "evidence_00059",
+        "evidence_00060",
+        "evidence_00063",
+        "evidence_00035",
+        "evidence_00039"
+      ],
+      "highlights": [
+        "Measure and communicate value at every stage: Establish KPIs early (even if rough), such as time saved, accuracy improved, or user satisfaction, and track them. Share quick wins from Stages 1 and 2, and later, substantial ROI from Stages 3 and 4. For example,...",
+        "1 Generative AI at Scale: Delivering Benefits That Include Increased Revenue, Cost Savings, and Augmented Innovation, CIO Whitepaper",
+        "Optimize and iterate on models: Teams should regularly evaluate if a model update or fine-tuning could improve performance. Perhaps a smaller, optimized model can handle 70% of queries, and only fall back to GPT-4 for the rest to save cost. Or perhaps new...",
+        "Organizations with advanced genAI readiness outperform their peers by 47-64% across operational efficiency, customer experience, innovation speed, workforce productivity, and revenue growth. 2",
+        "User adoption and change management: Rolling out AI to large user populations requires training and change management. Some employees might be skeptical or slow to trust the AI solutions. Stage 4 initiatives should include user education - show users how the..."
+      ]
+    },
+    {
+      "section_id": "sender_technologies",
+      "title": "Technologies",
+      "category": "technologies",
+      "role": "sender",
+      "description": "Technical capabilities, AI/data/cloud/integration signals, and architecture cues.",
+      "evidence_ids": [
+        "evidence_00013",
+        "evidence_00014",
+        "evidence_00015",
+        "evidence_00011",
+        "evidence_00007",
+        "evidence_00032",
+        "evidence_00019",
+        "evidence_00020",
+        "evidence_00033",
+        "evidence_00023",
+        "evidence_00024",
+        "evidence_00003",
+        "evidence_00034",
+        "evidence_00037",
+        "evidence_00036",
+        "evidence_00035",
+        "evidence_00040",
+        "evidence_00004",
+        "evidence_00016",
+        "evidence_00045"
+      ],
+      "highlights": [
+        "At this exploratory phase, teams frequently face a steep learning curve. They must understand model prompting, evaluate output quality, and avoid pitfalls (like inadvertent data leakage or unexpected API costs). Interviewed customers admit they 'have a lot to...",
+        "After the initial trial proves the concept of generative AI, the next step is making AI responses relevant and accurate for the business. This means feeding the models with the right context and data. This is where Foundry IQ (powered by Azure AI Search)...",
+        "The hallmark of Stage 2 is securely attaching enterprise data to the model, typically through a retrieval-augmented generation (RAG) pattern. At this stage, organizations can also leverage Azure Machine Learning to build, train, and fine-tune custom models...",
+        "In another case study, YoungWilliams used Azure Machine Learning and Azure Document Intelligence in Foundry Tools to automate public assistance case management, transforming manual workflows into intelligent pipelines. By training models to extract and...",
+        "Scaling infrastructure and integrations: As usage grows, so does the need for scalable infrastructure. Organizations in Stage 4 often deploy AI services across Azure Kubernetes Service (AKS) or use Azure Functions or Azure Container Apps for serverless..."
+      ]
+    },
+    {
+      "section_id": "sender_proof_points",
+      "title": "Proof Points",
+      "category": "proof_points",
+      "role": "sender",
+      "description": "Evidence, customer references, examples, benchmarks, and market facts.",
+      "evidence_ids": [
+        "evidence_00004",
+        "evidence_00005",
+        "evidence_00009",
+        "evidence_00007",
+        "evidence_00008",
+        "evidence_00012",
+        "evidence_00026",
+        "evidence_00027",
+        "evidence_00031",
+        "evidence_00028",
+        "evidence_00030",
+        "evidence_00037",
+        "evidence_00038",
+        "evidence_00036",
+        "evidence_00039",
+        "evidence_00040",
+        "evidence_00043",
+        "evidence_00010",
+        "evidence_00006",
+        "evidence_00022"
+      ],
+      "highlights": [
+        "Multi-agent orchestration: Some advanced scenarios coordinate multiple agents or a chain of reasoning steps. Foundry Agent Service allows one agent to break a complex job into parts or call specialized helper agents. For example, a domain-specific assistant...",
+        "Piloting low-risk internal scenarios: Nearly all initial AI solutions are internal-facing. A recurring theme is starting with an employee-facing Q&A bot or document summarization tool. One customer noted they chose an internal pilot because 'it gave us time...",
+        "Drive adoption of AI agents with workshops and hackathons: Brainstorm agent ideas as a team or work with Microsoft to suggest co-creating a pilot agent code sample with other Microsoft Foundry customers. When Stage 3 is executed well, the organization...",
+        "Scaling infrastructure and integrations: As usage grows, so does the need for scalable infrastructure. Organizations in Stage 4 often deploy AI services across Azure Kubernetes Service (AKS) or use Azure Functions or Azure Container Apps for serverless...",
+        "Cost management: With scale can come significant cost. AI inference (especially with large model calls) can be expensive at volume. Stage 4 teams monitor with Foundry Control Plane to optimize performance and costs. Some use auto-scaling to handle peak vs...."
+      ]
+    },
+    {
+      "section_id": "sender_governance",
+      "title": "Governance",
+      "category": "governance",
+      "role": "sender",
+      "description": "Trust, compliance, security, privacy, and responsible AI claims.",
+      "evidence_ids": [
+        "evidence_00010",
+        "evidence_00003",
+        "evidence_00054",
+        "evidence_00016",
+        "evidence_00002",
+        "evidence_00020",
+        "evidence_00028",
+        "evidence_00046",
+        "evidence_00062",
+        "evidence_00038",
+        "evidence_00039",
+        "evidence_00066",
+        "evidence_00067",
+        "evidence_00068",
+        "evidence_00008",
+        "evidence_00031",
+        "evidence_00069",
+        "evidence_00070",
+        "evidence_00071"
+      ],
+      "highlights": [
+        "Enterprise governance, security, and compliance: Stage 4 organizations treat AI with the same governance as other enterprise apps. They apply comprehensive security, using private networking (such as deploying Microsoft Foundry components in a VNet so they're...",
+        "Stage 4 is reached when an organization treats its AI solutions not as experiments or isolated apps, but as integral, production-grade systems. At this point, the goal is to scale up adoption across the organization and ensure that the AI is managed with the...",
+        "Data governance and security: As you ingest enterprise content, leverage Azure's security - set up rolebased access so the AI only serves data that the user is permitted to see. Foundry IQ integrates with Microsoft Purview and Entra ID, which customers in...",
+        "At this final stage, organizations are empowered to deploy AI solutions at enterprise scale with robust observability. Having used Azure Machine Learning to train custom models, they can deploy solutions to Azure App Services, Azure Container Apps, and Azure...",
+        "Stage 4 - Deploying and scaling in production: Attach cloud services and implement monitoring and governance so AI can become an enterprise-grade solution."
+      ]
+    }
+  ],
+  "visual_assets": [
+    {
+      "asset_id": "asset_00001",
+      "image_id": "chunk_00010_cbe61704a538",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "product_screenshot",
+      "selected_for": "sender_product_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p016_product_screenshot_the-welcome-menu-on-the-new-apple-app_010.png",
+      "caption": "the welcome menu on the new apple app",
+      "description": "VLM caption: the welcome menu on the new apple app VLM asset type: product_screenshot. VLM classifier label: a software product screenshot dashboard or user interface (0.997). Source page 16. Image size 1152x629 px. Nearby text: Keeping up with rapid changes: AI tech evolves quickly. Stage 4 organizations may struggle to keep their solutions up-to-date - new model versions (GPT-5, GPT-4.1, etc.) or new model, tool, or agent features are deployed frequently. It can feel like aiming at a moving target. Microsoft's own updates (Ignite conferences, tech community posts) are key to watch at Stage 4. | User adoption and change management: Rolling out AI to large user populations requires training and change management. Some e",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 16,
+        "bbox": [
+          3.4579544067382812,
+          375.94415283203125,
+          579.6671142578125,
+          61.39569091796875
+        ]
+      },
+      "score": 16.486,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/9",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Keeping up with rapid changes: AI tech evolves quickly. Stage 4 organizations may struggle to keep their solutions up-to-date - new model versions (GPT-5, GPT-4.1, etc.) or new model, tool, or agent features are deployed frequently. It can feel like aiming at a moving target. Microsoft's own updates (Ignite conferences, tech community posts) are key to watch at Stage 4. | User adoption and change management: Rolling out AI to large user populations requires training and change management. Some e",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a software product screenshot dashboard or user interface",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.9966015815734863,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p016_raw_keeping-up-with-rapid-changes-ai-tech-evolves-quickly-stage-4-or_010.png",
+        "width": 1152,
+        "height": 629,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00002",
+      "image_id": "chunk_00011_d9d3cf48e4c8",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "product_screenshot",
+      "selected_for": "sender_product_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p017_product_screenshot_a-computer-screen-with-a-bar-chart-on-it_011.png",
+      "caption": "a computer screen with a bar chart on it",
+      "description": "VLM caption: a computer screen with a bar chart on it VLM asset type: product_screenshot. VLM classifier label: a software product screenshot dashboard or user interface (0.968). Source page 17. Image size 951x353 px. Nearby text: Strategic recommendations | Implement full-stack monitoring and observability: By now, it is crucial to have telemetry at every layer. Use Observability in Foundry Control Plane for model/agent telemetry (latencies, success rates, content filters triggered, etc.). Use Application Insights or Azure Monitor for the surrounding app (HTTP request rates, exceptions). Monitor infrastructure (CPU/GPU usage, memory) if on AKS or VMs. And set up alerts on key metrics (like a sudden drop in answer accurac",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 17,
+        "bbox": [
+          62.64038848876953,
+          734.3766326904297,
+          537.8981323242188,
+          557.7970733642578
+        ]
+      },
+      "score": 16.372,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/10",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Strategic recommendations | Implement full-stack monitoring and observability: By now, it is crucial to have telemetry at every layer. Use Observability in Foundry Control Plane for model/agent telemetry (latencies, success rates, content filters triggered, etc.). Use Application Insights or Azure Monitor for the surrounding app (HTTP request rates, exceptions). Monitor infrastructure (CPU/GPU usage, memory) if on AKS or VMs. And set up alerts on key metrics (like a sudden drop in answer accurac",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a software product screenshot dashboard or user interface",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.9680813550949097,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p017_raw_strategic-recommendations-implement-full-stack-monitoring-and-ob_011.png",
+        "width": 951,
+        "height": 353,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00003",
+      "image_id": "chunk_00006_ad04fff28d7d",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "product_screenshot",
+      "selected_for": "sender_product_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p005_product_screenshot_a-keyboard-with-several-different-colored-buttons_006.png",
+      "caption": "a keyboard with several different colored buttons",
+      "description": "VLM caption: a keyboard with several different colored buttons VLM asset type: product_screenshot. VLM classifier label: a software product screenshot dashboard or user interface (0.947). Source page 5. Image size 1222x441 px. Nearby text: S TAG E 1 Challenges to overcome | At this exploratory phase, teams frequently face a steep learning curve. They must understand model prompting, evaluate output quality, and avoid pitfalls (like inadvertent data leakage or unexpected API costs). Interviewed customers admit they 'have a lot to learn' and sometimes are unsure if they're leveraging AI tools correctly. However, many experiments stall because they weren't tied to a real business need. 3 | Strategic recommendations",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          0.9216177463531494,
+          792.0,
+          612.0,
+          571.3880462646484
+        ]
+      },
+      "score": 16.289,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/5",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "S TAG E 1 Challenges to overcome | At this exploratory phase, teams frequently face a steep learning curve. They must understand model prompting, evaluate output quality, and avoid pitfalls (like inadvertent data leakage or unexpected API costs). Interviewed customers admit they 'have a lot to learn' and sometimes are unsure if they're leveraging AI tools correctly. However, many experiments stall because they weren't tied to a real business need. 3 | Strategic recommendations",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a software product screenshot dashboard or user interface",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.9472874402999878,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p005_raw_s-tag-e-1-challenges-to-overcome-at-this-exploratory-phase-teams_006.png",
+        "width": 1222,
+        "height": 441,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00004",
+      "image_id": "chunk_00008_e6fedff8b717",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "product_screenshot",
+      "selected_for": "sender_product_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p007_product_screenshot_a-woman-is-looking-at-a-computer-screen_008.png",
+      "caption": "a woman is looking at a computer screen",
+      "description": "VLM caption: a woman is looking at a computer screen VLM asset type: product_screenshot. VLM classifier label: a software product screenshot dashboard or user interface (0.943). Source page 7. Image size 1154x687 px. Nearby text: Domain-specific knowledge assistants: Beyond general FAQs, organizations build assistants tailored to specific domains using their internal data. For example, an engineering firm created an AI assistant on top of their employee expertise database stored in Azure Cosmos DB. By indexing resumes and past project data, they enabled queries like, ' Who in our company has experience in cable bridge design in California? ' -which helped staff project teams more quickly. 3 This use case shows how attach",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          35.19675064086914,
+          791.5092136859894,
+          611.897705078125,
+          448.2475891113281
+        ]
+      },
+      "score": 16.271,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/7",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Domain-specific knowledge assistants: Beyond general FAQs, organizations build assistants tailored to specific domains using their internal data. For example, an engineering firm created an AI assistant on top of their employee expertise database stored in Azure Cosmos DB. By indexing resumes and past project data, they enabled queries like, ' Who in our company has experience in cable bridge design in California? ' -which helped staff project teams more quickly. 3 This use case shows how attach",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a software product screenshot dashboard or user interface",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.9426401853561401,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p007_raw_domain-specific-knowledge-assistants-beyond-general-faqs-organiz_008.png",
+        "width": 1154,
+        "height": 687,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00005",
+      "image_id": "chunk_00009_ad3463bb6864",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "product_screenshot",
+      "selected_for": "sender_product_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p011_product_screenshot_a-bunch-of-different-colored-buttons-on-a-black-background_009.png",
+      "caption": "a bunch of different colored buttons on a black background",
+      "description": "VLM caption: a bunch of different colored buttons on a black background VLM asset type: product_screenshot. VLM classifier label: a software product screenshot dashboard or user interface (0.819). Source page 11. Image size 1133x290 px. Nearby text: 'We use Foundry Agent Service to build and deploy agents. For one use case, we connected tools like Logic Apps and our own APIs so the agent could orchestrate an entire workflow. The first few hours were rough onboarding had some sticking points - but templates helped. Now the agent can pull data from our ERP and draft a response automatically.' | - A Stage 2 customer (developer) on building an integrated agent with Microsoft Foundry | This paraphrased insight reflects common feedback from organ",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 11,
+        "bbox": [
+          26.984813690185547,
+          226.5047607421875,
+          593.7113037109375,
+          81.48480224609375
+        ]
+      },
+      "score": 15.775,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/8",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "'We use Foundry Agent Service to build and deploy agents. For one use case, we connected tools like Logic Apps and our own APIs so the agent could orchestrate an entire workflow. The first few hours were rough onboarding had some sticking points - but templates helped. Now the agent can pull data from our ERP and draft a response automatically.' | - A Stage 2 customer (developer) on building an integrated agent with Microsoft Foundry | This paraphrased insight reflects common feedback from organ",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a software product screenshot dashboard or user interface",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.8188015818595886,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p011_raw_we-use-foundry-agent-service-to-build-and-deploy-agents-for-one_009.png",
+        "width": 1133,
+        "height": 290,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00006",
+      "image_id": "chunk_00012_b8c8c6376e90",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "product_screenshot",
+      "selected_for": "sender_product_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p018_product_screenshot_a-man-sitting-at-a-desk-with-a-laptop_012.png",
+      "caption": "a man sitting at a desk with a laptop",
+      "description": "VLM caption: a man sitting at a desk with a laptop VLM asset type: product_screenshot. VLM classifier label: a software product screenshot dashboard or user interface (0.806). Source page 18. Image size 431x843 px. Nearby text: Measure and communicate value at every stage: Establish KPIs early (even if rough), such as time saved, accuracy improved, or user satisfaction, and track them. Share quick wins from Stages 1 and 2, and later, substantial ROI from Stages 3 and 4. For example, 20 hours/week saved or 50% automation of emails are powerful stats to secure ongoing investment. | Use a crawl-walk-run approach for new features: When introducing something new - be it a tool or exposing AI to customers - start with a limi",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 18,
+        "bbox": [
+          0.0,
+          474.9229736328125,
+          215.3866424560547,
+          53.33770751953125
+        ]
+      },
+      "score": 15.723,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/11",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Measure and communicate value at every stage: Establish KPIs early (even if rough), such as time saved, accuracy improved, or user satisfaction, and track them. Share quick wins from Stages 1 and 2, and later, substantial ROI from Stages 3 and 4. For example, 20 hours/week saved or 50% automation of emails are powerful stats to secure ongoing investment. | Use a crawl-walk-run approach for new features: When introducing something new - be it a tool or exposing AI to customers - start with a limi",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a software product screenshot dashboard or user interface",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.8056410551071167,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p018_raw_measure-and-communicate-value-at-every-stage-establish-kpis-earl_012.png",
+        "width": 431,
+        "height": 843,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00007",
+      "image_id": "chunk_00001_9a947a4995d9",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "product_screenshot",
+      "selected_for": "sender_product_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p001_product_screenshot_microsoft-azure-logo_001.png",
+      "caption": "microsoft azure logo",
+      "description": "VLM caption: microsoft azure logo VLM asset type: product_screenshot. VLM classifier label: a software product screenshot dashboard or user interface (0.561). Source page 1. Image size 285x44 px. Nearby text: The AI adoption journey: Moving from AI pilots to transformation at scale with Microsoft Foundry",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 1,
+        "bbox": [
+          34.451271057128906,
+          740.8619041442871,
+          176.7589874267578,
+          719.1457977294922
+        ]
+      },
+      "score": 14.746,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/0",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "The AI adoption journey: Moving from AI pilots to transformation at scale with Microsoft Foundry",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a software product screenshot dashboard or user interface",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.5614955425262451,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p001_raw_the-ai-adoption-journey-moving-from-ai-pilots-to-transformation_001.png",
+        "width": 285,
+        "height": 44,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00008",
+      "image_id": "chunk_00002_ec380f25be81",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "decorative_visual",
+      "selected_for": "supporting_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p001_decorative_visual_a-blue-metal-object-with-a-black-background_002.png",
+      "caption": "a blue metal object with a black background",
+      "description": "VLM caption: a blue metal object with a black background VLM asset type: decorative_visual. VLM classifier label: a decorative abstract background visual (0.766). Source page 1. Image size 793x822 px. Nearby text: The AI adoption journey: Moving from AI pilots to transformation at scale with Microsoft Foundry",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 1,
+        "bbox": [
+          121.54600524902344,
+          452.72857666015625,
+          517.8588256835938,
+          41.46234130859375
+        ]
+      },
+      "score": 9.565,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/1",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "The AI adoption journey: Moving from AI pilots to transformation at scale with Microsoft Foundry",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a decorative abstract background visual",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.7661950588226318,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p001_raw_the-ai-adoption-journey-moving-from-ai-pilots-to-transformation_002.png",
+        "width": 793,
+        "height": 822,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00009",
+      "image_id": "chunk_00003_b67bae7c391a",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "decorative_visual",
+      "selected_for": "supporting_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p002_decorative_visual_a-bunch-of-pills-on-a-blue-surface_003.png",
+      "caption": "a bunch of pills on a blue surface",
+      "description": "VLM caption: a bunch of pills on a blue surface VLM asset type: decorative_visual. VLM classifier label: a decorative abstract background visual (0.744). Source page 2. Image size 461x637 px. Nearby text: 8 Stage 2: Challenges to overcome | 10 Stage 3: Building intelligent agents and workflows | 12 Stage 3: Challenges to overcome | 14 Stage 4: Deploying and scaling in production | 16 Stage 4: Challenges to overcome",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          0.0,
+          430.5521240234375,
+          230.74514770507812,
+          112.1868896484375
+        ]
+      },
+      "score": 9.477,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/2",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "8 Stage 2: Challenges to overcome | 10 Stage 3: Building intelligent agents and workflows | 12 Stage 3: Challenges to overcome | 14 Stage 4: Deploying and scaling in production | 16 Stage 4: Challenges to overcome",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a decorative abstract background visual",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.744248628616333,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p002_raw_8-stage-2-challenges-to-overcome-10-stage-3-building-intelligent_003.png",
+        "width": 461,
+        "height": 637,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00010",
+      "image_id": "chunk_00007_d2c3c9ebbc9e",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "icon",
+      "selected_for": "supporting_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p006_icon_the-logo-for-the-new-app_007.png",
+      "caption": "the logo for the new app",
+      "description": "VLM caption: the logo for the new app VLM asset type: icon. VLM classifier label: a small icon symbol or pictogram (0.793). Source page 6. Image size 294x296 px. Nearby text: Retrieval-augmented generation (RAG) in apps: Many started with a simple chatbot in Stage 1, and then evolved it by injecting relevant context from business data. A financial services team described that once they stood up an internal chat, users immediately wanted it to reference more internal content. By connecting their models to an Azure AI Search index of intranet documents, they enabled the bot to provide company-specific answers rather than generic ones. This pattern - combining a model w",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          137.89048767089844,
+          199.380615234375,
+          284.8645324707031,
+          51.33843994140625
+        ]
+      },
+      "score": 9.173,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/6",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Retrieval-augmented generation (RAG) in apps: Many started with a simple chatbot in Stage 1, and then evolved it by injecting relevant context from business data. A financial services team described that once they stood up an internal chat, users immediately wanted it to reference more internal content. By connecting their models to an Azure AI Search index of intranet documents, they enabled the bot to provide company-specific answers rather than generic ones. This pattern - combining a model w",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a small icon symbol or pictogram",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.793282687664032,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p006_raw_retrieval-augmented-generation-rag-in-apps-many-started-with-a-s_007.png",
+        "width": 294,
+        "height": 296,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00011",
+      "image_id": "chunk_00005_6587f8771b97",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "icon",
+      "selected_for": "supporting_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p003_icon_a-circle-with-a-blue-light-on-it_005.png",
+      "caption": "a circle with a blue light on it",
+      "description": "VLM caption: a circle with a blue light on it VLM asset type: icon. VLM classifier label: a small icon symbol or pictogram (0.871). Source page 3. Image size 43x42 px. Nearby text: Technologies in focus: Foundry Agent Service | Most businesses don't want just chatbots - they want automation that's faster and with fewer errors. That's why organizations can leverage Foundry Agent Service, which connects the core pieces of Microsoft Foundry, to evolve simple chatbots into multistep agents that can take action and integrate business processes and systems. | Stage 4: Deploying and scaling in production | Technologies in focus: Microsoft Azure | At this final stage, organization",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          33.89897155761719,
+          234.06976318359375,
+          55.28987121582031,
+          212.97735595703125
+        ]
+      },
+      "score": 8.485,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/4",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Technologies in focus: Foundry Agent Service | Most businesses don't want just chatbots - they want automation that's faster and with fewer errors. That's why organizations can leverage Foundry Agent Service, which connects the core pieces of Microsoft Foundry, to evolve simple chatbots into multistep agents that can take action and integrate business processes and systems. | Stage 4: Deploying and scaling in production | Technologies in focus: Microsoft Azure | At this final stage, organization",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a small icon symbol or pictogram",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.8713364005088806,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p003_raw_technologies-in-focus-foundry-agent-service-most-businesses-don_005.png",
+        "width": 43,
+        "height": 42,
+        "classification_source": "vlm"
+      }
+    },
+    {
+      "asset_id": "asset_00012",
+      "image_id": "chunk_00004_f79228200176",
+      "company_id": "azure",
+      "role": "sender",
+      "asset_type": "icon",
+      "selected_for": "supporting_visual",
+      "path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p003_icon_a-blue-circle-with-a-white-circle-on-it_004.png",
+      "caption": "a blue circle with a white circle on it",
+      "description": "VLM caption: a blue circle with a white circle on it VLM asset type: icon. VLM classifier label: a small icon symbol or pictogram (0.840). Source page 3. Image size 42x42 px. Nearby text: Accelerate AI adoption by progressing through four key stages | Microsoft Foundry is designed to help organizations bridge the gap, with most organizations typically progressing through four key stages on their AI adoption journey: | Stage 1: Experimenting and early pilots | Technologies in focus: Foundry Models and Foundry Tools | To validate use cases, teams typically start their AI journey with generative models (e.g., Azure OpenAI in Foundry Models) and Foundry Tools like speech-to-text in A",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          34.12318801879883,
+          464.7273254394531,
+          55.15484619140625,
+          443.54071044921875
+        ]
+      },
+      "score": 8.359,
+      "classification_source": "vlm",
+      "metadata": {
+        "self_ref": "#/pictures/3",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Accelerate AI adoption by progressing through four key stages | Microsoft Foundry is designed to help organizations bridge the gap, with most organizations typically progressing through four key stages on their AI adoption journey: | Stage 1: Experimenting and early pilots | Technologies in focus: Foundry Models and Foundry Tools | To validate use cases, teams typically start their AI journey with generative models (e.g., Azure OpenAI in Foundry Models) and Foundry Tools like speech-to-text in A",
+        "vlm_model": "Salesforce/blip-image-captioning-base",
+        "vlm_classifier_model": "openai/clip-vit-base-patch32",
+        "vlm_classifier_label": "a small icon symbol or pictogram",
+        "vlm_device": "cuda:0",
+        "vlm_classifier_score": 0.8397391438484192,
+        "original_path": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\azure-maersk\\20260621-171554\\parsed\\sender\\images\\p003_raw_accelerate-ai-adoption-by-progressing-through-four-key-stages-mi_004.png",
+        "width": 42,
+        "height": 42,
+        "classification_source": "vlm"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "evidence_00001",
+      "chunk_id": "chunk_00096_a6dc3db63885",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "At this stage, companies are often transitioning to a more scaled stage, meaning AI is becoming a key part of their digital transformation and more departments or products are coming on board. These organizations typically have multiple concurrent AI projects. The focus shifts to expanding AI capabilities and more Azure services to deliver end-to-end solutions.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 10,
+        "bbox": [
+          35.8128,
+          591.1024,
+          572.0928,
+          558.0900660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Building intelligent agents and workflows"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "product",
+        "products",
+        "service",
+        "services",
+        "solution",
+        "solutions"
+      ],
+      "score": 21.0
+    },
+    {
+      "evidence_id": "evidence_00002",
+      "chunk_id": "chunk_00152_4068ad62aca5",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Stage 4 - Deploying and scaling in production: Attach cloud services and implement monitoring and governance so AI can become an enterprise-grade solution.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 18,
+        "bbox": [
+          36.0,
+          564.0047,
+          536.8100000000004,
+          542.9923660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Reviewing the four stages of AI adoption"
+      ],
+      "categories": [
+        "governance",
+        "offerings"
+      ],
+      "matched_terms": [
+        "cloud",
+        "governance",
+        "product",
+        "service",
+        "services",
+        "solution"
+      ],
+      "score": 20.5
+    },
+    {
+      "evidence_id": "evidence_00003",
+      "chunk_id": "chunk_00124_0ae1e89842cc",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Stage 4 is reached when an organization treats its AI solutions not as experiments or isolated apps, but as integral, production-grade systems. At this point, the goal is to scale up adoption across the organization and ensure that the AI is managed with the same rigor as any mission-critical application. Foundry customers at this stage typically utilize models, agents, and tools alongside Azure Machine Learning for custom model training, Azure App Services or Kubernetes for app deployment, and Foundry Control Plane for monitoring and enforcing enterprise-grade security and compliance.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 14,
+        "bbox": [
+          36.198,
+          657.1024,
+          575.9712000000004,
+          600.0900660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "S TAG E 4 : Deploying and scaling in production"
+      ],
+      "categories": [
+        "governance",
+        "offerings",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "control",
+        "machine learning",
+        "model",
+        "product",
+        "security",
+        "service",
+        "services",
+        "solution",
+        "solutions"
+      ],
+      "score": 19.5
+    },
+    {
+      "evidence_id": "evidence_00004",
+      "chunk_id": "chunk_00100_0be1704ac1df",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Multi-agent orchestration: Some advanced scenarios coordinate multiple agents or a chain of reasoning steps. Foundry Agent Service allows one agent to break a complex job into parts or call specialized helper agents. For example, a domain-specific assistant might have one sub-agent that fetches data and another that interprets results - all coordinated under a parent agent. This capability is being explored especially by customers who are pushing toward autonomous AI workflows. Foundry has invested in open frameworks (like the emerging model orchestration standards) to support interoperability. Building on this, the Microsoft Agent Framework - an opensource SDK and runtime - supports advanced orchestration patterns from research (e.g., Magentic One) and shares a unified runtime with Agent Service. This alignment enables consistent execution across local and cloud environments, with built-in observability, compliance, and durability for enterprise-grade agentic solutions.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 10,
+        "bbox": [
+          36.0,
+          261.33359999999993,
+          555.6400000000004,
+          156.32126603415554
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "offerings",
+        "proof_points",
+        "technologies",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "ai",
+        "case",
+        "cloud",
+        "customer",
+        "customers",
+        "data",
+        "example",
+        "model",
+        "results",
+        "scenario",
+        "service",
+        "solution",
+        "solutions",
+        "source",
+        "use case",
+        "workflow"
+      ],
+      "score": 19.0
+    },
+    {
+      "evidence_id": "evidence_00005",
+      "chunk_id": "chunk_00044_06b90bbdbe5f",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Piloting low-risk internal scenarios: Nearly all initial AI solutions are internal-facing. A recurring theme is starting with an employee-facing Q&A bot or document summarization tool. One customer noted they chose an internal pilot because 'it gave us time to learn and establish best practices and evaluation procedures,' rather than immediately exposing AI to customers. 3 For example, a general-purpose internal chatbot deployed in Microsoft Teams (often replicating ChatGPT for company FAQs) is a popular Stage 1 project especially in manufacturing firms.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 4,
+        "bbox": [
+          58.5,
+          321.3336,
+          546.0346000000003,
+          252.32126603415554
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "offerings",
+        "overview",
+        "proof_points",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "case",
+        "company",
+        "customer",
+        "customers",
+        "example",
+        "scenario",
+        "solution",
+        "solutions",
+        "use case"
+      ],
+      "score": 17.5
+    },
+    {
+      "evidence_id": "evidence_00006",
+      "chunk_id": "chunk_00155_759012bafbb9",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Measure and communicate value at every stage: Establish KPIs early (even if rough), such as time saved, accuracy improved, or user satisfaction, and track them. Share quick wins from Stages 1 and 2, and later, substantial ROI from Stages 3 and 4. For example, 20 hours/week saved or 50% automation of emails are powerful stats to secure ongoing investment.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 18,
+        "bbox": [
+          232.52,
+          425.6492,
+          576.0100000000004,
+          368.6368660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Reviewing the four stages of AI adoption"
+      ],
+      "categories": [
+        "overview",
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "%",
+        "automation",
+        "example",
+        "improve",
+        "save",
+        "value"
+      ],
+      "score": 17.5
+    },
+    {
+      "evidence_id": "evidence_00007",
+      "chunk_id": "chunk_00128_2a0f652f893f",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Scaling infrastructure and integrations: As usage grows, so does the need for scalable infrastructure. Organizations in Stage 4 often deploy AI services across Azure Kubernetes Service (AKS) or use Azure Functions or Azure Container Apps for serverless scaling, depending on the scenario. In our customer research, 95% of AI deployments use Azure Kubernetes Service, which highlights how scaling companies choose robust infrastructure. 14 Additionally, they start to use more Azure services in concert. For example, Azure API Management can be used to expose AI endpoints securely.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 14,
+        "bbox": [
+          58.5,
+          414.3336,
+          534.0139000000003,
+          345.3212660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "offerings",
+        "proof_points",
+        "technologies",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "%",
+        "ai",
+        "api",
+        "case",
+        "customer",
+        "example",
+        "integration",
+        "scenario",
+        "service",
+        "services",
+        "use case"
+      ],
+      "score": 17.5
+    },
+    {
+      "evidence_id": "evidence_00008",
+      "chunk_id": "chunk_00136_80ba843d8127",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Cost management: With scale can come significant cost. AI inference (especially with large model calls) can be expensive at volume. Stage 4 teams monitor with Foundry Control Plane to optimize performance and costs. Some use auto-scaling to handle peak vs. off-peak and implement caching of frequent answers. Consider using cheaper model instances for less critical tasks. We recommend monitoring what drives costs (for example, one agent calling the model too often) and optimizing that in code. Customers highlight the cost advantages: 'Microsoft Azure AI Foundry [now Microsoft Foundry] is very cost-efficient versus going to a GPU provider to run models from open-source libraries. It's 30-40% cheaper with Microsoft than if we tried to do it on our own.' 10 Another partner observed, 'Microsoft Azure AI Foundry [now Microsoft Foundry] makes our whole workflow and AI product development easier. We are still experimenting, but it's probably 25-30% time and cost savings.' 10",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 16,
+        "bbox": [
+          36.0,
+          639.1024,
+          571.7500000000003,
+          534.0900660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "S TAG E 4 Challenges to overcome"
+      ],
+      "categories": [
+        "governance",
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "%",
+        "control",
+        "customer",
+        "customers",
+        "example",
+        "performance",
+        "savings",
+        "source"
+      ],
+      "score": 17.5
+    },
+    {
+      "evidence_id": "evidence_00009",
+      "chunk_id": "chunk_00118_d7d5c59c2314",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Drive adoption of AI agents with workshops and hackathons: Brainstorm agent ideas as a team or work with Microsoft to suggest co-creating a pilot agent code sample with other Microsoft Foundry customers. When Stage 3 is executed well, the organization achieves a kind of AI superpower. Not only can their system answer questions, it can also take actions automatically, bridging AI into operational workflows. This often yields significant ROI. For example, one midmarket ISV company's email agent halved response times and took on 50% of the workload, which translated to direct efficiency gains and better customer service. 1 Similarly, other Foundry customers reported that internal agents started saving employees hours per week on routine tasks. 1 These successes reinforce the business case for AI and typically lead to budget and approval for scaling up.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 13,
+        "bbox": [
+          58.5,
+          325.2313,
+          578.7570000000004,
+          232.21896603415564
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "proof_points"
+      ],
+      "matched_terms": [
+        "%",
+        "case",
+        "customer",
+        "customers",
+        "example"
+      ],
+      "score": 17.5
+    },
+    {
+      "evidence_id": "evidence_00010",
+      "chunk_id": "chunk_00129_c82941a7c7cb",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Enterprise governance, security, and compliance: Stage 4 organizations treat AI with the same governance as other enterprise apps. They apply comprehensive security, using private networking (such as deploying Microsoft Foundry components in a VNet so they're not accessible publicly), while also enforcing identity and access controls for who can publish changes to an agent or model (using Microsoft Entra ID roles) and logging all activities for audits. Many also integrate Content Safety in Foundry Control Plane to filter model inputs/outputs for policy compliance, which is especially important if the AI is customer-facing. Compliance teams are involved for AI use to meet industry regulations (finance, healthcare, etc.), and they appreciate features like data encryption, isolated compute, and traceability of AI decisions. Among genAI leaders, 90% have structured Responsible AI frameworks, 81% have oversight committees, and 80% have monitoring systems in production, indicating that ethics and governance are not just compliance requirements but drivers of trust and scalable AI adoption. 2",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 14,
+        "bbox": [
+          58.5,
+          333.3336,
+          552.5983000000002,
+          204.32126603415554
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "governance",
+        "proof_points"
+      ],
+      "matched_terms": [
+        "%",
+        "case",
+        "control",
+        "customer",
+        "ethics",
+        "governance",
+        "responsible",
+        "security"
+      ],
+      "score": 17.5
+    },
+    {
+      "evidence_id": "evidence_00011",
+      "chunk_id": "chunk_00089_78186c51771f",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "In another case study, YoungWilliams used Azure Machine Learning and Azure Document Intelligence in Foundry Tools to automate public assistance case management, transforming manual workflows into intelligent pipelines. By training models to extract and classify structured data from thousands of forms and faxes, the organization now routes cases to the right departments automatically, accelerating response times and improving service delivery for families nationwide. 9",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 9,
+        "bbox": [
+          72.4108,
+          238.71090000000004,
+          572.3442000000003,
+          181.69856603415565
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Read more about Cognizant"
+      ],
+      "categories": [
+        "overview",
+        "technologies"
+      ],
+      "matched_terms": [
+        "about",
+        "ai",
+        "data",
+        "machine learning",
+        "model"
+      ],
+      "score": 16.5
+    },
+    {
+      "evidence_id": "evidence_00012",
+      "chunk_id": "chunk_00132_d8aed3077787",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "According to our research, many customers in Stage 4 refactor earlier pilots to meet production standards. A quick prototype from Stage 1, once proven useful, might be rebuilt more robustly in Stage 4. Engineers might rewrite the prompt logic more cleanly, set up proper error handling, or integrate it with the company's SSO, among other examples. This is a typical occurrence. The technical debt accumulated during initial experimentation is now being addressed.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 15,
+        "bbox": [
+          202.2372,
+          646.8301,
+          576.4652000000002,
+          577.8177660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "overview",
+        "proof_points"
+      ],
+      "matched_terms": [
+        "case",
+        "company",
+        "customer",
+        "customers",
+        "example"
+      ],
+      "score": 16.5
+    },
+    {
+      "evidence_id": "evidence_00013",
+      "chunk_id": "chunk_00049_68ad303d6332",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "At this exploratory phase, teams frequently face a steep learning curve. They must understand model prompting, evaluate output quality, and avoid pitfalls (like inadvertent data leakage or unexpected API costs). Interviewed customers admit they 'have a lot to learn' and sometimes are unsure if they're leveraging AI tools correctly. However, many experiments stall because they weren't tied to a real business need. 3",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          35.8128,
+          522.7797,
+          573.9628000000004,
+          477.7673660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "S TAG E 1 Challenges to overcome"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "api",
+        "data",
+        "model"
+      ],
+      "score": 16.5
+    },
+    {
+      "evidence_id": "evidence_00014",
+      "chunk_id": "chunk_00062_9e2e3c6c6a51",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "After the initial trial proves the concept of generative AI, the next step is making AI responses relevant and accurate for the business. This means feeding the models with the right context and data. This is where Foundry IQ (powered by Azure AI Search) comes into play. Stage 2 of the AI adoption journey focuses on connecting AI to the organization's knowledge - documents, databases, and domain information - so that the system can move from prototypes to solving real business needs.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          35.8128,
+          657.1024,
+          571.0556000000004,
+          600.0900660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "S TAG E 2 Grounding AI in enterprise data"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "data",
+        "generative",
+        "model"
+      ],
+      "score": 16.5
+    },
+    {
+      "evidence_id": "evidence_00015",
+      "chunk_id": "chunk_00064_8e4a8f6e1c89",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "The hallmark of Stage 2 is securely attaching enterprise data to the model, typically through a retrieval-augmented generation (RAG) pattern. At this stage, organizations can also leverage Azure Machine Learning to build, train, and fine-tune custom models using their own internal datasets. Azure ML supports the full machine learning lifecycle - including data preparation, experimentation, and deployment - helping operationalize AI projects securely and at scale. Integrating Azure ML with knowledge-driven applications further enhances the relevance and impact of AI across the business.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          35.4108,
+          537.1024,
+          577.8462000000005,
+          480.0900660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "S TAG E 2 Grounding AI in enterprise data"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "data",
+        "machine learning",
+        "model"
+      ],
+      "score": 16.5
+    },
+    {
+      "evidence_id": "evidence_00016",
+      "chunk_id": "chunk_00035_a0f64295fbbe",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "At this final stage, organizations are empowered to deploy AI solutions at enterprise scale with robust observability. Having used Azure Machine Learning to train custom models, they can deploy solutions to Azure App Services, Azure Container Apps, and Azure Kubernetes Services to achieve a variety of scenarios. Organizations are also encouraged to leverage Foundry Control Plane to enable continuous monitoring and governance.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          71.8128,
+          191.69849999999997,
+          578.3944000000002,
+          146.68616603415558
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Technologies in focus: Microsoft Azure"
+      ],
+      "categories": [
+        "governance",
+        "offerings",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "control",
+        "governance",
+        "machine learning",
+        "model",
+        "service",
+        "services",
+        "solution",
+        "solutions"
+      ],
+      "score": 15.0
+    },
+    {
+      "evidence_id": "evidence_00017",
+      "chunk_id": "chunk_00171_b634c05d33c6",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "One storefront for pre-built cloud solutions and services",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 19,
+        "bbox": [
+          84.4709,
+          161.515,
+          199.5169,
+          155.19287356321843
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Scaling"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "cloud",
+        "service",
+        "services",
+        "solution",
+        "solutions"
+      ],
+      "score": 15.0
+    },
+    {
+      "evidence_id": "evidence_00018",
+      "chunk_id": "chunk_00187_da1883816b00",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "We stand at an inflection point. Businesses have seen flashes of AI's potential - a chatbot here, a proof-of-concept there - but struggle to translate that into real, deployed solutions at scale. Microsoft Foundry's unified platform is built to solve exactly this, helping organizations go from pilot to production faster using whatever mix of models and tools fit their needs.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 20,
+        "bbox": [
+          36.258,
+          594.0047,
+          572.9012000000016,
+          548.9923660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Conclusion"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "platform",
+        "product",
+        "solution",
+        "solutions"
+      ],
+      "score": 15.0
+    },
+    {
+      "evidence_id": "evidence_00019",
+      "chunk_id": "chunk_00067_b3f055ea5dd9",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Retrieval-augmented generation (RAG) in apps: Many started with a simple chatbot in Stage 1, and then evolved it by injecting relevant context from business data. A financial services team described that once they stood up an internal chat, users immediately wanted it to reference more internal content. By connecting their models to an Azure AI Search index of intranet documents, they enabled the bot to provide company-specific answers rather than generic ones. This pattern - combining a model with a vector search over internal data - is a core scenario and one of the best use cases of this stage.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          390.0,
+          416.9245,
+          574.7300000000001,
+          215.91216603415558
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "offerings",
+        "overview",
+        "technologies",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "ai",
+        "company",
+        "data",
+        "model",
+        "scenario",
+        "service",
+        "services",
+        "use case"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00020",
+      "chunk_id": "chunk_00072_8b3ac6b29661",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Enhanced document processing: Some Stage 2 efforts involve pairing models with enterprise documents for deeper analysis. One consulting company built a system to summarize lengthy accident reports, measuring more than 150 pages containing sensitive data. They used Foundry IQ to ingest the report content and Azure OpenAI to generate summaries, taking care to do this on Azure for privacy, since the data contained private health data. The result was an internal tool that dramatically reduced the time lawyers spent extracting key points from reports. 1",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          306.0,
+          416.9246,
+          554.9800000000002,
+          287.9122660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "governance",
+        "overview",
+        "technologies",
+        "use_cases",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "ai",
+        "company",
+        "data",
+        "model",
+        "privacy",
+        "processing",
+        "reduce",
+        "use case"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00021",
+      "chunk_id": "chunk_00130_e29436dbe010",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Wider deployment and adoption: At this stage, the AI solution is rolled out to a broad user base (could be thousands of employees or customers at scale). For instance, a pharmaceuticals enterprise ended Stage 4 with five departments using Foundry Agent Service and Azure App Services, after initially starting with just the R&D division. 3 Similarly, we see companies launching AI capabilities company-wide or adding an AI feature to a major product line for all customers. The success metrics here move from pilot metrics (like time saved for a small team) to enterprise KPIs. 3 Ultimately, Stage 4 is about embedding AI such that it drives tangible business outcomes at scale, like increasing revenue, reducing costs, accelerating innovation, and more.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 14,
+        "bbox": [
+          58.5,
+          192.33359999999993,
+          556.1389,
+          111.32126603415554
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "offerings",
+        "overview"
+      ],
+      "matched_terms": [
+        "about",
+        "company",
+        "product",
+        "service",
+        "services",
+        "solution"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00022",
+      "chunk_id": "chunk_00066_c4b486e64fb3",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Enterprise Q&A and knowledge bases: Companies can integrate their internal documents into the AI solution. Using Foundry IQ, they can index sources like policy PDFs, SharePoint files, wikis, product manuals, databases, and more. Users can then ask natural language questions and get answers grounded in those sources. A healthcare provider, for example, built a centralized repository of provider data and implemented a search-driven chatbot for queries like ' Show me all diagnostics providers within 15 miles of ZIP 12345. ' Essentially, they turned a static database into an interactive Q&A assistant. 3 This drastically improved how employees retrieve information. For example, an executive vice president of a financial services institution described, 'Our focus with Microsoft Azure AI Foundry [now Microsoft Foundry] has been to develop tools to help our sales team find answers to common questions. Now, salespeople can save 20-30 minutes a day searching for information and can spend that time in client conversations. If we give salespeople back a few hours a week, they can potentially cover three, four, five more clients.' 4",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          58.5,
+          417.3336,
+          370.24700000000024,
+          204.32126603415554
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "offerings",
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "case",
+        "example",
+        "improve",
+        "product",
+        "save",
+        "service",
+        "services",
+        "solution",
+        "source"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00023",
+      "chunk_id": "chunk_00137_50784c3a0870",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Keeping up with rapid changes: AI tech evolves quickly. Stage 4 organizations may struggle to keep their solutions up-to-date - new model versions (GPT-5, GPT-4.1, etc.) or new model, tool, or agent features are deployed frequently. It can feel like aiming at a moving target. Microsoft's own updates (Ignite conferences, tech community posts) are key to watch at Stage 4.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 16,
+        "bbox": [
+          36.0,
+          522.1024,
+          575.8100000000004,
+          477.0900660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "S TAG E 4 Challenges to overcome"
+      ],
+      "categories": [
+        "offerings",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "api",
+        "model",
+        "solution",
+        "solutions"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00024",
+      "chunk_id": "chunk_00150_e5d1b106ae46",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Stage 2 - Grounding with enterprise data and customizing with Azure Machine Learning: This boosts relevance and user trust, turning proofs of concepts into truly useful solutions.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 18,
+        "bbox": [
+          36.0,
+          624.0047,
+          527.3412000000004,
+          602.9923660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Reviewing the four stages of AI adoption"
+      ],
+      "categories": [
+        "offerings",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "data",
+        "machine learning",
+        "solution",
+        "solutions"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00025",
+      "chunk_id": "chunk_00085_f17ab623b334",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Show quick wins with a specific scenario: To encourage adoption of the knowledge-powered system, evangelize a particularly successful use case. For example, highlight how a salesperson used the internal assistant to find an answer in seconds that previously took hours digging through files. 3 These stories build confidence and entice other teams to leverage the new knowledge-driven AI tool.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          58.5,
+          147.33359999999993,
+          552.4867000000002,
+          102.32126603415554
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "recommendations",
+        "scenario",
+        "use case"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00026",
+      "chunk_id": "chunk_00098_68c03c6c1c55",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Domain-specific AI agents: Organizations develop agents tailored to specific workflows or roles. For example, a customer service department might build an 'incident triage agent' that not only answers questions but can log tickets or send follow-up emails. In one case, a retail software provider wanted to automate email support: they created an email triage agent that reads incoming messages, consults order data (via Foundry IQ), and drafts appropriate responses or routes issues to the right team. This agent goes beyond Q&A to take action (classifying and responding to emails) that a human agent would normally handle. 3",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 10,
+        "bbox": [
+          36.0,
+          495.3336,
+          549.1730000000002,
+          426.3212660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "proof_points",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "case",
+        "customer",
+        "example",
+        "use case",
+        "workflow"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00027",
+      "chunk_id": "chunk_00101_a42b6bf574ae",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Early external-facing agents: While most Stage 3 deployments remain internal (for caution and testing), some organizations begin to pilot customer-facing agents in limited settings. For instance, a bank might test an AI agent in its mobile app to help customers navigate FAQs or a software vendor might beta-release an AI feature within its product. These agents need strong guardrails (to protect data and brand), but they represent the first forays into putting AI in front of end users. In recent interviews, several customers indicated these 'on the horizon' plans that they started internally, then noted that, as confidence grew, 'external scenarios and agents are on the horizon.' 3",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 10,
+        "bbox": [
+          36.0,
+          144.33359999999993,
+          553.1100000000002,
+          75.32126603415554
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "proof_points",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "case",
+        "customer",
+        "customers",
+        "scenario",
+        "use case"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00028",
+      "chunk_id": "chunk_00116_333ff326ff79",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Leverage orchestration features, but don't overcomplicate: It's tempting to throw every tool at the agent, but a lean approach often works best initially. Identify the one or two most valuable actions an agent should perform, then implement those first. For instance, enable the CRM lookup and email send if those solve 80% of the use case, before adding more tools. Monitor agent performance and correct any identified errors. (For example, you would do this if the tool response needs formatting or the prompt needs adjusting.) Observability in Foundry Control Plane offers logs and traces to show each agent's decision for debugging.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 13,
+        "bbox": [
+          58.5,
+          475.2313,
+          578.2430000000004,
+          406.2189660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "governance",
+        "proof_points",
+        "use_cases",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "%",
+        "case",
+        "control",
+        "example",
+        "performance",
+        "recommendations",
+        "use case"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00029",
+      "chunk_id": "chunk_00197_963900736c8b",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "1 Generative AI at Scale: Delivering Benefits That Include Increased Revenue, Cost Savings, and Augmented Innovation, CIO Whitepaper",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 20,
+        "bbox": [
+          36.75,
+          287.1321,
+          273.0552999999999,
+          272.8357662239089
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Build with Microsoft Foundry"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "benefit",
+        "increase",
+        "savings"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00030",
+      "chunk_id": "chunk_00142_e4982a305cfa",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Optimize and iterate on models: Teams should regularly evaluate if a model update or fine-tuning could improve performance. Perhaps a smaller, optimized model can handle 70% of queries, and only fall back to GPT-4 for the rest to save cost. Or perhaps new model versions (like GPT-5) dramatically improve results, as is the case for one automotive company that noted, 'Issues we struggled with in GPT-4 were miraculously solved by GPT-5,' justifying the upgrade. 3 Thus, staying on top of model developments and retraining when beneficial are key. Microsoft Foundry makes swapping or fine-tuning models automatic or with minimal coding. For example, development teams can A/B test with a model router to keep AI sharp and in support of business objectives.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 17,
+        "bbox": [
+          58.5,
+          412.9467,
+          550.9828000000007,
+          319.93436603415563
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "%",
+        "case",
+        "example",
+        "improve",
+        "performance",
+        "results",
+        "save"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00031",
+      "chunk_id": "chunk_00114_8baafba6bef9",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Use templates and samples for agents: Foundry Agent Service provides customizable agent code samples (for example, a pre-built helpdesk triage bot). These samples offer best practices, like how to call tools and manage the conversation flow. Development teams can start with a template to accelerate learning. As one user asked, 'What's the one prescriptive guide you wish existed?' Today, the samples are intended to be that guide. This acceleration is echoed by customers: 'We've seen a 30-40% improvement in time to market to build AI agents with Microsoft Azure AI Foundry [now Microsoft Foundry]. Before, we had to stitch together many models. Now we have one silo for development.' 4 Another partner shared, 'Our developers can go super-fast because they can get what they need in Microsoft Azure AI Foundry [now Microsoft Foundry]. They have reusable templates, centralized governance, and integrations, and Microsoft manages the infrastructure. We estimate that we reduce overall development time by 30-40%.' 4",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 13,
+        "bbox": [
+          58.5,
+          673.2313,
+          577.2400000000004,
+          556.2189660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "governance",
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "%",
+        "customer",
+        "customers",
+        "example",
+        "governance",
+        "improve",
+        "reduce"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00032",
+      "chunk_id": "chunk_00042_9bd1f7647f92",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Experimenting with Foundry Models: Teams often begin by calling an OpenAI model (e.g., GPT-4.1, GPT-5 in Foundry Models) to build a chatbot prototype or text generation demo. For many, this means playing with prompts in a sandbox. An internal Microsoft study shows that most development teams using Azure OpenAI for the last 1.5 years typically start with a small internal project. In addition to models from Azure OpenAI, Foundry Models offer the widest selection of models on any cloud, with more than 11,000 foundational, open, reasoning, multimodal, and industry-specific models. 3",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 4,
+        "bbox": [
+          58.5,
+          495.3336,
+          552.9250000000002,
+          426.3212660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "cloud",
+        "model"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00033",
+      "chunk_id": "chunk_00084_e4c612de33b9",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Iterate on relevance tuning: RAG solutions improve with feedback. Monitor what users ask and whether the answers satisfy them. If the AI is pulling wrong docs or missing info, try adjusting your Foundry IQ settings (e.g., add custom synonyms, tune scoring) or enriching your index with additional metadata. Some organizations set up a regular review of AI query logs to continuously refine the knowledge base and prompts, which is a smart habit to develop in Stage 2. Azure Machine Learning could be leveraged to build, train, and finetune custom models using their own internal datasets. By combining Azure ML with enterprise data sources, teams can create more accurate, domain-specific AI solutions that go beyond out-of-the-box capabilities.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          58.5,
+          240.33359999999993,
+          551.7158000000004,
+          159.32126603415554
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "data",
+        "machine learning",
+        "model"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00034",
+      "chunk_id": "chunk_00018_e60a6b00d876",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Nearly every organization is experimenting with AI. In fact, around 80% of companies have piloted generative AI or language model projects yet only about 5% have integrated these into production at scale. 1",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          35.226,
+          670.6047000000001,
+          559.0252000000002,
+          621.0301443405051
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "How can organizations bridge the gap?"
+      ],
+      "categories": [
+        "overview",
+        "technologies"
+      ],
+      "matched_terms": [
+        "about",
+        "ai",
+        "generative",
+        "model"
+      ],
+      "score": 13.5
+    },
+    {
+      "evidence_id": "evidence_00035",
+      "chunk_id": "chunk_00091_f08bb041e4b1",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "By the end of Stage 2, the organization's AI project has typically evolved from a 'cool pilot' to a truly useful assistant, thanks to the infusion of enterprise knowledge and model adaptation. Users trust it more ('it knows our policies, our data'), and usage often increases. At this point, many companies start thinking beyond Q&A to 'What else can the AI do besides just answering questions?' The logical next step is to have the AI take action and handle more complex tasks, which leads to Stage 3: Building intelligent agents and workflows.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 9,
+        "bbox": [
+          36.288,
+          109.0,
+          569.5312000000002,
+          51.98766603415561
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Read more about YoungWillaims"
+      ],
+      "categories": [
+        "overview",
+        "technologies",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "about",
+        "ai",
+        "data",
+        "increase",
+        "model"
+      ],
+      "score": 13.5
+    },
+    {
+      "evidence_id": "evidence_00036",
+      "chunk_id": "chunk_00079_07b537110d38",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Beyond these foundational steps, model fine-tuning and distillation are emerging as critical activities in Stage 2. Finetuning involves adapting pre-trained models to your organization's proprietary data, such as Q&A logs, domain-specific documents, or customer interactions. This process can yield significant accuracy improvements - one customer saw a 30% accuracy jump after fine-tuning GPT on their internal data. 7 Distillation further optimizes models for production, reducing resource requirements while maintaining performance, making it easier to deploy AI solutions at scale.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          36.288,
+          591.1024,
+          575.3912000000004,
+          534.0900660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "S TAG E 2 Challenges to overcome"
+      ],
+      "categories": [
+        "offerings",
+        "proof_points",
+        "technologies",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "%",
+        "ai",
+        "customer",
+        "data",
+        "improve",
+        "model",
+        "performance",
+        "product",
+        "solution",
+        "solutions",
+        "source"
+      ],
+      "score": 13.5
+    },
+    {
+      "evidence_id": "evidence_00037",
+      "chunk_id": "chunk_00063_f083aaad5ba1",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "This stage corresponds to customers who use a mix of AI tools. These organizations have typically moved past experimentation and have an early production use case in mind, often augmenting an existing product or internal workflow with AI. For instance, a midsize ISV might have added an AI-powered search feature to its software, or an enterprise IT team might use Foundry Models plus Foundry IQ to power an internal knowledge base. 3",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          35.4108,
+          591.1024,
+          563.2912000000007,
+          546.0900660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "S TAG E 2 Grounding AI in enterprise data"
+      ],
+      "categories": [
+        "proof_points",
+        "technologies",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "ai",
+        "case",
+        "customer",
+        "customers",
+        "data",
+        "model",
+        "use case",
+        "workflow"
+      ],
+      "score": 13.5
+    },
+    {
+      "evidence_id": "evidence_00038",
+      "chunk_id": "chunk_00075_fe1587c4ba40",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "These quotes highlight two key outcomes of Stage 2: better answers through grounding and a growing vision for AI's role. Once the AI is connected to trusted data, its responses become far more useful and accurate for the business. Employees quickly gain confidence in the tool ('it knows our stuff now'), which drives demand for broader usage. In our interviews, many customers at this stage discovered additional opportunities once they attached knowledge to one use case planning to reuse their 'knowledge retrieval system' for other scenarios and even for customer-facing apps.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          36.0,
+          122.14959999999996,
+          576.7980000000003,
+          65.13726603415557
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "governance",
+        "proof_points",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "case",
+        "customer",
+        "customers",
+        "scenario",
+        "trusted",
+        "use case"
+      ],
+      "score": 13.5
+    },
+    {
+      "evidence_id": "evidence_00039",
+      "chunk_id": "chunk_00119_5c69597a78aa",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "In our example case study, NTT DATA leveraged Microsoft Fabric data agents and Foundry Agent Service to orchestrate agents across multiple domains. These agents enable employees to interact conversationally with enterprise data, trigger insights, and automate decision workflows - all grounded in trusted corporate data. The result: over 50% faster time to market and heightened productivity across functions. 12",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 13,
+        "bbox": [
+          36.2772,
+          191.37580000000003,
+          570.5612000000003,
+          146.36346603415564
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "governance",
+        "proof_points",
+        "use_cases",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "%",
+        "case",
+        "example",
+        "productivity",
+        "recommendations",
+        "trusted",
+        "workflow"
+      ],
+      "score": 13.5
+    },
+    {
+      "evidence_id": "evidence_00040",
+      "chunk_id": "chunk_00125_f99cc5513f87",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Customers in Stage 4 often have multiple teams working on AI. They have multiple projects underway. For example, departments using models and knowledge for internal apps or building agents are now unifying and standardizing these efforts. AI projects blossom into full-scale applications with Azure service integrations.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 14,
+        "bbox": [
+          36.2004,
+          591.1024,
+          570.3912,
+          558.0900660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "S TAG E 4 : Deploying and scaling in production"
+      ],
+      "categories": [
+        "proof_points",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "customer",
+        "customers",
+        "example",
+        "integration",
+        "model"
+      ],
+      "score": 13.5
+    },
+    {
+      "evidence_id": "evidence_00041",
+      "chunk_id": "chunk_00052_5d05fed9e3d3",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Leverage the quickstart AI solution templates in Microsoft Foundry: To accelerate development, Foundry offers customizable, out-of-the-box code samples, pre-integrated Azure services, and GitHub-hosted quickstart guides. Development teams can skip setup and focus on outcomes (like Getting started with AI chat).",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          58.5,
+          358.0109,
+          552.2333000000002,
+          324.9985660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "service",
+        "services",
+        "solution"
+      ],
+      "score": 13.0
+    },
+    {
+      "evidence_id": "evidence_00042",
+      "chunk_id": "chunk_00051_ed386d67dded",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Start with a targeted, low-risk use case: Identify a genuine business problem that a small generative AI solution could help (e.g., internal knowledge lookup, automating part of a workflow). Start with a targeted use case - successful implementation of one use case often sets the foundation for expansion to others. Keep the scope focused to deliver a quick win.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          58.5,
+          415.011,
+          555.3680000000002,
+          369.9985660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "recommendations",
+        "use case",
+        "workflow"
+      ],
+      "score": 13.0
+    },
+    {
+      "evidence_id": "evidence_00043",
+      "chunk_id": "chunk_00154_0617d0d55170",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Champion a cross-functional AI team: The most successful cases of customers had a blend of stakeholders - IT, developers, business SMEs, and executive sponsors - collaborating from pilot to scale. This provides technical robustness, business relevance, and leadership support at each stage.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 18,
+        "bbox": [
+          232.52,
+          482.6492,
+          577.7440000000004,
+          437.6368660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Reviewing the four stages of AI adoption"
+      ],
+      "categories": [
+        "proof_points"
+      ],
+      "matched_terms": [
+        "case",
+        "customer",
+        "customers"
+      ],
+      "score": 13.0
+    },
+    {
+      "evidence_id": "evidence_00044",
+      "chunk_id": "chunk_00036_3c913d09a981",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Each stage of the AI adoption journey comes with distinct goals, challenges, and best practices. In the chapters ahead, we will explore each stage, incorporating direct insights from customer interviews and highlighting exemplary use cases. We'll also provide strategic recommendations throughout to help technical decision-makers deploy and provision the right models and agents, making it easier for organizations to effectively implement pilots and scale solutions to production.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          36.288,
+          130.81410000000005,
+          576.3212000000003,
+          85.80176603415555
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Technologies in focus: Microsoft Azure"
+      ],
+      "categories": [
+        "offerings",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "product",
+        "recommendations",
+        "solution",
+        "solutions",
+        "use case"
+      ],
+      "score": 12.0
+    },
+    {
+      "evidence_id": "evidence_00045",
+      "chunk_id": "chunk_00026_2d612bd0ec55",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "To validate use cases, teams typically start their AI journey with generative models (e.g., Azure OpenAI in Foundry Models) and Foundry Tools like speech-to-text in Azure Speech or ORC in Azure Vision.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          71.4108,
+          422.1781,
+          571.3808000000004,
+          401.1657660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Technologies in focus: Foundry Models and Foundry Tools"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "generative",
+        "model"
+      ],
+      "score": 12.0
+    },
+    {
+      "evidence_id": "evidence_00046",
+      "chunk_id": "chunk_00115_aa9e3c9a74f7",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Start internal, then expand externally: Keep agents in internal pilot mode until you've resolved any issues. This was a prevalent strategy shared by Stage 3 customers in our interviews: nearly all had internal agents first to mitigate accuracy/security issues and gather feedback in a safe setting. Once the agent performs well and guardrails like content filters are put in place, test the agent with a small external user group or specific customer scenario. This phased approach builds trust with stakeholders (and regulators, if applicable) before a wide release.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 13,
+        "bbox": [
+          58.5,
+          544.2313,
+          568.5000000000003,
+          487.2189660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "governance",
+        "overview",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "recommendations",
+        "scenario",
+        "security",
+        "strategy"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00047",
+      "chunk_id": "chunk_00117_5e3ce5ad345a",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Incorporate human oversight for critical tasks: In Stage 3, AI is directly acting on business processes, so a human-in-the-loop mechanism is wise for high-stakes scenarios. For example, configure the agent to mark certain outputs as 'draft' for a human to approve as the previous midmarket ISV company likely did for some email responses, or set thresholds where the agent hands off to a person. This approach captures efficiency gains while maintaining assurance.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 13,
+        "bbox": [
+          58.5,
+          394.2313,
+          569.2800000000002,
+          337.2189660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "overview",
+        "use_cases",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "company",
+        "efficiency",
+        "recommendations",
+        "scenario"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00048",
+      "chunk_id": "chunk_00138_ae31a09602bc",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "User adoption and change management: Rolling out AI to large user populations requires training and change management. Some employees might be skeptical or slow to trust the AI solutions. Stage 4 initiatives should include user education - show users how the AI works, clarify it's there to assist (not replace jobs, which is often a concern), and share success stories. Collect user feedback continually and improve the UX of your designed AI solutions. Essentially, ensure the AI is actually being used and delivering the expected value at scale, not just enabled.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 16,
+        "bbox": [
+          36.0,
+          465.1024,
+          575.4000000000002,
+          408.0900660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "S TAG E 4 Challenges to overcome"
+      ],
+      "categories": [
+        "offerings",
+        "overview",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "improve",
+        "solution",
+        "solutions",
+        "value"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00049",
+      "chunk_id": "chunk_00043_130e50a4cbe8",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Trialing Foundry Tools: Early trials often include simple uses of Foundry Tools, like form recognition and translation, as standalone tests. For example, one automotive firm first tried Azure Translator in Foundry Tools to handle multilanguage report data. According to the organization, 'The first time they used an Azure OpenAI endpoint, they found it easy to integrate with Power BI.' This enabled them to quickly process data in different languages. 4 Additionally, a financial services team stood up an internal chat on their intranet for document Q&A and reported that 'users were excited to not have to do monotonous tasks like summarizing PDFs' once they tried it. 3",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 4,
+        "bbox": [
+          58.5,
+          414.3336,
+          550.7200000000004,
+          333.3212660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "service",
+        "services"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00050",
+      "chunk_id": "chunk_00143_678b070f247f",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Expand use cases and drive platform stickiness: Stage 4 is not an endpoint - it's an ongoing expansion. Perhaps your success with an internal agent can be extended to customer-facing scenarios (with appropriate safeguards). A Microsoft survey indicated many Foundry customers remain unaware of other services beyond the ones they started with. So, if you began with Azure OpenAI and Foundry IQ (powered by Azure AI Search), consider trying Azure Speech for a voice interface or Azure Document Intelligence to process forms. Continuously evangelize internally how the Foundry ecosystem (and its integrations like Power Platform or Dynamics 365 connectors, if relevant) can be leveraged. This helps achieve the vision of an AI-frontier organization.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 17,
+        "bbox": [
+          58.5,
+          307.9467,
+          547.0950000000009,
+          214.93436603415557
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "offerings",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "platform",
+        "recommendations",
+        "scenario",
+        "service",
+        "services",
+        "use case"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00051",
+      "chunk_id": "chunk_00020_74ab967cde43",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Organizations with advanced genAI readiness outperform their peers by 47-64% across operational efficiency, customer experience, innovation speed, workforce productivity, and revenue growth. 2",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          36.0,
+          580.4047,
+          577.5000000000002,
+          559.3923660341557
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "How can organizations bridge the gap?"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "efficiency",
+        "productivity"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00052",
+      "chunk_id": "chunk_00054_c09a28ef92e8",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Early successes with Microsoft Foundry often translate directly into developer productivity gains. As one CTO in the software sector shared, 'Our engineering teams use Microsoft Azure AI Foundry [now Microsoft Foundry] with [Microsoft] Copilot for coding assistance, and it saves them 20-30% of their time.' 5",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          36.2004,
+          238.3555,
+          573.5028000000003,
+          205.34316603415562
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "productivity",
+        "save"
+      ],
+      "score": 10.5
+    },
+    {
+      "evidence_id": "evidence_00053",
+      "chunk_id": "chunk_00083_dad2745fa6ce",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Experiment and iterate: Successful model customization depends on robust data preparation and ongoing experimentation. Teams should test different chunk sizes, embedding strategies, and evaluation metrics to optimize both RAG and fine-tuned models for their specific use cases.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          58.5,
+          285.3336,
+          547.5753000000001,
+          252.32126603415554
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "recommendations",
+        "use case"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00054",
+      "chunk_id": "chunk_00082_393cbddda990",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Data governance and security: As you ingest enterprise content, leverage Azure's security - set up rolebased access so the AI only serves data that the user is permitted to see. Foundry IQ integrates with Microsoft Purview and Entra ID, which customers in this stage found essential for clearing compliance checks. Also, use content filters to avoid exposing any sensitive text inadvertently.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          58.5,
+          342.3336,
+          555.1790000000004,
+          297.3212660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "governance",
+        "security"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00055",
+      "chunk_id": "chunk_00040_a2caafff6cf0",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Many journeys begin with top-down enthusiasm (driven by AI buzz), leading to a manageable pilot project to test what's possible. Choosing the right first use case is critical - it should be something impactful enough to demonstrate value, yet feasible enough to implement quickly. Early successes often include an internal knowledge chatbot to query company policies, an AI tool to summarize reports or support tickets, or a simple workflow helper to assist with tasks like generating draft emails.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 4,
+        "bbox": [
+          36.258,
+          615.1024,
+          577.1976000000004,
+          558.0900660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "S TAG E 1 Experimenting and early pilots"
+      ],
+      "categories": [
+        "overview",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "company",
+        "use case",
+        "value",
+        "workflow"
+      ],
+      "score": 9.0
+    },
+    {
+      "evidence_id": "evidence_00056",
+      "chunk_id": "chunk_00188_69f599f6b68f",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "By encouraging model experimentation, grounding with knowledge, integrating agentic capabilities, and embracing the broader Azure ecosystem to support AI app and agent deployment, enterprises can turn pilots into transformative solutions. The journey is iterative and sometimes non-linear, but each step builds momentum. With the right strategy and the capabilities of Microsoft Foundry, AI adoption becomes a continuous cycle of value creation - guiding organizations to not only adopt AI, but to truly embed it into the fabric of businesses.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 20,
+        "bbox": [
+          36.0552,
+          540.0047,
+          569.1962000000017,
+          482.9923660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Conclusion"
+      ],
+      "categories": [
+        "overview"
+      ],
+      "matched_terms": [
+        "strategy",
+        "value"
+      ],
+      "score": 9.0
+    },
+    {
+      "evidence_id": "evidence_00057",
+      "chunk_id": "chunk_00106_8bd176511407",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "'We use Foundry Agent Service to build and deploy agents. For one use case, we connected tools like Logic Apps and our own APIs so the agent could orchestrate an entire workflow. The first few hours were rough onboarding had some sticking points - but templates helped. Now the agent can pull data from our ERP and draft a response automatically.'",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 11,
+        "bbox": [
+          55.0,
+          376.3336,
+          552.3300000000002,
+          331.3495027128157
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "use case",
+        "workflow"
+      ],
+      "score": 9.0
+    },
+    {
+      "evidence_id": "evidence_00058",
+      "chunk_id": "chunk_00071_225ece3a6330",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Domain-specific knowledge assistants: Beyond general FAQs, organizations build assistants tailored to specific domains using their internal data. For example, an engineering firm created an AI assistant on top of their employee expertise database stored in Azure Cosmos DB. By indexing resumes and past project data, they enabled queries like, ' Who in our company has experience in cable bridge design in California? ' -which helped staff project teams more quickly. 3 This use case shows how attaching the right corpus, in this case employee skill profiles, can unlock a novel solution for a business.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          36.0,
+          416.9246,
+          290.354,
+          275.91226603415566
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "overview"
+      ],
+      "matched_terms": [
+        "company"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00059",
+      "chunk_id": "chunk_00149_c5f34a125002",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Stage 1 - Experimenting and early pilots: Start small with a targeted pilot (e.g., internal chatbot), using Foundry Models and Foundry Tools. Establish value and get initial buy-in.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 18,
+        "bbox": [
+          36.0,
+          654.0047,
+          526.0478000000003,
+          632.9923660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Reviewing the four stages of AI adoption"
+      ],
+      "categories": [
+        "overview",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "value"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00060",
+      "chunk_id": "chunk_00021_74fbbecb5481",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "While only 17.7% of organizations are considered genAI leaders, these leaders generate 56% more value from AI than their peers. 2",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          36.0,
+          556.4047,
+          565.2700000000003,
+          535.3923660341557
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "How can organizations bridge the gap?"
+      ],
+      "categories": [
+        "overview",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "value"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00061",
+      "chunk_id": "chunk_00081_936bf02832cf",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Bring your data early: One best practice is to incorporate proprietary data into your AI project as soon as possible. Microsoft's experts note that grounding AI in internal knowledge can yield significant accuracy gains. (One customer saw a 30% accuracy jump after fine-tuning GPT on their Q&A logs.) 3 Use Foundry IQ to connect to data sources (documents, wikis, databases) and keep that index updated. This helps to ensure your pilot doesn't stagnate with generic answers. Leverage Foundry tools to fine-tune models with your organization's data. As one CEO explained, 'We have seen both accuracy improvements and performance improvements when we fine-tune models with Microsoft Azure AI Foundry [now Microsoft Foundry].' Another technology leader added, 'We definitely see an improvement in model accuracy with Microsoft Azure AI Foundry [now Microsoft Foundry] with the proper data. It's an easy way to do the fine-tuning work, but you need to know how to fine-tune and have the right data scientists.' 4",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          58.5,
+          471.3336,
+          555.8110000000004,
+          354.3212660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "improve",
+        "performance"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00062",
+      "chunk_id": "chunk_00127_a0a546428413",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Robust DevOps and MLOps for AI: Our internal research showed 63% of high-maturity organizations implement observability metrics for AI. 13 That means they have dashboards to track model accuracy, latency, usage trends, and more. Foundry Control Plane provides this out-of-the-box, and Stage 4 users heavily rely on it for continuous monitoring. In addition, AI projects are moved into the standard IT pipeline. Teams use Azure DevOps/GitHub for version control and CI/CD of their AI code (prompts, agent configs, etc.). Many high-maturity orgs also implement evaluation frameworks and regular performance testing for their models. 3",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 14,
+        "bbox": [
+          58.5,
+          495.3336,
+          548.69237,
+          426.3212660341556
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "governance",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "control",
+        "performance"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00063",
+      "chunk_id": "chunk_00204_8ee28dbe1044",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "8 Cognizant makes performance management more effective and meaningful with Microsoft Azure Machine Learning, Microsoft Customer Stories",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 20,
+        "bbox": [
+          36.8928,
+          225.5321,
+          270.3791,
+          211.23576622390897
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Build with Microsoft Foundry"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "performance"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00064",
+      "chunk_id": "chunk_00095_4d23a5b841e2",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Having a knowledgeable AI that can converse is powerful, but organizations soon want to push further - can the AI do things on our behalf? Stage 3 is about transforming AI from a passive assistant into an active agent that can autonomously and with human oversight perform tasks, integrate into workflows, and orchestrate multiple steps or tools. This is enabled by Foundry Agent Service, which guides development teams to build multistep conversational agents with tool use, API calls, and logic, and connect them easily to other Azure services or custom APIs.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 10,
+        "bbox": [
+          36.1908,
+          657.1024,
+          578.5882000000001,
+          600.0900660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Building intelligent agents and workflows"
+      ],
+      "categories": [
+        "overview"
+      ],
+      "matched_terms": [
+        "about"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00065",
+      "chunk_id": "chunk_00103_5acd2be606e0",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "One exemplary story of Stage 3 in action is that of a midmarket ISV. Initially, the company tried to code an AI solution itself with open-source models, but it fell short in accuracy and maintenance. By using Foundry's integrated approach in Stages 2 and 3, the ISV very quickly got an agent-driven solution working. In their own words, 'They moved to Azure AI Foundry [now Microsoft Foundry], using GPT-4 for understanding emails, and used Foundry Agent Service to draft responses… [which they] connected to their CRM via Foundry IQ… [They then] built a functional AI email assistant in a few weeks, not months.' In A/B tests, the AI agent handled 50% of incoming emails with minimal human intervention, cutting average response times from hours to minutes. This led the ISV CEO to remark that, with Microsoft Foundry, 'we didn't have to become AI experts or build an MLops stack from scratch - it was all there. It just worked.' 3 That quote underscores the value of Stage 3 integration: By leveraging Foundry's ready-made agent tools and Azure's platform, organizations can focus on the business logic of their AI agent rather than reinventing infrastructure.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 11,
+        "bbox": [
+          36.0,
+          615.0446,
+          577.0311000000002,
+          498.0322660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "overview"
+      ],
+      "matched_terms": [
+        "company",
+        "value"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00066",
+      "chunk_id": "chunk_00121_752bdea38d6e",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Now the development team stands on the threshold of Stage 4, where they will begin to scale solutions broadly and embed them into the enterprise's IT fabric with reliability, governance, and performance.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 13,
+        "bbox": [
+          36.288,
+          72.66489999999999,
+          549.9250000000004,
+          51.6525660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Read more about NTT DATA"
+      ],
+      "categories": [
+        "governance",
+        "overview"
+      ],
+      "matched_terms": [
+        "about",
+        "governance"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00067",
+      "chunk_id": "chunk_00144_f24eddbac5f5",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Maintain governance and oversight: As AI becomes widespread, an AI governance committee or review process is critical. This group should review things like: Are AI outputs adhering to our responsible AI guidelines? Do we have processes if the AI makes a harmful mistake? Do we comply with emerging regulations (e.g., data residency, AI transparency requirements)? Foundry provides tooling like content moderation, tracing, and logs for audits. Consider implementing 'watermarking' or disclaimers in user-facing responses to indicate AI-generated content, which is increasingly viewed as a best practice. Essentially, keep your AI deployment not just scalable and efficient, but also responsible and trustworthy at scale.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 17,
+        "bbox": [
+          58.5,
+          202.94669999999996,
+          555.5430000000008,
+          121.93436603415557
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "governance",
+        "responsible"
+      ],
+      "score": 7.0
+    },
+    {
+      "evidence_id": "evidence_00068",
+      "chunk_id": "chunk_00153_e6deba1a7fd6",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Each stage builds on the previous, and thanks to the unified Foundry portal, SDK, and API, this progression can be achieved incrementally. Foundry integrates all the necessary pieces - models, agents, tools, and control plane - so that advancing through the stages is more a matter of turning on the next module than starting from scratch at each step.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 18,
+        "bbox": [
+          36.0,
+          524.6492,
+          560.0050000000002,
+          491.6368660341556
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Reviewing the four stages of AI adoption"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "control"
+      ],
+      "score": 6.0
+    },
+    {
+      "evidence_id": "evidence_00069",
+      "chunk_id": "chunk_00099_8f6433032e2f",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Tool integration and automation: Foundry Agent Service is built for interoperability, enabling organizations to create useful agents that understand and act on real-time business data and events across their ecosystems. At the heart of this capability is support for Model Context Protocol (MCP) - an open standard that acts as a universal connector for agents. MCP standardizes how agents discover and invoke external tools, APIs, and data sources. This allows agents to dynamically call tools hosted on any MCP-compliant server - whether it's querying a database, invoking a workflow, or fetching contextual data - without writing brittle, custom integration code. Organizations can reuse MCP-enabled tools across projects and enforce security policies consistently, all while delivering richer, more integrated experiences. Developers can find, connect, and manage public and private MCP tools for agents from a single, secure interface within Foundry Tools. Foundry Tools also provides access to pre-built tools for over 1,400 business systems like SAP, Salesforce, and HubSpot; data sources such as Bing, SharePoint, and Microsoft Fabric; and out-of-the-box capabilities for transcription, translation, voice, and intelligent document processing to support rapid agent development. 10",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 10,
+        "bbox": [
+          36.0,
+          414.3336,
+          555.9340000000001,
+          273.32126603415554
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Common use cases to explore"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "compliant",
+        "security"
+      ],
+      "score": 5.5
+    },
+    {
+      "evidence_id": "evidence_00070",
+      "chunk_id": "chunk_00183_5208a93ef009",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "You're producing measurable cloud and AI value through strong processes and governance",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 19,
+        "bbox": [
+          490.436,
+          426.8141,
+          563.2100000000002,
+          364.70299943074
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Realizing"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "governance"
+      ],
+      "score": 4.5
+    },
+    {
+      "evidence_id": "evidence_00071",
+      "chunk_id": "chunk_00141_b37efb5338dc",
+      "company_id": "azure",
+      "role": "sender",
+      "text": "Implement full-stack monitoring and observability: By now, it is crucial to have telemetry at every layer. Use Observability in Foundry Control Plane for model/agent telemetry (latencies, success rates, content filters triggered, etc.). Use Application Insights or Azure Monitor for the surrounding app (HTTP request rates, exceptions). Monitor infrastructure (CPU/GPU usage, memory) if on AKS or VMs. And set up alerts on key metrics (like a sudden drop in answer accuracy or a spike in error rate) so the team is notified to investigate. High-performing orgs treat this like a DevOps practice, and some even have an operational dashboard as part of their Network Operations Center, given how mission-critical the AI system becomes.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 17,
+        "bbox": [
+          58.5,
+          505.9467,
+          551.758000000001,
+          424.93436603415563
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Strategic recommendations"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "control"
+      ],
+      "score": 4.0
+    }
+  ],
+  "warnings": [],
+  "curator_name": "deterministic_company_context_curator"
+}

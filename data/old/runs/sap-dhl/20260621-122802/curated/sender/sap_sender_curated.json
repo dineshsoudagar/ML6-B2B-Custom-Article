@@ -1,0 +1,3674 @@
+{
+  "company_id": "sap",
+  "role": "sender",
+  "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+  "curated_at": "2026-06-21T12:30:20.948886+00:00",
+  "input_stats": {
+    "chunks": 602,
+    "images": 46
+  },
+  "sections": [
+    {
+      "section_id": "sender_overview",
+      "title": "Overview",
+      "category": "overview",
+      "role": "sender",
+      "description": "Extracted company positioning and high-level context.",
+      "evidence_ids": [
+        "evidence_00002",
+        "evidence_00006",
+        "evidence_00020",
+        "evidence_00021",
+        "evidence_00003",
+        "evidence_00004",
+        "evidence_00011",
+        "evidence_00030",
+        "evidence_00031",
+        "evidence_00005",
+        "evidence_00013",
+        "evidence_00007",
+        "evidence_00008",
+        "evidence_00022",
+        "evidence_00023",
+        "evidence_00048",
+        "evidence_00049",
+        "evidence_00050",
+        "evidence_00051",
+        "evidence_00009"
+      ],
+      "highlights": [
+        "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance",
+        "Unlock insights with AI-infused SAP Data & Analytics Portfolio",
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers",
+        "It's time to realize your potential with Business AI from SAP",
+        "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis"
+      ]
+    },
+    {
+      "section_id": "sender_offerings",
+      "title": "Offerings",
+      "category": "offerings",
+      "role": "sender",
+      "description": "Products, services, platforms, and capabilities the sender can pitch.",
+      "evidence_ids": [
+        "evidence_00001",
+        "evidence_00009",
+        "evidence_00005",
+        "evidence_00013",
+        "evidence_00014",
+        "evidence_00024",
+        "evidence_00003",
+        "evidence_00004",
+        "evidence_00011",
+        "evidence_00032",
+        "evidence_00033",
+        "evidence_00034",
+        "evidence_00035",
+        "evidence_00006",
+        "evidence_00022",
+        "evidence_00025",
+        "evidence_00050",
+        "evidence_00052",
+        "evidence_00055",
+        "evidence_00056"
+      ],
+      "highlights": [
+        "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+        "Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+        "Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data.",
+        "\"With support from SAP, we have been able to extend the functionality in SAP SuccessFactors solutions to create an innovative solution that helps employees identify and develop the skills that will be Vital in the digital world and the future of our company\"",
+        "BTP Cloud Platform Enterprise Agreement"
+      ]
+    },
+    {
+      "section_id": "sender_use_cases",
+      "title": "Use Cases",
+      "category": "use_cases",
+      "role": "sender",
+      "description": "Concrete business scenarios, workflows, and application areas.",
+      "evidence_ids": [
+        "evidence_00003",
+        "evidence_00001",
+        "evidence_00041",
+        "evidence_00042",
+        "evidence_00048",
+        "evidence_00049",
+        "evidence_00057",
+        "evidence_00032",
+        "evidence_00074",
+        "evidence_00075",
+        "evidence_00076",
+        "evidence_00077",
+        "evidence_00078",
+        "evidence_00079",
+        "evidence_00058",
+        "evidence_00059",
+        "evidence_00060",
+        "evidence_00081",
+        "evidence_00082",
+        "evidence_00083"
+      ],
+      "highlights": [
+        "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis",
+        "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+        "Automatically extract information and safe to the system",
+        "Final Processing & exception handling if needed",
+        "Today, SAP offers a large catalogue of AI-powered scenarios across all business functions"
+      ]
+    },
+    {
+      "section_id": "sender_value_propositions",
+      "title": "Value Propositions",
+      "category": "value_propositions",
+      "role": "sender",
+      "description": "Business outcomes, efficiency gains, and measurable value claims.",
+      "evidence_ids": [
+        "evidence_00002",
+        "evidence_00026",
+        "evidence_00003",
+        "evidence_00011",
+        "evidence_00030",
+        "evidence_00036",
+        "evidence_00037",
+        "evidence_00038",
+        "evidence_00043",
+        "evidence_00020",
+        "evidence_00053",
+        "evidence_00054",
+        "evidence_00061",
+        "evidence_00062",
+        "evidence_00063",
+        "evidence_00039",
+        "evidence_00070",
+        "evidence_00071",
+        "evidence_00072",
+        "evidence_00073"
+      ],
+      "highlights": [
+        "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance",
+        "1 Source: McKinsey, State of AI in 2023, 1,684 participants globally. Answers shown above only respondents who stated seeing increase in revenue or decrease in costs",
+        "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis",
+        "Customers already benefit from artificial intelligence capabilities as part of SAP's Cloud applications and will soon be able to unlock new premium features",
+        "AI represents a huge value creation potential across industries, many organizations are actively looking into expanding their adoption"
+      ]
+    },
+    {
+      "section_id": "sender_technologies",
+      "title": "Technologies",
+      "category": "technologies",
+      "role": "sender",
+      "description": "Technical capabilities, AI/data/cloud/integration signals, and architecture cues.",
+      "evidence_ids": [
+        "evidence_00004",
+        "evidence_00005",
+        "evidence_00008",
+        "evidence_00006",
+        "evidence_00010",
+        "evidence_00012",
+        "evidence_00015",
+        "evidence_00016",
+        "evidence_00017",
+        "evidence_00018",
+        "evidence_00022",
+        "evidence_00023",
+        "evidence_00025",
+        "evidence_00027",
+        "evidence_00002",
+        "evidence_00011",
+        "evidence_00030",
+        "evidence_00036",
+        "evidence_00044",
+        "evidence_00045"
+      ],
+      "highlights": [
+        "Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language",
+        "Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data.",
+        "Explore models and engineer better prompts with generative AI hub playground in SAP AI Launchpad",
+        "Unlock insights with AI-infused SAP Data & Analytics Portfolio",
+        "SAP ensures that no customer data is used by third-party vendors to train foundation models."
+      ]
+    },
+    {
+      "section_id": "sender_proof_points",
+      "title": "Proof Points",
+      "category": "proof_points",
+      "role": "sender",
+      "description": "Evidence, customer references, examples, benchmarks, and market facts.",
+      "evidence_ids": [
+        "evidence_00002",
+        "evidence_00007",
+        "evidence_00011",
+        "evidence_00019",
+        "evidence_00020",
+        "evidence_00028",
+        "evidence_00003",
+        "evidence_00039",
+        "evidence_00046",
+        "evidence_00047",
+        "evidence_00045",
+        "evidence_00026",
+        "evidence_00061",
+        "evidence_00064",
+        "evidence_00058",
+        "evidence_00062",
+        "evidence_00059",
+        "evidence_00063",
+        "evidence_00060",
+        "evidence_00065"
+      ],
+      "highlights": [
+        "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance",
+        "Customers wanting to adopt Business AI Desire Real Business Results",
+        "Customers already benefit from artificial intelligence capabilities as part of SAP's Cloud applications and will soon be able to unlock new premium features",
+        "78% Completion rate for recommended trainings, delivering targeted skills to complete employee profiles",
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ]
+    },
+    {
+      "section_id": "sender_governance",
+      "title": "Governance",
+      "category": "governance",
+      "role": "sender",
+      "description": "Trust, compliance, security, privacy, and responsible AI claims.",
+      "evidence_ids": [
+        "evidence_00002",
+        "evidence_00029",
+        "evidence_00040",
+        "evidence_00005",
+        "evidence_00066",
+        "evidence_00067",
+        "evidence_00068",
+        "evidence_00069",
+        "evidence_00012",
+        "evidence_00080",
+        "evidence_00084",
+        "evidence_00085",
+        "evidence_00086",
+        "evidence_00087"
+      ],
+      "highlights": [
+        "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance",
+        "Governance model with external AI ethics advisors and cross-functional operationalization",
+        "AI built on leading ethics and privacy standards",
+        "Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data.",
+        "Maintain full control over decisionmaking and your data privacy Joule"
+      ]
+    }
+  ],
+  "visual_assets": [
+    {
+      "asset_id": "asset_00001",
+      "image_id": "chunk_00001_cc3538d9982d",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p001_raw_sap-business-ai_001.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 1. Image size 973x136 px. Nearby text: SAP Business AI Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 1,
+        "bbox": [
+          44.519203186035156,
+          482.0270576477051,
+          530.8680419921875,
+          413.85984802246094
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/0",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "SAP Business AI",
+        "width": 973,
+        "height": 136,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00002",
+      "image_id": "chunk_00002_9f46df777eff",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p001_raw_sap-business-ai_002.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 1. Image size 1915x634 px. Nearby text: SAP Business AI Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 1,
+        "bbox": [
+          0.2590370178222656,
+          317.405517578125,
+          958.1912231445312,
+          0.36712646484375
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/1",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "SAP Business AI",
+        "width": 1915,
+        "height": 634,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00003",
+      "image_id": "chunk_00003_c6321493e09f",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p003_raw_26-average-across-function-supply-chain-management_003.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 3. Image size 1778x699 px. Nearby text: 26% | Average across | Function | Supply Chain | Management Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 3,
+        "bbox": [
+          21.356706619262695,
+          394.33592224121094,
+          910.3780517578125,
+          45.213165283203125
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/2",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "26% | Average across | Function | Supply Chain | Management",
+        "width": 1778,
+        "height": 699,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00004",
+      "image_id": "chunk_00004_6576279d2491",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p004_raw_customers-wanting-to-adopt-business-ai-desire-real-business-resu_004.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 4. Image size 481x480 px. Nearby text: Customers wanting to adopt Business AI Desire Real Business Results Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 4,
+        "bbox": [
+          53.8154411315918,
+          297.2528991699219,
+          294.418212890625,
+          57.4178466796875
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/3",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Customers wanting to adopt Business AI Desire Real Business Results",
+        "width": 481,
+        "height": 480,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00005",
+      "image_id": "chunk_00005_cd0ab6bb310b",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p004_raw_customers-wanting-to-adopt-business-ai-desire-real-business-resu_005.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 4. Image size 481x477 px. Nearby text: Customers wanting to adopt Business AI Desire Real Business Results Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 4,
+        "bbox": [
+          361.5979309082031,
+          375.29124450683594,
+          602.163818359375,
+          136.97158813476562
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/4",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Customers wanting to adopt Business AI Desire Real Business Results",
+        "width": 481,
+        "height": 477,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00006",
+      "image_id": "chunk_00006_963a51e78b14",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p004_raw_customers-wanting-to-adopt-business-ai-desire-real-business-resu_006.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 4. Image size 479x480 px. Nearby text: Customers wanting to adopt Business AI Desire Real Business Results Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 4,
+        "bbox": [
+          668.3563232421875,
+          308.1245422363281,
+          907.8289794921875,
+          67.95846557617188
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/5",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Customers wanting to adopt Business AI Desire Real Business Results",
+        "width": 479,
+        "height": 480,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00007",
+      "image_id": "chunk_00007_75efbfaf3c57",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p005_raw_sap-business-ai-relevant-reliable-responsible_007.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 5. Image size 1264x781 px. Nearby text: SAP Business AI | Relevant | Reliable | Responsible Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 5,
+        "bbox": [
+          180.00389099121094,
+          436.52274322509766,
+          812.0188598632812,
+          45.9351806640625
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/6",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "SAP Business AI | Relevant | Reliable | Responsible",
+        "width": 1264,
+        "height": 781,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00008",
+      "image_id": "chunk_00008_b8c8fd0a40ea",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p006_raw_sap-r-1-sap-r-3-sap-pioneers-enterprises-symbolic-ai-based-on-ru_008.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 6. Image size 1777x864 px. Nearby text: SAP R/1 | SAP R/3 | SAP pioneers enterprises symbolic AI based on rules, deterministic programming & experts system | Advanced and predictive analytics, forecasting, operations research | SAP Business Suite Internet and mobile Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 6,
+        "bbox": [
+          37.28053283691406,
+          472.6806335449219,
+          925.9247436523438,
+          40.54791259765625
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/7",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "SAP R/1 | SAP R/3 | SAP pioneers enterprises symbolic AI based on rules, deterministic programming & experts system | Advanced and predictive analytics, forecasting, operations research | SAP Business Suite Internet and mobile",
+        "width": 1777,
+        "height": 864,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00009",
+      "image_id": "chunk_00009_8dc407fecfdf",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p007_raw_our-business-ai-is-embedded-across-the-portfolio-cloud-erp-a-cop_009.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 7. Image size 1740x717 px. Nearby text: Our business AI is embedded across the portfolio | Cloud ERP | A copilot that truly understands your business | Joule Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 7,
+        "bbox": [
+          45.87676239013672,
+          418.9095458984375,
+          915.845458984375,
+          60.28680419921875
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/8",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Our business AI is embedded across the portfolio | Cloud ERP | A copilot that truly understands your business | Joule",
+        "width": 1740,
+        "height": 717,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00010",
+      "image_id": "chunk_00010_e4d9d7de23ea",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p008_raw_spend-management-business-network-customer-relationship_010.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 8. Image size 1718x600 px. Nearby text: Spend | management & | business network | Customer | relationship Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 8,
+        "bbox": [
+          39.1380500793457,
+          401.3556213378906,
+          898.0840454101562,
+          101.35064697265625
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/9",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Spend | management & | business network | Customer | relationship",
+        "width": 1718,
+        "height": 600,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00011",
+      "image_id": "chunk_00012_d84516b71f51",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p010_raw_extraction-of-all-relevant-information-automatically-from-the-do_012.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 10. Image size 299x739 px. Nearby text: Extraction of all relevant information automatically from the document e.g., Delivery note and post data to the system | Automating processing incl. Checks | System can flag exceptions in freight orders, allowing clerks in the back-office to handle them and speed up the process for trucks without exceptions | Benefits | Automated checks can be conducted with greater accuracy, minimizing errors and reducing the time required for manual checks Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          24.676916122436523,
+          412.5573272705078,
+          173.98756408691406,
+          43.16815185546875
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/11",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Extraction of all relevant information automatically from the document e.g., Delivery note and post data to the system | Automating processing incl. Checks | System can flag exceptions in freight orders, allowing clerks in the back-office to handle them and speed up the process for trucks without exceptions | Benefits | Automated checks can be conducted with greater accuracy, minimizing errors and reducing the time required for manual checks",
+        "width": 299,
+        "height": 739,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00012",
+      "image_id": "chunk_00013_1d62561e079b",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p012_raw_learning-is-primarily-organization-driven-today-with-a-focus-on_013.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 12. Image size 305x456 px. Nearby text: Learning is primarily organization driven today with a focus on maintaining compliance and is manual / tactical rather than being strategic and programmatic | Lack of effective tools that makes it difficult for the employees to find the most useful information or learnings | Companies need to grow specific skills in their workforce to increase their competitiveness in their market | Solution | Talent Intelligence in SAP SuccessFactors Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 12,
+        "bbox": [
+          25.94078826904297,
+          413.44889068603516,
+          178.71583557128906,
+          185.62631225585938
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/12",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Learning is primarily organization driven today with a focus on maintaining compliance and is manual / tactical rather than being strategic and programmatic | Lack of effective tools that makes it difficult for the employees to find the most useful information or learnings | Companies need to grow specific skills in their workforce to increase their competitiveness in their market | Solution | Talent Intelligence in SAP SuccessFactors",
+        "width": 305,
+        "height": 456,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00013",
+      "image_id": "chunk_00014_cbe9f80dc8a5",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p012_raw_help-organizations-create-a-culture-of-learning-customer-telef-n_014.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 12. Image size 124x51 px. Nearby text: Help organizations create a culture of learning | Customer / Telefónica | 77% Of talent profiles completed, enabling intelligent matching of candidates to positions | \"With support from SAP, we have been able to extend the functionality in SAP SuccessFactors solutions to create an innovative solution that helps employees identify and develop the skills that will be Vital in the digital world and the future of our company\" | Gabriel de Diego, HR Strategy and Transformation Director, Telefónica S Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 12,
+        "bbox": [
+          631.1107177734375,
+          144.33798217773438,
+          693.1672973632812,
+          119.07525634765625
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/13",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Help organizations create a culture of learning | Customer / Telefónica | 77% Of talent profiles completed, enabling intelligent matching of candidates to positions | \"With support from SAP, we have been able to extend the functionality in SAP SuccessFactors solutions to create an innovative solution that helps employees identify and develop the skills that will be Vital in the digital world and the future of our company\" | Gabriel de Diego , HR Strategy and Transformation Director, Telefónica S",
+        "width": 124,
+        "height": 51,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00014",
+      "image_id": "chunk_00015_e0e6fd9e023e",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p013_raw_btp-as-enabler-to-infuse-generative-ai-into-our-entire-portfolio_015.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 13. Image size 1190x747 px. Nearby text: BTP as enabler to infuse Generative AI into our entire portfolio | Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data. | App Dev | Integration | Data & Analytics Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 13,
+        "bbox": [
+          181.90589904785156,
+          422.34334564208984,
+          777.21728515625,
+          48.784027099609375
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/14",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "BTP as enabler to infuse Generative AI into our entire portfolio | Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data. | App Dev | Integration | Data & Analytics",
+        "width": 1190,
+        "height": 747,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00015",
+      "image_id": "chunk_00016_8c65310bd1cb",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p014_raw_trust-control-access-training-inference-vector-engine_016.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 14. Image size 1461x751 px. Nearby text: Trust & Control | Access | Training | Inference | Vector Engine Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 14,
+        "bbox": [
+          114.07135772705078,
+          434.6209716796875,
+          844.7026977539062,
+          58.794769287109375
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/15",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Trust & Control | Access | Training | Inference | Vector Engine",
+        "width": 1461,
+        "height": 751,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00016",
+      "image_id": "chunk_00017_e2eb69943bb8",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p015_raw_explore-the-possibilities-and-responses-of-different-models-with_017.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 15. Image size 987x645 px. Nearby text: Explore | the possibilities and responses of different models with a single click | Create | requets that best satisfy your needs in a dedicated prompt engineering tool | Manage Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 15,
+        "bbox": [
+          25.045194625854492,
+          410.71852111816406,
+          518.3815307617188,
+          88.181640625
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/16",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Explore | the possibilities and responses of different models with a single click | Create | requets that best satisfy your needs in a dedicated prompt engineering tool | Manage",
+        "width": 987,
+        "height": 645,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00017",
+      "image_id": "chunk_00018_0c703f36342c",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p015_raw_explore-models-and-engineer-better-prompts-with-generative-ai-hu_018.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 15. Image size 165x83 px. Nearby text: Explore models and engineer better prompts with generative AI hub playground in SAP AI Launchpad | Explore | the possibilities and responses of different models with a single click | Create Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 15,
+        "bbox": [
+          552.8953857421875,
+          385.4851989746094,
+          635.6874389648438,
+          343.8580017089844
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/17",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Explore models and engineer better prompts with generative AI hub playground in SAP AI Launchpad | Explore | the possibilities and responses of different models with a single click | Create",
+        "width": 165,
+        "height": 83,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00018",
+      "image_id": "chunk_00019_af29c53f71d3",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p015_raw_explore-the-possibilities-and-responses-of-different-models-with_019.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 15. Image size 166x84 px. Nearby text: Explore | the possibilities and responses of different models with a single click | Create | requets that best satisfy your needs in a dedicated prompt engineering tool | Manage Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 15,
+        "bbox": [
+          553.2225341796875,
+          272.3938903808594,
+          635.9398193359375,
+          230.70993041992188
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/18",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Explore | the possibilities and responses of different models with a single click | Create | requets that best satisfy your needs in a dedicated prompt engineering tool | Manage",
+        "width": 166,
+        "height": 84,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00019",
+      "image_id": "chunk_00020_f21249356a71",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p015_raw_create-requets-that-best-satisfy-your-needs-in-a-dedicated-promp_020.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 15. Image size 165x83 px. Nearby text: Create | requets that best satisfy your needs in a dedicated prompt engineering tool | Manage | The lifecycle of your prompts to guarantee their best usage into your applications Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 15,
+        "bbox": [
+          552.9075927734375,
+          159.1712646484375,
+          635.7344970703125,
+          117.3438720703125
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/19",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Create | requets that best satisfy your needs in a dedicated prompt engineering tool | Manage | The lifecycle of your prompts to guarantee their best usage into your applications",
+        "width": 165,
+        "height": 83,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00020",
+      "image_id": "chunk_00021_31645942f1d5",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p016_raw_work-faster-with-an-ai-copilot-that-truly-understands-your-busin_021.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 16. Image size 1143x742 px. Nearby text: Work faster with an AI copilot that truly understands your business | Benefit from smarter insights and quick answers on demand | Achieve better outcomes when creating content, code, and more | Maintain full control over decisionmaking and your data privacy Joule | Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023. Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 16,
+        "bbox": [
+          353.88177490234375,
+          445.5138626098633,
+          925.5884399414062,
+          74.55328369140625
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/20",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Work faster with an AI copilot that truly understands your business | Benefit from smarter insights and quick answers on demand | Achieve better outcomes when creating content, code, and more | Maintain full control over decisionmaking and your data privacy Joule | Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+        "width": 1143,
+        "height": 742,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00021",
+      "image_id": "chunk_00022_daec9c15e756",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p017_raw_application-development-and-automation-on-sap-btp-integrated-sol_022.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 17. Image size 1772x733 px. Nearby text: Application development and automation on SAP BTP | Integrated solutions enabled by generative AI | Drag-and-drop simplicity | Optimized for Java and JavaScript apps | Optimized for ABAP apps Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 17,
+        "bbox": [
+          36.60675811767578,
+          419.6902084350586,
+          922.40087890625,
+          52.758819580078125
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/21",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Application development and automation on SAP BTP | Integrated solutions enabled by generative AI | Drag-and-drop simplicity | Optimized for Java and JavaScript apps | Optimized for ABAP apps",
+        "width": 1772,
+        "height": 733,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00022",
+      "image_id": "chunk_00023_bf550d911449",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p018_raw_achieve-business-outcomes-faster-and-easier-with-innovations-suc_023.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 18. Image size 1888x769 px. Nearby text: Achieve business outcomes faster and easier with innovations, such as automated modeling | Intelligent | Empower developers to build apps that utilize multi- model and machine learning capabilities and connect to vital business data | Integrated | Process, store, and analyse any data type - relational, geospatial, graph, JSON, and vector - in one flexible and adaptable database Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 18,
+        "bbox": [
+          6.913061141967773,
+          419.64249420166016,
+          950.84814453125,
+          35.24591064453125
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/22",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Achieve business outcomes faster and easier with innovations, such as automated modeling | Intelligent | Empower developers to build apps that utilize multi- model and machine learning capabilities and connect to vital business data | Integrated | Process, store, and analyse any data type - relational, geospatial, graph, JSON, and vector - in one flexible and adaptable database",
+        "width": 1888,
+        "height": 769,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00023",
+      "image_id": "chunk_00025_2e542e9bc909",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p019_raw_it-teams-face-challenges-to-keep-up-with-growing-business-demand_025.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 19. Image size 574x540 px. Nearby text: IT teams face challenges to keep up with growing business demand for insights | SOLUTION | Just Ask for SAP Analytics Cloud |  Empower Information consumers to get answers on their own |  Scale the use of analytics & fully leverage your data assets Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 19,
+        "bbox": [
+          69.92675018310547,
+          386.88426208496094,
+          356.96856689453125,
+          117.21817016601562
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/24",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "IT teams face challenges to keep up with growing business demand for insights | SOLUTION | Just Ask for SAP Analytics Cloud |  Empower Information consumers to get answers on their own |  Scale the use of analytics & fully leverage your data assets",
+        "width": 574,
+        "height": 540,
+        "classification_source": "raw_extraction"
+      }
+    },
+    {
+      "asset_id": "asset_00024",
+      "image_id": "chunk_00026_1802f42a40f0",
+      "company_id": "sap",
+      "role": "sender",
+      "asset_type": "raw_extracted_image",
+      "selected_for": "supporting_visual",
+      "path": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images\\p019_raw_get-answers-to-business-questions-in-natural-language-in-sap-ana_026.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 19. Image size 160x157 px. Nearby text: Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language | Information Consumer | CHALLENGE Docling label: picture.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 19,
+        "bbox": [
+          875.2398071289062,
+          536.0769674777985,
+          954.8259887695312,
+          457.29198455810547
+        ]
+      },
+      "score": 6.5,
+      "classification_source": "raw_extraction",
+      "metadata": {
+        "self_ref": "#/pictures/25",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language | Information Consumer | CHALLENGE",
+        "width": 160,
+        "height": 157,
+        "classification_source": "raw_extraction"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "evidence_00001",
+      "chunk_id": "chunk_00303_f1662603617a",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          195.46,
+          310.22768,
+          594.9659199999999,
+          288.1561184530387
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Solution"
+      ],
+      "categories": [
+        "offerings",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "forecast",
+        "product",
+        "products",
+        "replenishment",
+        "service",
+        "services",
+        "solution"
+      ],
+      "score": 18.0
+    },
+    {
+      "evidence_id": "evidence_00002",
+      "chunk_id": "chunk_00178_c3cf8ca4cda0",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 8,
+        "bbox": [
+          40.752,
+          497.63912,
+          923.5540800000003,
+          455.6646793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance"
+      ],
+      "categories": [
+        "governance",
+        "overview",
+        "proof_points",
+        "technologies",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "ai",
+        "business ai",
+        "customer",
+        "customers",
+        "performance",
+        "reliable",
+        "responsible",
+        "sap",
+        "source",
+        "value"
+      ],
+      "score": 16.0
+    },
+    {
+      "evidence_id": "evidence_00003",
+      "chunk_id": "chunk_00264_ebd351e585ea",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          42.744,
+          498.52912,
+          883.3718800000004,
+          458.95062506077346
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis"
+      ],
+      "categories": [
+        "offerings",
+        "overview",
+        "proof_points",
+        "use_cases",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "%",
+        "delivery note",
+        "goods receipt",
+        "processing",
+        "sap",
+        "save",
+        "transportation management"
+      ],
+      "score": 16.0
+    },
+    {
+      "evidence_id": "evidence_00004",
+      "chunk_id": "chunk_00459_831c922a6ca5",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 19,
+        "bbox": [
+          26.712,
+          504.510032,
+          902.6876160000005,
+          459.1146793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language"
+      ],
+      "categories": [
+        "offerings",
+        "overview",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "analytics",
+        "cloud",
+        "sap"
+      ],
+      "score": 16.0
+    },
+    {
+      "evidence_id": "evidence_00005",
+      "chunk_id": "chunk_00363_e5b697491391",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 13,
+        "bbox": [
+          208.73,
+          76.39488,
+          752.6057600000012,
+          55.46147535911604
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "BTP as enabler to infuse Generative AI into our entire portfolio"
+      ],
+      "categories": [
+        "governance",
+        "offerings",
+        "overview",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "compliant",
+        "data",
+        "generative",
+        "integration",
+        "portfolio",
+        "sap",
+        "service",
+        "services",
+        "trusted"
+      ],
+      "score": 15.0
+    },
+    {
+      "evidence_id": "evidence_00006",
+      "chunk_id": "chunk_00435_4871c1807071",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Unlock insights with AI-infused SAP Data & Analytics Portfolio",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 18,
+        "bbox": [
+          40.752,
+          496.56199999999995,
+          752.8360000000001,
+          475.03572375690607
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Unlock insights with AI-infused SAP Data & Analytics Portfolio"
+      ],
+      "categories": [
+        "offerings",
+        "overview",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "analytics",
+        "data",
+        "portfolio",
+        "sap"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00007",
+      "chunk_id": "chunk_00123_4bdaac5d7986",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Customers wanting to adopt Business AI Desire Real Business Results",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 4,
+        "bbox": [
+          40.752,
+          497.63912,
+          716.5208400000001,
+          479.6646793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Customers wanting to adopt Business AI Desire Real Business Results"
+      ],
+      "categories": [
+        "overview",
+        "proof_points"
+      ],
+      "matched_terms": [
+        "business ai",
+        "customer",
+        "customers",
+        "results"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00008",
+      "chunk_id": "chunk_00393_2311328b13c8",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Explore models and engineer better prompts with generative AI hub playground in SAP AI Launchpad",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 15,
+        "bbox": [
+          39.696,
+          495.44912,
+          897.4080000000002,
+          453.4746793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Explore models and engineer better prompts with generative AI hub playground in SAP AI Launchpad"
+      ],
+      "categories": [
+        "overview",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "generative",
+        "model",
+        "sap"
+      ],
+      "score": 14.5
+    },
+    {
+      "evidence_id": "evidence_00009",
+      "chunk_id": "chunk_00408_d8b251b61d05",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 16,
+        "bbox": [
+          46.128,
+          39.75168000000002,
+          652.26048,
+          30.280118453038654
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Joule - the AI copilot that truly understands your business"
+      ],
+      "categories": [
+        "offerings",
+        "overview"
+      ],
+      "matched_terms": [
+        "copilot",
+        "joule",
+        "sap",
+        "successfactors"
+      ],
+      "score": 13.5
+    },
+    {
+      "evidence_id": "evidence_00010",
+      "chunk_id": "chunk_00580_097f42028ced",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "SAP ensures that no customer data is used by third-party vendors to train foundation models.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 25,
+        "bbox": [
+          480.19,
+          319.46888,
+          827.4950799999999,
+          285.95390629834253
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "DATA USAGE"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "data",
+        "foundation model",
+        "model"
+      ],
+      "score": 13.5
+    },
+    {
+      "evidence_id": "evidence_00011",
+      "chunk_id": "chunk_00516_57be6c6d6a2a",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Customers already benefit from artificial intelligence capabilities as part of SAP's Cloud applications and will soon be able to unlock new premium features",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 22,
+        "bbox": [
+          40.752,
+          497.63912,
+          800.6487600000006,
+          455.6646793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Customers already benefit from artificial intelligence capabilities as part of SAP's Cloud applications and will soon be able to unlock new premium features"
+      ],
+      "categories": [
+        "offerings",
+        "overview",
+        "proof_points",
+        "technologies",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "benefit",
+        "cloud",
+        "customer",
+        "customers",
+        "sap"
+      ],
+      "score": 13.0
+    },
+    {
+      "evidence_id": "evidence_00012",
+      "chunk_id": "chunk_00569_a912c8720504",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Ensuring data privacy for Generative AI",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 25,
+        "bbox": [
+          40.752,
+          497.63912,
+          415.1994000000001,
+          479.6646793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Ensuring data privacy for Generative AI"
+      ],
+      "categories": [
+        "governance",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "data",
+        "generative",
+        "privacy"
+      ],
+      "score": 13.0
+    },
+    {
+      "evidence_id": "evidence_00013",
+      "chunk_id": "chunk_00358_4108a720bbff",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "\"With support from SAP, we have been able to extend the functionality in SAP SuccessFactors solutions to create an innovative solution that helps employees identify and develop the skills that will be Vital in the digital world and the future of our company\"",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 12,
+        "bbox": [
+          615.67,
+          84.33312000000001,
+          929.9214400000022,
+          57.92181745856351
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Customer / Telefónica"
+      ],
+      "categories": [
+        "offerings",
+        "overview"
+      ],
+      "matched_terms": [
+        "company",
+        "sap",
+        "solution",
+        "solutions",
+        "successfactors"
+      ],
+      "score": 12.0
+    },
+    {
+      "evidence_id": "evidence_00014",
+      "chunk_id": "chunk_00521_e5c8652e82d6",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "BTP Cloud Platform Enterprise Agreement",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 22,
+        "bbox": [
+          411.86,
+          149.80599999999998,
+          637.5680000000001,
+          139.04286187845304
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "BTP AI Services"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "cloud",
+        "platform",
+        "service",
+        "services"
+      ],
+      "score": 12.0
+    },
+    {
+      "evidence_id": "evidence_00015",
+      "chunk_id": "chunk_00148_4ea8590fb1bf",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Foundation models, large language models and generative AI",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 6,
+        "bbox": [
+          672.96,
+          309.70088,
+          885.18768,
+          288.767475359116
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "foundation model",
+        "generative",
+        "model"
+      ],
+      "score": 12.0
+    },
+    {
+      "evidence_id": "evidence_00016",
+      "chunk_id": "chunk_00436_c06539e18571",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "SAP Analytics Cloud Extended Planning and Analysis",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 18,
+        "bbox": [
+          44.04,
+          403.038,
+          274.998,
+          363.4
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Unlock insights with AI-infused SAP Data & Analytics Portfolio"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "analytics",
+        "cloud",
+        "data"
+      ],
+      "score": 12.0
+    },
+    {
+      "evidence_id": "evidence_00017",
+      "chunk_id": "chunk_00438_5a5c3a24c793",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "SAP HANA Cloud Intelligent Data Application",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 18,
+        "bbox": [
+          700.2,
+          403.038,
+          899.892,
+          363.4
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Unlock insights with AI-infused SAP Data & Analytics Portfolio"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "analytics",
+        "cloud",
+        "data"
+      ],
+      "score": 12.0
+    },
+    {
+      "evidence_id": "evidence_00018",
+      "chunk_id": "chunk_00452_7fb5929607ff",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Empower developers to build apps that utilize multi- model and machine learning capabilities and connect to vital business data",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 18,
+        "bbox": [
+          659.33,
+          253.61,
+          944.2496799999998,
+          209.45
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Intelligent"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "data",
+        "machine learning",
+        "model"
+      ],
+      "score": 12.0
+    },
+    {
+      "evidence_id": "evidence_00019",
+      "chunk_id": "chunk_00353_e45d07a1ff54",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "78% Completion rate for recommended trainings, delivering targeted skills to complete employee profiles",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 12,
+        "bbox": [
+          631.63,
+          353.13112,
+          918.00712,
+          310.2982483977901
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Average Business Value for Customers"
+      ],
+      "categories": [
+        "proof_points"
+      ],
+      "matched_terms": [
+        "%",
+        "customer",
+        "customers"
+      ],
+      "score": 12.0
+    },
+    {
+      "evidence_id": "evidence_00020",
+      "chunk_id": "chunk_00133_a55ef8598307",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 6,
+        "bbox": [
+          40.752,
+          497.63912,
+          886.2396,
+          455.6646793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "categories": [
+        "overview",
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "customer",
+        "customers",
+        "sap",
+        "value"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00021",
+      "chunk_id": "chunk_01591_c5cb9d4b8e15",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "It's time to realize your potential with Business AI from SAP",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 26,
+        "bbox": [
+          40.752,
+          497.63912,
+          582.09252,
+          479.6646793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "It's time to realize your potential with Business AI from SAP"
+      ],
+      "categories": [
+        "overview"
+      ],
+      "matched_terms": [
+        "business ai",
+        "sap"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00022",
+      "chunk_id": "chunk_00362_daa7f05ebf18",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "BTP as enabler to infuse Generative AI into our entire portfolio",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 13,
+        "bbox": [
+          39.816,
+          495.44912,
+          632.6994000000002,
+          477.4746793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "BTP as enabler to infuse Generative AI into our entire portfolio"
+      ],
+      "categories": [
+        "offerings",
+        "overview",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "generative",
+        "portfolio"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00023",
+      "chunk_id": "chunk_00479_51b366569430",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Enhance data discoverability with GenAI in SAP Datasphere GenAI automatically populates the data catalog metadata",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 20,
+        "bbox": [
+          26.712,
+          505.31912,
+          591.6195600000003,
+          463.31467933701657
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Enhance data discoverability with GenAI in SAP Datasphere GenAI automatically populates the data catalog metadata"
+      ],
+      "categories": [
+        "overview",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "data",
+        "sap"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00024",
+      "chunk_id": "chunk_00304_f8ce593a5b51",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Automatic ordering of replenishable products for distribution centers",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          195.46,
+          284.00527999999997,
+          524.4155199999991,
+          270.76662011049723
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Solution"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "product",
+        "products",
+        "solution"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00025",
+      "chunk_id": "chunk_00506_61f7e127bba9",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Enable Generative AI applications with out-of-the-box vector engine capabilities in SAP HANA Cloud",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 21,
+        "bbox": [
+          424.44,
+          176.59112,
+          868.5445999999998,
+          138.79824839779008
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "SOLUTION"
+      ],
+      "categories": [
+        "offerings",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "cloud",
+        "generative",
+        "solution"
+      ],
+      "score": 11.5
+    },
+    {
+      "evidence_id": "evidence_00026",
+      "chunk_id": "chunk_00023_aeab5e0fc1b4",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "1 Source: McKinsey, State of AI in 2023, 1,684 participants globally. Answers shown above only respondents who stated seeing increase in revenue or decrease in costs",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 3,
+        "bbox": [
+          48.6,
+          37.416,
+          502.4599999999997,
+          32.034430939226525
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "categories": [
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "improve",
+        "increase",
+        "source"
+      ],
+      "score": 10.5
+    },
+    {
+      "evidence_id": "evidence_00027",
+      "chunk_id": "chunk_00448_bfe57993acb6",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Integrate SAP Datasphere with AI-enabled stack of tools and processes through an API-first approach",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 18,
+        "bbox": [
+          347.33,
+          154.01,
+          615.8528799999998,
+          125.44400000000002
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Open"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "api",
+        "data"
+      ],
+      "score": 10.5
+    },
+    {
+      "evidence_id": "evidence_00028",
+      "chunk_id": "chunk_00293_70399ec3fc67",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "- Average field recognition rate: 80%",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          615.62,
+          80.56799999999998,
+          714.5300000000005,
+          75.18643093922651
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Average Business Value for Customers"
+      ],
+      "categories": [
+        "proof_points"
+      ],
+      "matched_terms": [
+        "%",
+        "customer",
+        "customers"
+      ],
+      "score": 10.5
+    },
+    {
+      "evidence_id": "evidence_00029",
+      "chunk_id": "chunk_00538_c5ed567000ce",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Governance model with external AI ethics advisors and cross-functional operationalization",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 23,
+        "bbox": [
+          57.024,
+          245.65912000000003,
+          478.5548,
+          203.68467933701658
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "AI built on leading ethics and privacy standards"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "ethics",
+        "governance",
+        "privacy"
+      ],
+      "score": 10.5
+    },
+    {
+      "evidence_id": "evidence_00030",
+      "chunk_id": "chunk_00006_68f51c595eb4",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "AI represents a huge value creation potential across industries, many organizations are actively looking into expanding their adoption",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 2,
+        "bbox": [
+          40.752,
+          497.63912,
+          877.7827200000004,
+          455.6646793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "AI represents a huge value creation potential across industries, many organizations are actively looking into expanding their adoption"
+      ],
+      "categories": [
+        "overview",
+        "technologies",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "ai",
+        "value"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00031",
+      "chunk_id": "chunk_00166_0ed81db52e93",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Our business AI is embedded across the portfolio",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 7,
+        "bbox": [
+          171.94,
+          496.28,
+          788.8935600000007,
+          464.24
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "categories": [
+        "overview"
+      ],
+      "matched_terms": [
+        "business ai",
+        "portfolio"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00032",
+      "chunk_id": "chunk_00305_0f991ef86154",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Service level-driven replenishment for distribution centers by considering a multitude of aspects such as constraints, demand volatility, and more",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          195.46,
+          267.44527999999997,
+          561.3851199999992,
+          242.31611845303865
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Solution"
+      ],
+      "categories": [
+        "offerings",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "replenishment",
+        "service",
+        "solution"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00033",
+      "chunk_id": "chunk_00371_bcb659479fe5",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "A complete set of services for AI developers on SAP BTP",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 14,
+        "bbox": [
+          118.87,
+          497.09488,
+          842.0553999999993,
+          472.0167681767956
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "A complete set of services for AI developers on SAP BTP"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "service",
+        "services"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00034",
+      "chunk_id": "chunk_00403_cce2e483fce8",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Joule - the AI copilot that truly understands your business",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 16,
+        "bbox": [
+          46.512,
+          496.22511999999995,
+          902.2438000000013,
+          467.4875412154696
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Joule - the AI copilot that truly understands your business"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "copilot",
+        "joule"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00035",
+      "chunk_id": "chunk_00517_ca48c6036bb1",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Procure best-of-breed AI solutions from SAP's ecosystem",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 22,
+        "bbox": [
+          705.65,
+          106.86912000000001,
+          869.4406399999999,
+          60.67624839779006
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Customers already benefit from artificial intelligence capabilities as part of SAP's Cloud applications and will soon be able to unlock new premium features"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "cloud",
+        "solution",
+        "solutions"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00036",
+      "chunk_id": "chunk_00022_039f15c4c6f3",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 3,
+        "bbox": [
+          238.85,
+          425.35112,
+          841.14312,
+          412.75824839779006
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "categories": [
+        "technologies",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "ai",
+        "improve"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00037",
+      "chunk_id": "chunk_00282_64f323280494",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Automated checks can be conducted with greater accuracy, minimizing errors and reducing the time required for manual checks",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          195.46,
+          175.38527999999997,
+          586.22784,
+          150.25611845303865
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Benefits"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "automated",
+        "benefit"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00038",
+      "chunk_id": "chunk_00311_3a28067453fb",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Increased productivity of replenishment planners",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          195.46,
+          121.24527999999998,
+          434.6603199999994,
+          108.00662011049724
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Benefits"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "benefit",
+        "increase",
+        "productivity"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00039",
+      "chunk_id": "chunk_00285_efdbc205cd79",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Average Business Value for Customers",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          629.9,
+          400.15112,
+          891.5634799999998,
+          387.55824839779007
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Average Business Value for Customers"
+      ],
+      "categories": [
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "customer",
+        "customers",
+        "value"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00040",
+      "chunk_id": "chunk_00535_22bd839dbf8e",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "AI built on leading ethics and privacy standards",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 23,
+        "bbox": [
+          40.752,
+          493.658,
+          835.4159999999998,
+          461.3685856353591
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "AI built on leading ethics and privacy standards"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "ethics",
+        "privacy"
+      ],
+      "score": 10.0
+    },
+    {
+      "evidence_id": "evidence_00041",
+      "chunk_id": "chunk_00267_9350786e9bba",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Automatically extract information and safe to the system",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          94.104,
+          289.10200000000003,
+          170.90099999999993,
+          248.9896464088398
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "delivery note",
+        "goods receipt",
+        "processing"
+      ],
+      "score": 9.0
+    },
+    {
+      "evidence_id": "evidence_00042",
+      "chunk_id": "chunk_00270_ff5ca7ccbf4f",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Final Processing & exception handling if needed",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          94.104,
+          123.05200000000002,
+          170.28000000000003,
+          93.61564640883978
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "delivery note",
+        "goods receipt",
+        "processing"
+      ],
+      "score": 9.0
+    },
+    {
+      "evidence_id": "evidence_00043",
+      "chunk_id": "chunk_00320_ba32c3695ef9",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Increased order management FTE productivity",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          631.63,
+          195.76887999999997,
+          854.4794799999997,
+          164.17390629834256
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Average Business Value for Customers"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "increase",
+        "productivity",
+        "value"
+      ],
+      "score": 9.0
+    },
+    {
+      "evidence_id": "evidence_00044",
+      "chunk_id": "chunk_00437_d5b20dd47620",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "SAP Datasphere Business Data Fabric",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 18,
+        "bbox": [
+          405.0,
+          403.038,
+          554.742,
+          363.4
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Unlock insights with AI-infused SAP Data & Analytics Portfolio"
+      ],
+      "categories": [
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "analytics",
+        "data"
+      ],
+      "score": 9.0
+    },
+    {
+      "evidence_id": "evidence_00045",
+      "chunk_id": "chunk_00446_b1d335fa7ac3",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Provide proper and governed data foundation for AI cases, incorporating semantically rich data from SAP and non-SAP sources",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 18,
+        "bbox": [
+          342.89,
+          238.01,
+          620.1951199999996,
+          193.85000000000002
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Governed"
+      ],
+      "categories": [
+        "proof_points",
+        "technologies"
+      ],
+      "matched_terms": [
+        "ai",
+        "case",
+        "data",
+        "source"
+      ],
+      "score": 9.0
+    },
+    {
+      "evidence_id": "evidence_00046",
+      "chunk_id": "chunk_00321_abd1494e4411",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Source: SAP Value Lifecycle Manager",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          768.26,
+          128.08799999999997,
+          870.1040000000002,
+          122.7064309392265
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Average Business Value for Customers"
+      ],
+      "categories": [
+        "proof_points"
+      ],
+      "matched_terms": [
+        "customer",
+        "customers",
+        "source"
+      ],
+      "score": 9.0
+    },
+    {
+      "evidence_id": "evidence_00047",
+      "chunk_id": "chunk_00357_1bd60d2a8796",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "77% Of talent profiles completed, enabling intelligent matching of candidates to positions",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 12,
+        "bbox": [
+          631.63,
+          144.52112,
+          882.4453599999986,
+          101.68419412154697
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Customer / Telefónica"
+      ],
+      "categories": [
+        "proof_points"
+      ],
+      "matched_terms": [
+        "%",
+        "customer"
+      ],
+      "score": 9.0
+    },
+    {
+      "evidence_id": "evidence_00048",
+      "chunk_id": "chunk_00208_8ff8605de145",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Today, SAP offers a large catalogue of AI-powered scenarios across all business functions",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 9,
+        "bbox": [
+          40.752,
+          497.63912,
+          906.4822800000004,
+          479.6646793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Today, SAP offers a large catalogue of AI-powered scenarios across all business functions"
+      ],
+      "categories": [
+        "overview",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "sap",
+        "scenario"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00049",
+      "chunk_id": "chunk_00299_ef4db72ab66b",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Automating the optimization of your stock with SAP Predictive Replenishment",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          42.744,
+          498.52912,
+          786.3281999999998,
+          480.5546793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Automating the optimization of your stock with SAP Predictive Replenishment"
+      ],
+      "categories": [
+        "overview",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "replenishment",
+        "sap"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00050",
+      "chunk_id": "chunk_00330_7d82453431a0",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Build a future ready workforce with SAP SuccessFactors Learning Recommendation",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 12,
+        "bbox": [
+          42.744,
+          498.52912,
+          845.7551200000006,
+          480.5546793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Build a future ready workforce with SAP SuccessFactors Learning Recommendation"
+      ],
+      "categories": [
+        "offerings",
+        "overview"
+      ],
+      "matched_terms": [
+        "sap",
+        "successfactors"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00051",
+      "chunk_id": "chunk_00343_f1ddb1081028",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Lets company push forward skills that are expected for the growth of the business",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 12,
+        "bbox": [
+          195.46,
+          218.36527999999998,
+          588.0971199999993,
+          205.12662011049724
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Talent Intelligence in SAP SuccessFactors"
+      ],
+      "categories": [
+        "overview"
+      ],
+      "matched_terms": [
+        "company",
+        "sap"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00052",
+      "chunk_id": "chunk_00530_3423a22254a3",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Build custom AI solutions and integrate them to your SAP landscape",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 22,
+        "bbox": [
+          705.65,
+          183.14112,
+          886.2745999999999,
+          136.94419412154696
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Premium AI"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "solution",
+        "solutions"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00053",
+      "chunk_id": "chunk_00021_3e4b9916c2f8",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Organizations are seeing both top and bottom line growth improvement by leveraging AI across functional areas",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 3,
+        "bbox": [
+          40.752,
+          497.63912,
+          885.8187600000002,
+          455.6646793370166
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Organizations are seeing both top and bottom line growth improvement by leveraging AI across functional areas"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "improve"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00054",
+      "chunk_id": "chunk_00284_10618927b5e5",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Ultimately improving operational efficiency and saving valuable time",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          195.46,
+          116.94528000000003,
+          523.7972799999991,
+          103.70662011049723
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Benefits"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "benefit",
+        "efficiency"
+      ],
+      "score": 8.5
+    },
+    {
+      "evidence_id": "evidence_00055",
+      "chunk_id": "chunk_00404_2fd78e4b9d3f",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Work faster with an AI copilot that truly understands your business",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 16,
+        "bbox": [
+          53.664,
+          394.366352,
+          301.5282560000001,
+          360.80390629834255
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Joule - the AI copilot that truly understands your business"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "copilot",
+        "joule"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00056",
+      "chunk_id": "chunk_00406_1859b788cb80",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Achieve better outcomes when creating content, code, and more",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 16,
+        "bbox": [
+          53.664,
+          249.86888,
+          290.9036,
+          216.35390629834257
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Joule - the AI copilot that truly understands your business"
+      ],
+      "categories": [
+        "offerings"
+      ],
+      "matched_terms": [
+        "copilot",
+        "joule"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00057",
+      "chunk_id": "chunk_00326_6f5ee42953a5",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Replenishment optimization takes into account constraints and goals to provide optimal orders",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          92.28,
+          171.332,
+          166.91699999999994,
+          109.25964640883979
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "AI forecasting"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "forecast",
+        "replenishment"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00058",
+      "chunk_id": "chunk_00142_89f356f0f0ff",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Advanced and predictive analytics, forecasting, operations research",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 6,
+        "bbox": [
+          390.05,
+          309.70088,
+          545.4758,
+          288.767475359116
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "categories": [
+        "proof_points",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "customer",
+        "customers",
+        "forecast"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00059",
+      "chunk_id": "chunk_00295_202119e9c36b",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "- Today's manual processing time per page: 1 minute",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          615.62,
+          66.144,
+          758.6660000000011,
+          60.76243093922653
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Average Business Value for Customers"
+      ],
+      "categories": [
+        "proof_points",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "customer",
+        "customers",
+        "processing"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00060",
+      "chunk_id": "chunk_00322_f3c3c2da8b67",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Demand forecast based on historic data and demand influencing factors",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          94.752,
+          368.35200000000003,
+          167.949,
+          327.87964640883973
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Average Business Value for Customers"
+      ],
+      "categories": [
+        "proof_points",
+        "use_cases"
+      ],
+      "matched_terms": [
+        "customer",
+        "customers",
+        "forecast"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00061",
+      "chunk_id": "chunk_00010_8d2d46979930",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Existing productivity value from previous generation of AI and analytics",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 2,
+        "bbox": [
+          165.19,
+          181.77147200000002,
+          418.264984,
+          122.37929281767958
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "$ 2.6 to $ 4.4 trillion"
+      ],
+      "categories": [
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "$",
+        "productivity",
+        "trillion",
+        "value"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00062",
+      "chunk_id": "chunk_00291_e6b88ee1b47c",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Up to ~730k€/yr Expected Savings Per Factory",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          631.63,
+          170.01488,
+          879.0200799999999,
+          101.96390629834252
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Average Business Value for Customers"
+      ],
+      "categories": [
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "customer",
+        "customers",
+        "savings",
+        "value"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00063",
+      "chunk_id": "chunk_00296_c34c08335f49",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "- Calculated by savings of labor cost minus cost for DOX service",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          615.62,
+          58.94400000000002,
+          788.2280000000006,
+          53.562430939226545
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Average Business Value for Customers"
+      ],
+      "categories": [
+        "proof_points",
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "customer",
+        "customers",
+        "savings",
+        "value"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00064",
+      "chunk_id": "chunk_00141_5ae4bf0bdc3d",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "SAP pioneers enterprises symbolic AI based on rules, deterministic programming & experts system",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 6,
+        "bbox": [
+          101.4,
+          309.70088,
+          338.2886399999999,
+          288.767475359116
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "categories": [
+        "proof_points"
+      ],
+      "matched_terms": [
+        "customer",
+        "customers"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00065",
+      "chunk_id": "chunk_00579_ad6f550a1b41",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "For predictions, customer data and context is required to receive meaningful results.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 25,
+        "bbox": [
+          480.19,
+          377.106352,
+          804.1856799999997,
+          343.55390629834255
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "DATA USAGE"
+      ],
+      "categories": [
+        "proof_points"
+      ],
+      "matched_terms": [
+        "customer",
+        "results"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00066",
+      "chunk_id": "chunk_00407_d977ce55af7a",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Maintain full control over decisionmaking and your data privacy Joule",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 16,
+        "bbox": [
+          53.328,
+          177.88887999999997,
+          309.94468,
+          142.93390629834255
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Joule - the AI copilot that truly understands your business"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "control",
+        "privacy"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00067",
+      "chunk_id": "chunk_00536_b14b789c2dbe",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Guiding principles and policies that steer the development and deployment of our AI software",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 23,
+        "bbox": [
+          57.024,
+          412.72911999999997,
+          480.93344000000013,
+          370.7506250607735
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "AI built on leading ethics and privacy standards"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "ethics",
+        "privacy"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00068",
+      "chunk_id": "chunk_00537_a645ef9794de",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Data protection and privacy standards that you can trust to run your business on",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 23,
+        "bbox": [
+          57.024,
+          333.61659199999997,
+          465.8342239999999,
+          291.5946793370166
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "AI built on leading ethics and privacy standards"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "ethics",
+        "privacy"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00069",
+      "chunk_id": "chunk_00552_1f14fd375af0",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Security and data privacy at the core our systems and processes from the beginning",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 24,
+        "bbox": [
+          57.024,
+          245.65912000000003,
+          438.9980000000001,
+          203.68467933701658
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "From trust to trustworthiness"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "privacy",
+        "security"
+      ],
+      "score": 7.5
+    },
+    {
+      "evidence_id": "evidence_00070",
+      "chunk_id": "chunk_00309_c6463837d28b",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Reduced revenue loss due to stock out",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          195.46,
+          154.48528,
+          390.0654399999995,
+          141.24662011049725
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Benefits"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "benefit",
+        "reduce"
+      ],
+      "score": 7.0
+    },
+    {
+      "evidence_id": "evidence_00071",
+      "chunk_id": "chunk_00310_5b4dc9ce314e",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Lower inventory costs and increased margins",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          195.46,
+          137.80528000000004,
+          419.51727999999946,
+          124.56662011049724
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Benefits"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "benefit",
+        "increase"
+      ],
+      "score": 7.0
+    },
+    {
+      "evidence_id": "evidence_00072",
+      "chunk_id": "chunk_00312_8aef3f99a0fa",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Decreased manual workload with high levels of automation",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          195.46,
+          104.68128000000002,
+          482.81391999999926,
+          91.44262011049727
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Benefits"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "automation",
+        "benefit"
+      ],
+      "score": 7.0
+    },
+    {
+      "evidence_id": "evidence_00073",
+      "chunk_id": "chunk_00411_361fd8269b1c",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Application development and automation on SAP BTP",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 17,
+        "bbox": [
+          39.696,
+          494.37199999999996,
+          656.352,
+          472.84572375690607
+        ]
+      },
+      "kind": "heading",
+      "section_path": [
+        "Application development and automation on SAP BTP"
+      ],
+      "categories": [
+        "value_propositions"
+      ],
+      "matched_terms": [
+        "automation"
+      ],
+      "score": 7.0
+    },
+    {
+      "evidence_id": "evidence_00074",
+      "chunk_id": "chunk_00440_68da6000789d",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Access swiftly to insights and accelerate your use of major workflows using natural language and leveraging large language models",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 18,
+        "bbox": [
+          23.448,
+          238.01,
+          299.15904000000006,
+          193.85000000000002
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "Conversational"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "workflow"
+      ],
+      "score": 6.0
+    },
+    {
+      "evidence_id": "evidence_00075",
+      "chunk_id": "chunk_00500_131c6fcfc523",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Generative AI - Retrieval Augmented Generation (RAG) scenarios by providing business context using embedding vectors",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 21,
+        "bbox": [
+          420.62,
+          398.88112,
+          872.0430800000012,
+          369.4882483977901
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "CHALLENGE"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "scenario"
+      ],
+      "score": 5.5
+    },
+    {
+      "evidence_id": "evidence_00076",
+      "chunk_id": "chunk_00532_88e20a1dd998",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Unlock premium AI capabilities applicable to your preferred scenarios across your SAP Cloud applications",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 22,
+        "bbox": [
+          705.65,
+          387.16112,
+          914.10188,
+          324.1682483977901
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Premium AI"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "scenario"
+      ],
+      "score": 5.5
+    },
+    {
+      "evidence_id": "evidence_00077",
+      "chunk_id": "chunk_00274_c9d1f125178d",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Processing high volumes of daily deliveries while ensuring accurate freight orders",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          195.46,
+          390.68528,
+          528.0201599999994,
+          365.55611845303866
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Challenge"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "processing"
+      ],
+      "score": 5.5
+    },
+    {
+      "evidence_id": "evidence_00078",
+      "chunk_id": "chunk_00278_d676caaf21de",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Extraction of all relevant information automatically from the document e.g., Delivery note and post data to the system",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 10,
+        "bbox": [
+          195.46,
+          283.12528,
+          539.87136,
+          257.99611845303866
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Solution"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "delivery note"
+      ],
+      "score": 5.5
+    },
+    {
+      "evidence_id": "evidence_00079",
+      "chunk_id": "chunk_00347_49ec3db4f1b3",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Employees see that the company is supporting with suitable learning recommendations for their growth plan",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 12,
+        "bbox": [
+          195.46,
+          133.26527999999996,
+          530.5134399999993,
+          109.4561184530387
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Benefits"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "recommendations"
+      ],
+      "score": 5.5
+    },
+    {
+      "evidence_id": "evidence_00080",
+      "chunk_id": "chunk_00306_0b41f3c8285b",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Alerts for monitoring and controlling, order proposal reviews, exception handling",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          195.46,
+          238.302752,
+          580.7003199999992,
+          225.0425658342541
+        ]
+      },
+      "kind": "list",
+      "section_path": [
+        "Solution"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "control"
+      ],
+      "score": 5.5
+    },
+    {
+      "evidence_id": "evidence_00081",
+      "chunk_id": "chunk_01594_8e39f1a2cc43",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "15 minutes to run forecasts down from 3 hours",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 26,
+        "bbox": [
+          289.46,
+          264.14,
+          446.09,
+          206.08824839779004
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "It's time to realize your potential with Business AI from SAP"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "forecast"
+      ],
+      "score": 4.5
+    },
+    {
+      "evidence_id": "evidence_00082",
+      "chunk_id": "chunk_00324_ba6690ba4fd5",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Planner configures parameter profiles based on product and business requirements",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          93.048,
+          281.66200000000003,
+          170.79899999999995,
+          230.38559213259668
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "AI forecasting"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "forecast"
+      ],
+      "score": 4.5
+    },
+    {
+      "evidence_id": "evidence_00083",
+      "chunk_id": "chunk_00327_d053fe974bd2",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Resulting order proposals can be reviewed in case of issues detected or are automatically transferred",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 11,
+        "bbox": [
+          48.264,
+          96.64800000000002,
+          159.59400000000002,
+          56.17564640883978
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "AI forecasting"
+      ],
+      "categories": [
+        "use_cases"
+      ],
+      "matched_terms": [
+        "forecast"
+      ],
+      "score": 4.5
+    },
+    {
+      "evidence_id": "evidence_00084",
+      "chunk_id": "chunk_00571_780932f2c040",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "SAP's use of generative AI follows the same principles of business AI.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 25,
+        "bbox": [
+          46.512,
+          377.106352,
+          380.07995200000016,
+          343.55390629834255
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "RESPONSIBLE AI"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "responsible"
+      ],
+      "score": 4.5
+    },
+    {
+      "evidence_id": "evidence_00085",
+      "chunk_id": "chunk_00550_45d26ec6d5a9",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Full transparency and control over your data through a central dashboard",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 24,
+        "bbox": [
+          57.024,
+          412.72911999999997,
+          476.8760000000001,
+          370.7506250607735
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "From trust to trustworthiness"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "control"
+      ],
+      "score": 4.5
+    },
+    {
+      "evidence_id": "evidence_00086",
+      "chunk_id": "chunk_00551_54c549ceca38",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "Anonymized customer data combines accuracy with uncompromised security",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 24,
+        "bbox": [
+          57.024,
+          333.61659199999997,
+          500.6745439999997,
+          291.5946793370166
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "From trust to trustworthiness"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "security"
+      ],
+      "score": 4.5
+    },
+    {
+      "evidence_id": "evidence_00087",
+      "chunk_id": "chunk_00572_74dd431aa3f0",
+      "company_id": "sap",
+      "role": "sender",
+      "text": "A rigorous development and responsible AI review processes.",
+      "source": {
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page_number": 25,
+        "bbox": [
+          46.512,
+          319.46888,
+          405.4045200000001,
+          285.95390629834253
+        ]
+      },
+      "kind": "text",
+      "section_path": [
+        "RESPONSIBLE AI"
+      ],
+      "categories": [
+        "governance"
+      ],
+      "matched_terms": [
+        "responsible"
+      ],
+      "score": 3.0
+    }
+  ],
+  "warnings": [],
+  "curator_name": "deterministic_company_context_curator"
+}

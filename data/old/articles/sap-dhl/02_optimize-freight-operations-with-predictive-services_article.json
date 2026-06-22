@@ -1,0 +1,71 @@
+{
+  "template_id": "newsletter_v1",
+  "sender_id": "sap",
+  "receiver_id": "dhl",
+  "topic_id": "topic_02_optimize-freight-operations-with-predictive-serv",
+  "topic_rank": 2,
+  "topic_title": "Optimize Freight Operations with Predictive Services",
+  "generated_at": "2026-06-20T18:02:33.438998+00:00",
+  "provider": "mock",
+  "model": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+  "article": {
+    "headline": "Optimize Freight Operations with Predictive Services",
+    "subheadline": "sap can connect cited AI capability to dhl's documented priority.",
+    "body_blocks": [
+      "dhl has a clear operating context: DHL Group's normal business operations consist of the provision of logistics services comprising express delivery, freight transport, supply chain management, e-commerce solutions and letter and parcel dispatch in Germany. All income relating to normal business operations is recognized as revenue in the income statement. All other income is reported as...",
+      "sap brings a matching capability: SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+      "The article angle is SAP AI optimizes DHL's freight and supply chain operations through predictive automation.. The business impact is Enhances supply chain efficiency through automated, demand-driven ordering processes."
+    ],
+    "pull_quote": "Enhances supply chain efficiency through automated, demand-driven ordering processes.",
+    "cta": "Explore the opportunity"
+  },
+  "assets": [
+    {
+      "asset_id": "asset_00002",
+      "role": "sender",
+      "usage": "supporting_visual",
+      "reason": "Visualizes SAP Business AI context.",
+      "path": "data\\parsed\\senders\\sap\\01-sap-business-ai-jx-202403\\images\\p001_raw_sap-business-ai_002.png",
+      "caption": "Raw image extracted from the PDF. No VLM classification applied. Source page 1. Image size 1915x634 px. Nearby text: SAP Business AI Docling label: picture."
+    },
+    {
+      "asset_id": "asset_00002",
+      "role": "receiver",
+      "usage": "supporting_chart",
+      "reason": "Illustrates DHL's air freight network structure.",
+      "path": "data\\parsed\\receivers\\dhl\\dhl-group-2024-annual-report\\images\\p019_chart_or_diagram_a-diagram-of-an-airplane-with-the-names-and-abbreviations_040.png",
+      "caption": "a diagram of an airplane with the names and abbreviations"
+    }
+  ],
+  "sources": [
+    {
+      "role": "sender",
+      "company_id": "sap",
+      "evidence_id": "evidence_00001",
+      "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+      "page_number": 11,
+      "snippet": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services"
+    },
+    {
+      "role": "receiver",
+      "company_id": "dhl",
+      "evidence_id": "evidence_00011",
+      "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+      "page_number": 164,
+      "snippet": "DHL Group's normal business operations consist of the provision of logistics services comprising express delivery, freight transport, supply chain management, e-commerce solutions and letter and parcel dispatch in Germany. All income relating to normal business operations is..."
+    }
+  ],
+  "layout_constraints": {
+    "template_id": "newsletter_v1",
+    "headline_max_words": 12,
+    "subheadline_max_words": 24,
+    "body_block_count": 3,
+    "body_max_words": 350,
+    "pull_quote_max_words": 18,
+    "cta_max_words": 12
+  },
+  "warnings": [
+    "Mock provider output. Use provider=unsloth for LLM article copy."
+  ],
+  "schema_name": "b2b_article_v1"
+}

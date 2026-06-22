@@ -1,0 +1,69 @@
+{
+  "template_id": "newsletter_v1",
+  "sender_id": "sap",
+  "receiver_id": "dhl",
+  "topic_id": "topic_05_unlock-value-through-reliable-and-responsible-ai",
+  "topic_rank": 5,
+  "topic_title": "Unlock Value Through Reliable and Responsible AI",
+  "generated_at": "2026-06-20T18:03:59.557917+00:00",
+  "provider": "unsloth",
+  "model": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+  "article": {
+    "headline": "Unlock Value Through Reliable and Responsible AI",
+    "subheadline": "SAP Business AI supports DHL's Strategy 2030 by addressing labor challenges with trusted, scalable solutions.",
+    "body_blocks": [
+      "DHL faces significant hurdles in securing qualified, dedicated, and motivated employees amid demographic changes and tense labor markets. To ensure sustainable success, the company emphasizes the quality and scalability of recruiting activities, utilizing skilled labor migration and hiring refugees to prevent staff shortages (evidence_00012).",
+      "SAP Business AI helps customers unlock value in a relevant, reliable, and responsible manner for better performance (evidence_00002). This approach aligns with DHL's need for robust, trustworthy AI integration to drive operational efficiency and support long-term growth strategies.",
+      "By leveraging SAP's responsible AI framework, DHL can enhance its workforce management and recruitment processes. This partnership enables sustainable growth by addressing critical labor challenges through innovative, reliable technology solutions that prioritize governance and performance."
+    ],
+    "pull_quote": "SAP Business AI unlocks value in a reliable and responsible manner.",
+    "cta": "Explore SAP Business AI for DHL"
+  },
+  "assets": [
+    {
+      "asset_id": "asset_00001",
+      "role": "sender",
+      "usage": "brand_identification",
+      "reason": "Reinforces SAP brand presence in the conversation.",
+      "path": "data\\parsed\\senders\\sap\\01-sap-business-ai-jx-202403\\images\\p001_logo_sap-business-analyst_001.png",
+      "caption": "sap business analyst"
+    },
+    {
+      "asset_id": "asset_00003",
+      "role": "receiver",
+      "usage": "supporting_chart",
+      "reason": "Shows DHL's strategic framework for sustainable growth.",
+      "path": "data\\parsed\\receivers\\dhl\\dhl-group-2024-annual-report\\images\\p028_chart_or_diagram_the-strategy-for-sustainable-growth_063.png",
+      "caption": "the strategy for sustainable growth"
+    }
+  ],
+  "sources": [
+    {
+      "role": "sender",
+      "company_id": "sap",
+      "evidence_id": "evidence_00002",
+      "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+      "page_number": 8,
+      "snippet": "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance"
+    },
+    {
+      "role": "receiver",
+      "company_id": "dhl",
+      "evidence_id": "evidence_00012",
+      "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+      "page_number": 132,
+      "snippet": "Qualified, dedicated and motivated employees are a prerequisite for sustainable success. Demographic change and a tense labor market situation across all job types in some regions represent a challenge for recruiting workers on a local level in some cases. To address this..."
+    }
+  ],
+  "layout_constraints": {
+    "template_id": "newsletter_v1",
+    "headline_max_words": 12,
+    "subheadline_max_words": 24,
+    "body_block_count": 3,
+    "body_max_words": 350,
+    "pull_quote_max_words": 18,
+    "cta_max_words": 12
+  },
+  "warnings": [],
+  "schema_name": "b2b_article_v1"
+}

@@ -1,0 +1,272 @@
+{
+  "schema_name": "b2b_pipeline_manifest_v1",
+  "status": "completed",
+  "started_at": "2026-06-21T12:28:02.915191+00:00",
+  "completed_at": "2026-06-21T12:30:59.747655+00:00",
+  "timing": {
+    "total_seconds": 176.833,
+    "total_duration": "2m 56.8s",
+    "completed_stage_seconds": 176.825,
+    "stages": [
+      {
+        "name": "parse_sender",
+        "status": "completed",
+        "duration_seconds": 13.214,
+        "duration": "13.2s"
+      },
+      {
+        "name": "parse_receiver",
+        "status": "completed",
+        "duration_seconds": 124.804,
+        "duration": "2m 4.8s"
+      },
+      {
+        "name": "curate_sender",
+        "status": "completed",
+        "duration_seconds": 0.017,
+        "duration": "0.0s"
+      },
+      {
+        "name": "curate_receiver",
+        "status": "completed",
+        "duration_seconds": 21.336,
+        "duration": "21.3s"
+      },
+      {
+        "name": "generate_prompt_article",
+        "status": "completed",
+        "duration_seconds": 17.454,
+        "duration": "17.5s"
+      }
+    ]
+  },
+  "inputs": {
+    "sender_pdf": "data\\pairs\\sap-dhl\\01_sap_business_ai_jx_202403.pdf",
+    "receiver_pdf": "data\\pairs\\sap-dhl\\DHL-Group-2024-Annual-Report.pdf",
+    "sender_id": "sap",
+    "receiver_id": "dhl"
+  },
+  "config": {
+    "sender_pdf": "data\\pairs\\sap-dhl\\01_sap_business_ai_jx_202403.pdf",
+    "receiver_pdf": "data\\pairs\\sap-dhl\\DHL-Group-2024-Annual-Report.pdf",
+    "sender_id": "sap",
+    "receiver_id": "dhl",
+    "out_dir": "data\\runs",
+    "run_id": "20260621-122802",
+    "force": false,
+    "ocr": false,
+    "extract_images": true,
+    "image_scale": 2.0,
+    "batch_size": 25,
+    "sender_pages": null,
+    "receiver_pages": null,
+    "vlm": false,
+    "vlm_model": "Salesforce/blip-image-captioning-base",
+    "vlm_classifier_model": "openai/clip-vit-base-patch32",
+    "vlm_no_classifier": false,
+    "vlm_max_images": null,
+    "vlm_device": "auto",
+    "vlm_use_fp16": true,
+    "max_evidence_per_section": 20,
+    "max_assets": 24,
+    "opportunity_provider": "unsloth",
+    "article_provider": "unsloth",
+    "base_url": "http://localhost:8888/v1",
+    "model": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+    "api_key_env": "UNSLOTH_API_KEY",
+    "timeout": 600.0,
+    "opportunity_temperature": 0.1,
+    "article_temperature": 0.2,
+    "opportunity_max_completion_tokens": 8192,
+    "article_max_completion_tokens": 4096,
+    "max_evidence_per_pack": 4,
+    "max_assets_per_role": 4,
+    "candidate_count": 10,
+    "template_id": "newsletter_v1",
+    "headline_max_words": 12,
+    "subheadline_max_words": 24,
+    "body_block_count": 3,
+    "body_max_words": 350,
+    "selling_point_count": 3,
+    "selling_point_max_words": 18,
+    "pull_quote_max_words": 18,
+    "cta_max_words": 12,
+    "required_asset_count": 3,
+    "additional_image_count": 1,
+    "asset_catalog_limit": 20,
+    "asset_catalog_provider": "auto",
+    "asset_catalog_timeout": 120.0,
+    "asset_catalog_temperature": 0.0,
+    "asset_catalog_max_completion_tokens": 2048,
+    "topic_ids": [],
+    "ranks": [],
+    "top_n": null,
+    "all_articles": false,
+    "article_prompt": "Write a concise article for DHL about using SAP Business AI to reduce manual logistics workload.",
+    "prompt_evidence_count": 4,
+    "write_prompts": true,
+    "verbose": true
+  },
+  "outputs": {
+    "run_dir": "data\\runs\\sap-dhl\\20260621-122802",
+    "manifest": "data\\runs\\sap-dhl\\20260621-122802\\manifest.json",
+    "parse_sender": {
+      "json": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\sap_sender_parsed.json",
+      "markdown": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\sap_sender_parsed.md",
+      "images_dir": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images",
+      "images_json": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images.json",
+      "run_images_json": "data\\runs\\sap-dhl\\20260621-122802\\images\\sender_images.json",
+      "chunks": 602,
+      "images": 46
+    },
+    "parse_receiver": {
+      "json": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\receiver\\dhl_receiver_parsed.json",
+      "markdown": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\receiver\\dhl_receiver_parsed.md",
+      "images_dir": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\receiver\\images",
+      "images_json": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\receiver\\images.json",
+      "run_images_json": "data\\runs\\sap-dhl\\20260621-122802\\images\\receiver_images.json",
+      "chunks": 4505,
+      "images": 534
+    },
+    "curate_sender": {
+      "json": "data\\runs\\sap-dhl\\20260621-122802\\curated\\sender\\sap_sender_curated.json",
+      "markdown": "data\\runs\\sap-dhl\\20260621-122802\\curated\\sender\\sap_sender_curated.md",
+      "top_asset_catalog": "",
+      "top_asset_catalog_provider": "",
+      "evidence": 87,
+      "assets": 24
+    },
+    "curate_receiver": {
+      "json": "data\\runs\\sap-dhl\\20260621-122802\\curated\\receiver\\dhl_receiver_curated.json",
+      "markdown": "data\\runs\\sap-dhl\\20260621-122802\\curated\\receiver\\dhl_receiver_curated.md",
+      "top_asset_catalog": "data\\runs\\sap-dhl\\20260621-122802\\images\\top_assets.json",
+      "top_asset_catalog_provider": "unsloth",
+      "evidence": 143,
+      "assets": 24
+    },
+    "generate_prompt_article": {
+      "prompt_request": "data\\runs\\sap-dhl\\20260621-122802\\articles\\prompt_request.json",
+      "prompt": "data\\runs\\sap-dhl\\20260621-122802\\articles\\prompt_01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload.txt",
+      "index": "data\\runs\\sap-dhl\\20260621-122802\\articles\\article_index.json",
+      "articles": [
+        {
+          "json": "data\\runs\\sap-dhl\\20260621-122802\\articles\\01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload_article.json",
+          "markdown": "data\\runs\\sap-dhl\\20260621-122802\\articles\\01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload_article.md"
+        }
+      ],
+      "article_count": 1,
+      "generation_mode": "human_prompt"
+    }
+  },
+  "warnings": [
+    "Top asset catalog: Excluded receiver assets with 'The Company' captions as they appear to be navigation headers or page furniture.",
+    "Top asset catalog: Excluded tiny fragments (e.g., sender:asset_00013, sender:asset_00017) due to low resolution and unclear context.",
+    "Top asset catalog: Excluded duplicate or near-duplicate assets (e.g., sender:asset_00005, sender:asset_00006) to maintain ranking quality.",
+    "Used placeholder article contact information because sender email or phone was not found in curated evidence.",
+    "Used first-page sender visual asset as logo fallback; asset is not verified as a logo.",
+    "Used first-page receiver visual asset as logo fallback; asset is not verified as a logo."
+  ],
+  "error": "",
+  "stages": [
+    {
+      "name": "parse_sender",
+      "status": "completed",
+      "started_at": "2026-06-21T12:28:02.917424+00:00",
+      "completed_at": "2026-06-21T12:28:16.130558+00:00",
+      "duration_seconds": 13.214,
+      "outputs": {
+        "json": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\sap_sender_parsed.json",
+        "markdown": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\sap_sender_parsed.md",
+        "images_dir": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images",
+        "images_json": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\sender\\images.json",
+        "run_images_json": "data\\runs\\sap-dhl\\20260621-122802\\images\\sender_images.json",
+        "chunks": 602,
+        "images": 46
+      },
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "name": "parse_receiver",
+      "status": "completed",
+      "started_at": "2026-06-21T12:28:16.132602+00:00",
+      "completed_at": "2026-06-21T12:30:20.935810+00:00",
+      "duration_seconds": 124.804,
+      "outputs": {
+        "json": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\receiver\\dhl_receiver_parsed.json",
+        "markdown": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\receiver\\dhl_receiver_parsed.md",
+        "images_dir": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\receiver\\images",
+        "images_json": "data\\runs\\sap-dhl\\20260621-122802\\parsed\\receiver\\images.json",
+        "run_images_json": "data\\runs\\sap-dhl\\20260621-122802\\images\\receiver_images.json",
+        "chunks": 4505,
+        "images": 534
+      },
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "name": "curate_sender",
+      "status": "completed",
+      "started_at": "2026-06-21T12:30:20.937847+00:00",
+      "completed_at": "2026-06-21T12:30:20.953886+00:00",
+      "duration_seconds": 0.017,
+      "outputs": {
+        "json": "data\\runs\\sap-dhl\\20260621-122802\\curated\\sender\\sap_sender_curated.json",
+        "markdown": "data\\runs\\sap-dhl\\20260621-122802\\curated\\sender\\sap_sender_curated.md",
+        "top_asset_catalog": "",
+        "top_asset_catalog_provider": "",
+        "evidence": 87,
+        "assets": 24
+      },
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "name": "curate_receiver",
+      "status": "completed",
+      "started_at": "2026-06-21T12:30:20.955887+00:00",
+      "completed_at": "2026-06-21T12:30:42.278947+00:00",
+      "duration_seconds": 21.336,
+      "outputs": {
+        "json": "data\\runs\\sap-dhl\\20260621-122802\\curated\\receiver\\dhl_receiver_curated.json",
+        "markdown": "data\\runs\\sap-dhl\\20260621-122802\\curated\\receiver\\dhl_receiver_curated.md",
+        "top_asset_catalog": "data\\runs\\sap-dhl\\20260621-122802\\images\\top_assets.json",
+        "top_asset_catalog_provider": "unsloth",
+        "evidence": 143,
+        "assets": 24
+      },
+      "warnings": [
+        "Top asset catalog: Excluded receiver assets with 'The Company' captions as they appear to be navigation headers or page furniture.",
+        "Top asset catalog: Excluded tiny fragments (e.g., sender:asset_00013, sender:asset_00017) due to low resolution and unclear context.",
+        "Top asset catalog: Excluded duplicate or near-duplicate assets (e.g., sender:asset_00005, sender:asset_00006) to maintain ranking quality."
+      ],
+      "error": ""
+    },
+    {
+      "name": "generate_prompt_article",
+      "status": "completed",
+      "started_at": "2026-06-21T12:30:42.278947+00:00",
+      "completed_at": "2026-06-21T12:30:59.746836+00:00",
+      "duration_seconds": 17.454,
+      "outputs": {
+        "prompt_request": "data\\runs\\sap-dhl\\20260621-122802\\articles\\prompt_request.json",
+        "prompt": "data\\runs\\sap-dhl\\20260621-122802\\articles\\prompt_01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload.txt",
+        "index": "data\\runs\\sap-dhl\\20260621-122802\\articles\\article_index.json",
+        "articles": [
+          {
+            "json": "data\\runs\\sap-dhl\\20260621-122802\\articles\\01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload_article.json",
+            "markdown": "data\\runs\\sap-dhl\\20260621-122802\\articles\\01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload_article.md"
+          }
+        ],
+        "article_count": 1,
+        "generation_mode": "human_prompt"
+      },
+      "warnings": [
+        "Used placeholder article contact information because sender email or phone was not found in curated evidence.",
+        "Used first-page sender visual asset as logo fallback; asset is not verified as a logo.",
+        "Used first-page receiver visual asset as logo fallback; asset is not verified as a logo."
+      ],
+      "error": ""
+    }
+  ]
+}

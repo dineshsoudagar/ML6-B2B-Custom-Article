@@ -1,0 +1,110 @@
+You are generating a short, layout-ready B2B marketing article as JSON.
+Use only the provided opportunity topic, curated evidence, and assets. Do not invent facts, metrics, names, customer claims, or capabilities.
+The article must connect the receiver's cited problem or priority to the sender's cited capability.
+Every factual claim must be supported by at least one provided sender or receiver evidence_id.
+Write concrete business language, not generic hype. Do not include markdown.
+
+Return one JSON object with this top-level shape:
+{"article": {"headline": "...", "subheadline": "...", "body_blocks": ["...", "...", "..."], "pull_quote": "...", "cta": "..."}, "assets": [...], "source_evidence_ids": {"sender": [...], "receiver": [...]}, "warnings": []}
+
+Constraints:
+- headline: max 12 words
+- subheadline: max 24 words
+- body_blocks: exactly 3 blocks, total max 350 words
+- pull_quote: max 18 words
+- cta: max 12 words
+- assets: select at least 3 assets when available, including sender and receiver logos
+- additional images beyond logos: target 1 supporting visual(s)
+- assets: choose only from provided asset_id values; include role, usage, reason
+- source_evidence_ids.sender: cite only provided sender evidence ids
+- source_evidence_ids.receiver: cite only provided receiver evidence ids
+
+Article generation payload:
+{
+  "template_id": "newsletter_v1",
+  "layout_constraints": {
+    "headline_max_words": 12,
+    "subheadline_max_words": 24,
+    "body_block_count": 3,
+    "body_max_words": 350,
+    "pull_quote_max_words": 18,
+    "cta_max_words": 12,
+    "required_asset_count": 3,
+    "additional_image_count": 1
+  },
+  "pair": {
+    "sender_id": "sap",
+    "receiver_id": "dhl",
+    "sender_source_pdf": "01_sap_business_ai_jx_202403.pdf",
+    "receiver_source_pdf": "DHL-Group-2024-Annual-Report.pdf"
+  },
+  "topic": {
+    "topic_id": "topic_03_reduce-logistics-costs-with-intelligent-goods-re",
+    "rank": 3,
+    "title": "Reduce Logistics Costs with Intelligent Goods Receipt",
+    "receiver_problem": "DHL faces complex supply chains and needs flexible, agile logistics solutions to reduce costs.",
+    "sender_capability": "SAP Transportation Management offers intelligent goods receipt analysis to save delivery note processing costs.",
+    "business_impact": "Saves up to 55% of delivery note processing costs, improving efficiency in volatile markets.",
+    "why_now": "Volatile economic times drive DHL to outsource and optimize logistics processes for cost reduction.",
+    "article_angle": "SAP's intelligent goods receipt analysis directly addresses DHL's need for cost-efficient logistics.",
+    "confidence": "high",
+    "sender_evidence_ids": [
+      "evidence_00003"
+    ],
+    "receiver_evidence_ids": [
+      "evidence_00006"
+    ]
+  },
+  "sender_evidence": [
+    {
+      "evidence_id": "evidence_00003",
+      "text": "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis",
+      "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+      "page": 10,
+      "categories": [
+        "offerings",
+        "overview",
+        "proof_points",
+        "use_cases",
+        "value_propositions"
+      ]
+    }
+  ],
+  "receiver_evidence": [
+    {
+      "evidence_id": "evidence_00006",
+      "text": "The contract logistics market is expected to continue its growth in 2025. The main drivers include the ongoing complexity of supply chains, the expansion of omnichannel e-commerce, and the need for flexible and agile logistics solutions. In volatile economic times, companies increase their outsourcing of logistics processes in order to reduce costs and improve efficiency. Inflation, the general economic situation and labor shortages present challenges and opportunities in equal measure for the contract logistics market.",
+      "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+      "page": 123,
+      "categories": [
+        "challenges"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset_00003",
+      "role": "sender",
+      "usage": "supporting_visual",
+      "reason": "Shows supply chain management metrics relevant to DHL's logistics focus.",
+      "asset_type": "raw_extracted_image",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 3. Image size 1778x699 px. Nearby text: 26% | Average across | Function | Supply Chain | Management Docling label: picture.",
+      "path": "data\\runs\\sap-dhl\\20260621-083848\\parsed\\sender\\images\\p003_raw_26-average-across-function-supply-chain-management_003.png",
+      "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+      "page": 3
+    },
+    {
+      "asset_id": "asset_00003",
+      "role": "receiver",
+      "usage": "supporting_visual",
+      "reason": "Illustrates DHL's management report sections relevant to operational challenges.",
+      "asset_type": "raw_extracted_image",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 3. Image size 187x52 px. Nearby text: The Company The Company | Combined Management Report Combined Management Report | Consolidated Financial Statements Consolidated Financial Statements Docling label: picture.",
+      "path": "data\\runs\\sap-dhl\\20260621-083848\\parsed\\receiver\\images\\p003_raw_the-company-the-company-combined-management-report-combined-mana_004.png",
+      "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+      "page": 3
+    }
+  ]
+}

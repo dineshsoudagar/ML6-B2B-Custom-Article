@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>B2B Article Pipeline</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Local pipeline</p>
+        <h1>B2B Article Pipeline</h1>
+      </div>
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch to dark theme">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <div id="run-status" class="status idle">Idle</div>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <form id="generate-form" class="config-panel">
+        <section>
+          <h2>Inputs</h2>
+          <label>
+            Sender PDF
+            <input name="sender_pdf" type="file" accept="application/pdf,.pdf" required />
+          </label>
+          <label>
+            Receiver PDF
+            <input name="receiver_pdf" type="file" accept="application/pdf,.pdf" required />
+          </label>
+          <div class="two-col">
+            <label>
+              Sender ID
+              <input name="sender_id" value="sap" required />
+            </label>
+            <label>
+              Receiver ID
+              <input name="receiver_id" value="dhl" required />
+            </label>
+          </div>
+          <fieldset class="mode-control">
+            <legend>Article mode</legend>
+            <label>
+              <input type="radio" name="article_mode" value="prompt" checked />
+              <span>Prompt guided</span>
+            </label>
+            <label>
+              <input type="radio" name="article_mode" value="auto" />
+              <span>Auto top articles</span>
+            </label>
+          </fieldset>
+          <label id="prompt-field">
+            Prompt
+            <textarea name="prompt" rows="5" required>Write a concise article for DHL about using SAP Business AI to reduce manual logistics workload.</textarea>
+          </label>
+          <label id="auto-count-field" hidden>
+            Auto article count
+            <input name="auto_article_count" type="number" min="1" max="10" value="5" />
+          </label>
+        </section>
+
+        <section>
+          <h2>Generation</h2>
+          <div class="two-col">
+            <label>
+              Article provider
+              <select name="article_provider">
+                <option value="unsloth" selected>unsloth</option>
+                <option value="mock">mock</option>
+              </select>
+            </label>
+            <label>
+              Opportunity provider
+              <select name="opportunity_provider">
+                <option value="unsloth" selected>unsloth</option>
+                <option value="mock">mock</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Base URL
+            <input name="base_url" value="http://localhost:8888/v1" />
+          </label>
+          <label>
+            Model
+            <input name="model" value="unsloth/Qwen3.6-35B-A3B-MTP-GGUF" />
+          </label>
+        </section>
+
+        <section>
+          <h2>Constraints</h2>
+          <div class="number-grid">
+            <label>Body words<input name="body_max_words" type="number" min="50" max="1500" value="350" /></label>
+            <label>Blocks<input name="body_block_count" type="number" min="1" max="8" value="3" /></label>
+            <label>Selling points<input name="selling_point_count" type="number" min="0" max="8" value="3" /></label>
+            <label>Point words<input name="selling_point_max_words" type="number" min="4" max="60" value="18" /></label>
+            <label>Assets<input name="required_asset_count" type="number" min="0" max="12" value="3" /></label>
+            <label>Catalog<input name="asset_catalog_limit" type="number" min="0" max="60" value="20" /></label>
+          </div>
+          <div class="checks">
+            <label><input name="extract_images" type="checkbox" checked /> Extract images</label>
+            <label><input name="use_cache" type="checkbox" checked /> Reuse cache</label>
+            <label><input name="write_prompts" type="checkbox" checked /> Write prompts</label>
+            <label><input name="ocr" type="checkbox" /> OCR</label>
+            <label><input name="vlm" type="checkbox" checked /> VLM enrichment</label>
+          </div>
+        </section>
+
+        <button id="submit-button" type="submit">Generate Article</button>
+        <div id="progress" class="progress" hidden><span></span></div>
+      </form>
+
+      <section class="output-panel">
+        <nav class="tabs" aria-label="Output views">
+          <button type="button" class="active" data-tab="preview">Preview</button>
+          <button type="button" data-tab="assets">Assets</button>
+          <button type="button" data-tab="manifest">Manifest</button>
+          <button type="button" data-tab="markdown">Markdown</button>
+        </nav>
+
+        <div id="empty-state" class="empty-state">
+          <h2>No run loaded</h2>
+          <p>Choose PDFs, select a generation mode, and run the article pipeline.</p>
+        </div>
+
+        <article id="preview-tab" class="tab-pane active"></article>
+        <section id="assets-tab" class="tab-pane"></section>
+        <section id="manifest-tab" class="tab-pane"></section>
+        <section id="markdown-tab" class="tab-pane"></section>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

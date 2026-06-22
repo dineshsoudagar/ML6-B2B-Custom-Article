@@ -1,0 +1,1036 @@
+You are creating a pair-specific B2B opportunity map for marketing collateral.
+Use only the provided evidence packs. Do not invent facts, brands, capabilities, metrics, or customer needs.
+Each opportunity must connect a receiver problem or priority to a sender capability.
+Every opportunity must cite at least one sender_evidence_id and one receiver_evidence_id from the same evidence pack.
+Return exactly 10 ranked opportunity topics. Ranks 1-5 must be selected_for_article=true; ranks 6-10 false.
+Keep language concrete and article-ready, but not final marketing copy.
+Return one JSON object only. Do not use markdown. Do not include commentary outside JSON.
+
+Required fields per opportunity:
+topic_id, evidence_pack_id, rank, selected_for_article, title, receiver_problem, sender_capability, business_impact, why_now, article_angle, sender_evidence_ids, receiver_evidence_ids, recommended_sender_assets, recommended_receiver_assets, score, confidence.
+
+Output length limits:
+- title: 12 words maximum
+- receiver_problem: 35 words maximum
+- sender_capability: 35 words maximum
+- business_impact: 30 words maximum
+- why_now: 25 words maximum
+- article_angle: 25 words maximum
+- score.rationale: 18 words maximum
+- sender_evidence_ids: 1 to 3 ids from the evidence pack
+- receiver_evidence_ids: 1 to 3 ids from the evidence pack
+- recommended_sender_assets and recommended_receiver_assets: at most 1 item each
+
+Return this exact top-level shape:
+{"opportunity_topics": [...], "warnings": []}
+
+Pair evidence payload:
+{
+  "sender": {
+    "company_id": "sap",
+    "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+    "assets": [
+      {
+        "asset_id": "asset_00001",
+        "asset_type": "logo",
+        "selected_for": "sender_logo",
+        "caption": "sap business analyst",
+        "description": "VLM caption: sap business analyst VLM asset type: logo. VLM classifier label: a company logo or brand mark (0.512). Source page 1. Image size 973x136 px. Nearby text: SAP Business AI",
+        "path": "data\\parsed\\senders\\sap\\01-sap-business-ai-jx-202403\\images\\p001_logo_sap-business-analyst_001.png",
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page": 1
+      },
+      {
+        "asset_id": "asset_00002",
+        "asset_type": "raw_extracted_image",
+        "selected_for": "supporting_visual",
+        "caption": "",
+        "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 1. Image size 1915x634 px. Nearby text: SAP Business AI Docling label: picture.",
+        "path": "data\\parsed\\senders\\sap\\01-sap-business-ai-jx-202403\\images\\p001_raw_sap-business-ai_002.png",
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page": 1
+      },
+      {
+        "asset_id": "asset_00003",
+        "asset_type": "raw_extracted_image",
+        "selected_for": "supporting_visual",
+        "caption": "",
+        "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 3. Image size 1778x699 px. Nearby text: 26% | Average across | Function | Supply Chain | Management Docling label: picture.",
+        "path": "data\\parsed\\senders\\sap\\01-sap-business-ai-jx-202403\\images\\p003_raw_26-average-across-function-supply-chain-management_003.png",
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page": 3
+      },
+      {
+        "asset_id": "asset_00004",
+        "asset_type": "raw_extracted_image",
+        "selected_for": "supporting_visual",
+        "caption": "",
+        "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 4. Image size 481x480 px. Nearby text: Customers wanting to adopt Business AI Desire Real Business Results Docling label: picture.",
+        "path": "data\\parsed\\senders\\sap\\01-sap-business-ai-jx-202403\\images\\p004_raw_customers-wanting-to-adopt-business-ai-desire-real-business-resu_004.png",
+        "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+        "page": 4
+      }
+    ]
+  },
+  "receiver": {
+    "company_id": "dhl",
+    "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+    "assets": [
+      {
+        "asset_id": "asset_00001",
+        "asset_type": "logo",
+        "selected_for": "receiver_logo",
+        "caption": "dh group logo",
+        "description": "VLM caption: dh group logo VLM asset type: logo. VLM classifier label: a company logo or brand mark (0.972). Source page 1. Image size 141x40 px. Nearby text: 2024 ANNUAL REPORT READY FOR MORE",
+        "path": "data\\parsed\\receivers\\dhl\\dhl-group-2024-annual-report\\images\\p001_logo_dh-group-logo_001.png",
+        "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+        "page": 1
+      },
+      {
+        "asset_id": "asset_00002",
+        "asset_type": "chart_or_diagram",
+        "selected_for": "supporting_chart",
+        "caption": "a diagram of an airplane with the names and abbreviations",
+        "description": "VLM caption: a diagram of an airplane with the names and abbreviations VLM asset type: chart_or_diagram. VLM classifier label: a chart diagram infographic or presentation visual (0.992). Source page 19. Image size 384x194 px. Nearby text: Our global air freight network is operated by multiple airlines, some of which are wholly owned by the Group. The combination of our own and purchased capacities allows us to respond flexibly to fluctuating demand. The following graphic illustrates how our available freight capacity is organized and offered on the market. Most of the freight capacity is used for TDI, our main product. If any cargo space remains on our own flights, we sell it to customers in the air freight sector. The largest bu",
+        "path": "data\\parsed\\receivers\\dhl\\dhl-group-2024-annual-report\\images\\p019_chart_or_diagram_a-diagram-of-an-airplane-with-the-names-and-abbreviations_040.png",
+        "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+        "page": 19
+      },
+      {
+        "asset_id": "asset_00003",
+        "asset_type": "chart_or_diagram",
+        "selected_for": "supporting_chart",
+        "caption": "the strategy for sustainable growth",
+        "description": "VLM caption: the strategy for sustainable growth VLM asset type: chart_or_diagram. VLM classifier label: a chart diagram infographic or presentation visual (0.984). Source page 28. Image size 506x303 px. Nearby text: However much the world around us may change, our company's foundations are deeply embedded in our understanding of who we are and how we operate. This strategic framework has shaped our company and will also guide us in implementing Strategy 2030, as the following graphic illustrates. | STRATEGY 2030 FRAMEWORK | STRATEGY 2030 FRAMEWORK | Our purpose of 'Connecting people, improving lives' encapsulates the contribution we want to make to society. Since 2011, our purpose has fostered a culture of",
+        "path": "data\\parsed\\receivers\\dhl\\dhl-group-2024-annual-report\\images\\p028_chart_or_diagram_the-strategy-for-sustainable-growth_063.png",
+        "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+        "page": 28
+      },
+      {
+        "asset_id": "asset_00004",
+        "asset_type": "chart_or_diagram",
+        "selected_for": "supporting_chart",
+        "caption": "the total and total of the total and total of the total of the total and total of the total and",
+        "description": "VLM caption: the total and total of the total and total of the total of the total and total of the total and VLM asset type: chart_or_diagram. VLM classifier label: a chart diagram infographic or presentation visual (0.981). Source page 42. Image size 234x107 px. Nearby text: Total | €17,693 | million | Consumer | 23%",
+        "path": "data\\parsed\\receivers\\dhl\\dhl-group-2024-annual-report\\images\\p042_chart_or_diagram_the-total-and-total-of-the-total-and-total-of-the-total-of-the-t_095.png",
+        "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+        "page": 42
+      }
+    ]
+  },
+  "evidence_packs": [
+    {
+      "pack_id": "pack_0001",
+      "title": "Offerings for Challenges",
+      "score": 25.95,
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "receiver_evidence": [
+        {
+          "evidence_id": "evidence_00006",
+          "text": "The contract logistics market is expected to continue its growth in 2025. The main drivers include the ongoing complexity of supply chains, the expansion of omnichannel e-commerce, and the need for flexible and agile logistics solutions. In volatile economic times, companies increase their outsourcing of logistics processes in order to reduce costs and improve efficiency. Inflation, the general economic situation and labor shortages present challenges and opportunities in equal measure for the contract logistics market.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 123,
+          "categories": [
+            "challenges"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00012",
+          "text": "Qualified, dedicated and motivated employees are a prerequisite for sustainable success. Demographic change and a tense labor market situation across all job types in some regions represent a challenge for recruiting workers on a local level in some cases. To address this adequately and to avoid labor shortages, we place particular emphasis on the quality and scalability of our recruiting activities. In addition, we prevent staff shortages through recruiting measures abroad, by using skilled labor migration and by hiring refugees.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 132,
+          "categories": [
+            "challenges"
+          ]
+        }
+      ],
+      "sender_evidence": [
+        {
+          "evidence_id": "evidence_00001",
+          "text": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 11,
+          "categories": [
+            "offerings",
+            "use_cases"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00009",
+          "text": "Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 16,
+          "categories": [
+            "offerings",
+            "overview"
+          ]
+        }
+      ]
+    },
+    {
+      "pack_id": "pack_0002",
+      "title": "Offerings for Operations",
+      "score": 23.95,
+      "receiver_categories": [
+        "operations"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_terms": [
+        "income",
+        "other",
+        "operations",
+        "normal",
+        "million",
+        "freight",
+        "year",
+        "working",
+        "warehouses",
+        "vehicle",
+        "transport",
+        "supply",
+        "statement",
+        "sorting",
+        "solutions",
+        "services"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "receiver_evidence": [
+        {
+          "evidence_id": "evidence_00011",
+          "text": "DHL Group's normal business operations consist of the provision of logistics services comprising express delivery, freight transport, supply chain management, e-commerce solutions and letter and parcel dispatch in Germany. All income relating to normal business operations is recognized as revenue in the income statement. All other income is reported as other operating income.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 164,
+          "categories": [
+            "operations",
+            "overview"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00039",
+          "text": "The net asset base as of the reporting date rose by €2,150 million to €44,051 million. Intangible assets and property, plant and equipment grew, mainly on account of the acquisition of freight aircraft and investments in warehouses, sorting facilities and the vehicle fleet. Net working capital increased compared with the previous year.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 38,
+          "categories": [
+            "operations"
+          ]
+        }
+      ],
+      "sender_evidence": [
+        {
+          "evidence_id": "evidence_00001",
+          "text": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 11,
+          "categories": [
+            "offerings",
+            "use_cases"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00009",
+          "text": "Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 16,
+          "categories": [
+            "offerings",
+            "overview"
+          ]
+        }
+      ]
+    },
+    {
+      "pack_id": "pack_0003",
+      "title": "Use Cases for Challenges",
+      "score": 23.7,
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "use_cases"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "transportation",
+        "services",
+        "save",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "receipt",
+        "provides",
+        "products",
+        "processing",
+        "predictive",
+        "ordering",
+        "note",
+        "management",
+        "intelligent",
+        "highly"
+      ],
+      "receiver_evidence": [
+        {
+          "evidence_id": "evidence_00006",
+          "text": "The contract logistics market is expected to continue its growth in 2025. The main drivers include the ongoing complexity of supply chains, the expansion of omnichannel e-commerce, and the need for flexible and agile logistics solutions. In volatile economic times, companies increase their outsourcing of logistics processes in order to reduce costs and improve efficiency. Inflation, the general economic situation and labor shortages present challenges and opportunities in equal measure for the contract logistics market.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 123,
+          "categories": [
+            "challenges"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00012",
+          "text": "Qualified, dedicated and motivated employees are a prerequisite for sustainable success. Demographic change and a tense labor market situation across all job types in some regions represent a challenge for recruiting workers on a local level in some cases. To address this adequately and to avoid labor shortages, we place particular emphasis on the quality and scalability of our recruiting activities. In addition, we prevent staff shortages through recruiting measures abroad, by using skilled labor migration and by hiring refugees.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 132,
+          "categories": [
+            "challenges"
+          ]
+        }
+      ],
+      "sender_evidence": [
+        {
+          "evidence_id": "evidence_00003",
+          "text": "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 10,
+          "categories": [
+            "offerings",
+            "overview",
+            "proof_points",
+            "use_cases",
+            "value_propositions"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00001",
+          "text": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 11,
+          "categories": [
+            "offerings",
+            "use_cases"
+          ]
+        }
+      ]
+    },
+    {
+      "pack_id": "pack_0004",
+      "title": "Use Cases for Operations",
+      "score": 23.45,
+      "receiver_categories": [
+        "operations"
+      ],
+      "sender_categories": [
+        "use_cases"
+      ],
+      "receiver_terms": [
+        "income",
+        "other",
+        "operations",
+        "normal",
+        "million",
+        "freight",
+        "year",
+        "working",
+        "warehouses",
+        "vehicle",
+        "transport",
+        "supply",
+        "statement",
+        "sorting",
+        "solutions",
+        "services"
+      ],
+      "sender_terms": [
+        "transportation",
+        "services",
+        "save",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "receipt",
+        "provides",
+        "products",
+        "processing",
+        "predictive",
+        "ordering",
+        "note",
+        "management",
+        "intelligent",
+        "highly"
+      ],
+      "receiver_evidence": [
+        {
+          "evidence_id": "evidence_00011",
+          "text": "DHL Group's normal business operations consist of the provision of logistics services comprising express delivery, freight transport, supply chain management, e-commerce solutions and letter and parcel dispatch in Germany. All income relating to normal business operations is recognized as revenue in the income statement. All other income is reported as other operating income.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 164,
+          "categories": [
+            "operations",
+            "overview"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00039",
+          "text": "The net asset base as of the reporting date rose by €2,150 million to €44,051 million. Intangible assets and property, plant and equipment grew, mainly on account of the acquisition of freight aircraft and investments in warehouses, sorting facilities and the vehicle fleet. Net working capital increased compared with the previous year.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 38,
+          "categories": [
+            "operations"
+          ]
+        }
+      ],
+      "sender_evidence": [
+        {
+          "evidence_id": "evidence_00003",
+          "text": "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 10,
+          "categories": [
+            "offerings",
+            "overview",
+            "proof_points",
+            "use_cases",
+            "value_propositions"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00001",
+          "text": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 11,
+          "categories": [
+            "offerings",
+            "use_cases"
+          ]
+        }
+      ]
+    },
+    {
+      "pack_id": "pack_0005",
+      "title": "Value Propositions for Challenges",
+      "score": 23.2,
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "value_propositions"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "only",
+        "value",
+        "unlock",
+        "three",
+        "stated",
+        "state",
+        "sources",
+        "source",
+        "shown",
+        "seeing",
+        "revenue",
+        "responsible",
+        "respondents",
+        "reliable",
+        "relevant",
+        "performance"
+      ],
+      "receiver_evidence": [
+        {
+          "evidence_id": "evidence_00006",
+          "text": "The contract logistics market is expected to continue its growth in 2025. The main drivers include the ongoing complexity of supply chains, the expansion of omnichannel e-commerce, and the need for flexible and agile logistics solutions. In volatile economic times, companies increase their outsourcing of logistics processes in order to reduce costs and improve efficiency. Inflation, the general economic situation and labor shortages present challenges and opportunities in equal measure for the contract logistics market.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 123,
+          "categories": [
+            "challenges"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00012",
+          "text": "Qualified, dedicated and motivated employees are a prerequisite for sustainable success. Demographic change and a tense labor market situation across all job types in some regions represent a challenge for recruiting workers on a local level in some cases. To address this adequately and to avoid labor shortages, we place particular emphasis on the quality and scalability of our recruiting activities. In addition, we prevent staff shortages through recruiting measures abroad, by using skilled labor migration and by hiring refugees.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 132,
+          "categories": [
+            "challenges"
+          ]
+        }
+      ],
+      "sender_evidence": [
+        {
+          "evidence_id": "evidence_00002",
+          "text": "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 8,
+          "categories": [
+            "governance",
+            "overview",
+            "proof_points",
+            "technologies",
+            "value_propositions"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00026",
+          "text": "1 Source: McKinsey, State of AI in 2023, 1,684 participants globally. Answers shown above only respondents who stated seeing increase in revenue or decrease in costs",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 3,
+          "categories": [
+            "proof_points",
+            "value_propositions"
+          ]
+        }
+      ]
+    },
+    {
+      "pack_id": "pack_0006",
+      "title": "Technologies for Challenges",
+      "score": 22.2,
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "technologies"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "provide",
+        "natural",
+        "language",
+        "analytics",
+        "trusted",
+        "services",
+        "ready",
+        "questions",
+        "queries",
+        "partner",
+        "integration",
+        "generative",
+        "enterprise",
+        "data",
+        "compliant",
+        "cloud"
+      ],
+      "receiver_evidence": [
+        {
+          "evidence_id": "evidence_00006",
+          "text": "The contract logistics market is expected to continue its growth in 2025. The main drivers include the ongoing complexity of supply chains, the expansion of omnichannel e-commerce, and the need for flexible and agile logistics solutions. In volatile economic times, companies increase their outsourcing of logistics processes in order to reduce costs and improve efficiency. Inflation, the general economic situation and labor shortages present challenges and opportunities in equal measure for the contract logistics market.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 123,
+          "categories": [
+            "challenges"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00012",
+          "text": "Qualified, dedicated and motivated employees are a prerequisite for sustainable success. Demographic change and a tense labor market situation across all job types in some regions represent a challenge for recruiting workers on a local level in some cases. To address this adequately and to avoid labor shortages, we place particular emphasis on the quality and scalability of our recruiting activities. In addition, we prevent staff shortages through recruiting measures abroad, by using skilled labor migration and by hiring refugees.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 132,
+          "categories": [
+            "challenges"
+          ]
+        }
+      ],
+      "sender_evidence": [
+        {
+          "evidence_id": "evidence_00004",
+          "text": "Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 19,
+          "categories": [
+            "offerings",
+            "overview",
+            "technologies"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00005",
+          "text": "Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data.",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 13,
+          "categories": [
+            "governance",
+            "offerings",
+            "overview",
+            "technologies"
+          ]
+        }
+      ]
+    },
+    {
+      "pack_id": "pack_0007",
+      "title": "Offerings for Strategy Initiatives",
+      "score": 22.2,
+      "receiver_categories": [
+        "strategy_initiatives"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_terms": [
+        "strategy",
+        "initiatives",
+        "divisions",
+        "solutions",
+        "increase",
+        "growth",
+        "focus",
+        "efficiency",
+        "digitalization",
+        "digital",
+        "years",
+        "world",
+        "volatile",
+        "upgrade",
+        "unusual",
+        "things"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "receiver_evidence": [
+        {
+          "evidence_id": "evidence_00008",
+          "text": "To accelerate growth at Group level and better capitalize on the strengths of each division, we are launching joint initiatives as part of Strategy 2030 to expand into new markets and industry sectors, reinforcing our focus on e-commerce and seizing growth opportunities linked to digitalization.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 33,
+          "categories": [
+            "strategy_initiatives"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00015",
+          "text": "At the end of 2019, we announced the 'Strategy 2025: Delivering Excellence in a Digital World' to the public. With its focus on profitable core business in all divisions, the strategy has helped us over the past five years to provide our services and solutions reliably, even in unusual circumstances such as the coronavirus pandemic. Digitalization is another central plank of this strategy. This means investing in initiatives designed to improve the experiences our customers and employees have with the company and to increase operational efficiency. In our divisions, we have several initiatives and programs in place to upgrade the IT backbone, ensure our future agility and increase IT efficiency. In particular in the fields of automation and robotics, data science, API and the Internet of Things, we are continuously building up centralized know-how and scaling digital solutions for the...",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 27,
+          "categories": [
+            "strategy_initiatives"
+          ]
+        }
+      ],
+      "sender_evidence": [
+        {
+          "evidence_id": "evidence_00001",
+          "text": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 11,
+          "categories": [
+            "offerings",
+            "use_cases"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00009",
+          "text": "Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 16,
+          "categories": [
+            "offerings",
+            "overview"
+          ]
+        }
+      ]
+    },
+    {
+      "pack_id": "pack_0008",
+      "title": "Technologies for Operations",
+      "score": 21.95,
+      "receiver_categories": [
+        "operations"
+      ],
+      "sender_categories": [
+        "technologies"
+      ],
+      "receiver_terms": [
+        "income",
+        "other",
+        "operations",
+        "normal",
+        "million",
+        "freight",
+        "year",
+        "working",
+        "warehouses",
+        "vehicle",
+        "transport",
+        "supply",
+        "statement",
+        "sorting",
+        "solutions",
+        "services"
+      ],
+      "sender_terms": [
+        "provide",
+        "natural",
+        "language",
+        "analytics",
+        "trusted",
+        "services",
+        "ready",
+        "questions",
+        "queries",
+        "partner",
+        "integration",
+        "generative",
+        "enterprise",
+        "data",
+        "compliant",
+        "cloud"
+      ],
+      "receiver_evidence": [
+        {
+          "evidence_id": "evidence_00011",
+          "text": "DHL Group's normal business operations consist of the provision of logistics services comprising express delivery, freight transport, supply chain management, e-commerce solutions and letter and parcel dispatch in Germany. All income relating to normal business operations is recognized as revenue in the income statement. All other income is reported as other operating income.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 164,
+          "categories": [
+            "operations",
+            "overview"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00039",
+          "text": "The net asset base as of the reporting date rose by €2,150 million to €44,051 million. Intangible assets and property, plant and equipment grew, mainly on account of the acquisition of freight aircraft and investments in warehouses, sorting facilities and the vehicle fleet. Net working capital increased compared with the previous year.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 38,
+          "categories": [
+            "operations"
+          ]
+        }
+      ],
+      "sender_evidence": [
+        {
+          "evidence_id": "evidence_00004",
+          "text": "Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 19,
+          "categories": [
+            "offerings",
+            "overview",
+            "technologies"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00005",
+          "text": "Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data.",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 13,
+          "categories": [
+            "governance",
+            "offerings",
+            "overview",
+            "technologies"
+          ]
+        }
+      ]
+    },
+    {
+      "pack_id": "pack_0009",
+      "title": "Offerings for Technologies",
+      "score": 21.7,
+      "receiver_categories": [
+        "technologies"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_terms": [
+        "data",
+        "security",
+        "information",
+        "cybersecurity",
+        "systems",
+        "strategy",
+        "personal",
+        "including",
+        "ensure",
+        "actions",
+        "without",
+        "sustainability",
+        "supported",
+        "suppliers",
+        "strict",
+        "store"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "receiver_evidence": [
+        {
+          "evidence_id": "evidence_00009",
+          "text": "As laid out in our Strategy 2030, our goal is to accelerate growth without compromising profitability or sustainability, for example through automation and digital customer solutions. This is supported by reliable and resilient implementation, strict compliance with all applicable regulations and robust cybersecurity actions. We use, create and store a significant amount of data in the course of our business activities, including personal data, and must ensure that the confidentiality, integrity and availability of data is protected. We moreover require our suppliers to implement and maintain appropriate and effective safeguards and controls to ensure the security of our systems and information, including personal data, as specified in our Information Security Code of Conduct for Partners.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 115,
+          "categories": [
+            "strategy_initiatives",
+            "technologies"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00025",
+          "text": "The Group Chief Information Security Officer (Group CISO) reports directly to the CEO. The IT Board determines the cybersecurity strategy and defines and manages Group-wide actions for cybersecurity, the protection of systems and data, and digitalization processes.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 115,
+          "categories": [
+            "technologies"
+          ]
+        }
+      ],
+      "sender_evidence": [
+        {
+          "evidence_id": "evidence_00001",
+          "text": "SAP Predictive Replenishment provides an automatic ordering of replenishable retail products with the help of forecasted demand and highly automated services",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 11,
+          "categories": [
+            "offerings",
+            "use_cases"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00009",
+          "text": "Note: Planned availability in SAP business applications at different times, starting with SuccessFactors and SAP Start in Q4 2023.",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 16,
+          "categories": [
+            "offerings",
+            "overview"
+          ]
+        }
+      ]
+    },
+    {
+      "pack_id": "pack_0010",
+      "title": "Technologies for Technologies",
+      "score": 21.45,
+      "receiver_categories": [
+        "technologies"
+      ],
+      "sender_categories": [
+        "technologies"
+      ],
+      "receiver_terms": [
+        "data",
+        "security",
+        "information",
+        "cybersecurity",
+        "systems",
+        "strategy",
+        "personal",
+        "including",
+        "ensure",
+        "actions",
+        "without",
+        "sustainability",
+        "supported",
+        "suppliers",
+        "strict",
+        "store"
+      ],
+      "sender_terms": [
+        "provide",
+        "natural",
+        "language",
+        "analytics",
+        "trusted",
+        "services",
+        "ready",
+        "questions",
+        "queries",
+        "partner",
+        "integration",
+        "generative",
+        "enterprise",
+        "data",
+        "compliant",
+        "cloud"
+      ],
+      "receiver_evidence": [
+        {
+          "evidence_id": "evidence_00009",
+          "text": "As laid out in our Strategy 2030, our goal is to accelerate growth without compromising profitability or sustainability, for example through automation and digital customer solutions. This is supported by reliable and resilient implementation, strict compliance with all applicable regulations and robust cybersecurity actions. We use, create and store a significant amount of data in the course of our business activities, including personal data, and must ensure that the confidentiality, integrity and availability of data is protected. We moreover require our suppliers to implement and maintain appropriate and effective safeguards and controls to ensure the security of our systems and information, including personal data, as specified in our Information Security Code of Conduct for Partners.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 115,
+          "categories": [
+            "strategy_initiatives",
+            "technologies"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00025",
+          "text": "The Group Chief Information Security Officer (Group CISO) reports directly to the CEO. The IT Board determines the cybersecurity strategy and defines and manages Group-wide actions for cybersecurity, the protection of systems and data, and digitalization processes.",
+          "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+          "page": 115,
+          "categories": [
+            "technologies"
+          ]
+        }
+      ],
+      "sender_evidence": [
+        {
+          "evidence_id": "evidence_00004",
+          "text": "Get answers to business questions in natural language in SAP Analytics Cloud AI-powered queries for analytics in natural language",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 19,
+          "categories": [
+            "offerings",
+            "overview",
+            "technologies"
+          ]
+        },
+        {
+          "evidence_id": "evidence_00005",
+          "text": "Provide trusted, compliant and enterprise ready integration into Generative AI partner services and provide own capabilities based on SAP's business data.",
+          "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+          "page": 13,
+          "categories": [
+            "governance",
+            "offerings",
+            "overview",
+            "technologies"
+          ]
+        }
+      ]
+    }
+  ]
+}

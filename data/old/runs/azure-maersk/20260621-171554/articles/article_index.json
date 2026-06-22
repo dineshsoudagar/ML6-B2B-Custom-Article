@@ -1,0 +1,21 @@
+{
+  "schema_name": "b2b_article_index_v1",
+  "sender_id": "azure",
+  "receiver_id": "maersk",
+  "article_count": 1,
+  "articles": [
+    {
+      "topic_id": "custom_prompt",
+      "topic_rank": 1,
+      "topic_title": "DHL about using SAP Business AI to reduce manual logistics workload.",
+      "headline": "Reduce Manual Logistics Workload with AI",
+      "generation_mode": "human_prompt",
+      "human_prompt": "Write a concise article for DHL about using SAP Business AI to reduce manual logistics workload.",
+      "provider": "unsloth",
+      "model": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+      "source_count": 5,
+      "asset_count": 4,
+      "warning_count": 4
+    }
+  ]
+}

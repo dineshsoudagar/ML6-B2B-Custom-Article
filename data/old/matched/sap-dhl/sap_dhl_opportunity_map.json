@@ -1,0 +1,995 @@
+{
+  "sender_id": "sap",
+  "receiver_id": "dhl",
+  "generated_at": "2026-06-20T15:48:30.804586+00:00",
+  "provider": "unsloth",
+  "model": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+  "sender_source_pdf": "01_sap_business_ai_jx_202403.pdf",
+  "receiver_source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+  "evidence_packs": [
+    {
+      "pack_id": "pack_0001",
+      "title": "Offerings for Challenges",
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "score": 25.95
+    },
+    {
+      "pack_id": "pack_0002",
+      "title": "Offerings for Operations",
+      "receiver_categories": [
+        "operations"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00011",
+        "evidence_00039"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_terms": [
+        "income",
+        "other",
+        "operations",
+        "normal",
+        "million",
+        "freight",
+        "year",
+        "working",
+        "warehouses",
+        "vehicle",
+        "transport",
+        "supply",
+        "statement",
+        "sorting",
+        "solutions",
+        "services"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "score": 23.95
+    },
+    {
+      "pack_id": "pack_0003",
+      "title": "Use Cases for Challenges",
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "use_cases"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00003",
+        "evidence_00001"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "transportation",
+        "services",
+        "save",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "receipt",
+        "provides",
+        "products",
+        "processing",
+        "predictive",
+        "ordering",
+        "note",
+        "management",
+        "intelligent",
+        "highly"
+      ],
+      "score": 23.7
+    },
+    {
+      "pack_id": "pack_0004",
+      "title": "Use Cases for Operations",
+      "receiver_categories": [
+        "operations"
+      ],
+      "sender_categories": [
+        "use_cases"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00011",
+        "evidence_00039"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00003",
+        "evidence_00001"
+      ],
+      "receiver_terms": [
+        "income",
+        "other",
+        "operations",
+        "normal",
+        "million",
+        "freight",
+        "year",
+        "working",
+        "warehouses",
+        "vehicle",
+        "transport",
+        "supply",
+        "statement",
+        "sorting",
+        "solutions",
+        "services"
+      ],
+      "sender_terms": [
+        "transportation",
+        "services",
+        "save",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "receipt",
+        "provides",
+        "products",
+        "processing",
+        "predictive",
+        "ordering",
+        "note",
+        "management",
+        "intelligent",
+        "highly"
+      ],
+      "score": 23.45
+    },
+    {
+      "pack_id": "pack_0005",
+      "title": "Value Propositions for Challenges",
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "value_propositions"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00002",
+        "evidence_00026"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "only",
+        "value",
+        "unlock",
+        "three",
+        "stated",
+        "state",
+        "sources",
+        "source",
+        "shown",
+        "seeing",
+        "revenue",
+        "responsible",
+        "respondents",
+        "reliable",
+        "relevant",
+        "performance"
+      ],
+      "score": 23.2
+    },
+    {
+      "pack_id": "pack_0006",
+      "title": "Technologies for Challenges",
+      "receiver_categories": [
+        "challenges"
+      ],
+      "sender_categories": [
+        "technologies"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006",
+        "evidence_00012"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00004",
+        "evidence_00005"
+      ],
+      "receiver_terms": [
+        "logistics",
+        "labor",
+        "shortages",
+        "recruiting",
+        "market",
+        "some",
+        "situation",
+        "economic",
+        "contract",
+        "workers",
+        "volatile",
+        "using",
+        "types",
+        "times",
+        "tense",
+        "sustainable"
+      ],
+      "sender_terms": [
+        "provide",
+        "natural",
+        "language",
+        "analytics",
+        "trusted",
+        "services",
+        "ready",
+        "questions",
+        "queries",
+        "partner",
+        "integration",
+        "generative",
+        "enterprise",
+        "data",
+        "compliant",
+        "cloud"
+      ],
+      "score": 22.2
+    },
+    {
+      "pack_id": "pack_0007",
+      "title": "Offerings for Strategy Initiatives",
+      "receiver_categories": [
+        "strategy_initiatives"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00008",
+        "evidence_00015"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_terms": [
+        "strategy",
+        "initiatives",
+        "divisions",
+        "solutions",
+        "increase",
+        "growth",
+        "focus",
+        "efficiency",
+        "digitalization",
+        "digital",
+        "years",
+        "world",
+        "volatile",
+        "upgrade",
+        "unusual",
+        "things"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "score": 22.2
+    },
+    {
+      "pack_id": "pack_0008",
+      "title": "Technologies for Operations",
+      "receiver_categories": [
+        "operations"
+      ],
+      "sender_categories": [
+        "technologies"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00011",
+        "evidence_00039"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00004",
+        "evidence_00005"
+      ],
+      "receiver_terms": [
+        "income",
+        "other",
+        "operations",
+        "normal",
+        "million",
+        "freight",
+        "year",
+        "working",
+        "warehouses",
+        "vehicle",
+        "transport",
+        "supply",
+        "statement",
+        "sorting",
+        "solutions",
+        "services"
+      ],
+      "sender_terms": [
+        "provide",
+        "natural",
+        "language",
+        "analytics",
+        "trusted",
+        "services",
+        "ready",
+        "questions",
+        "queries",
+        "partner",
+        "integration",
+        "generative",
+        "enterprise",
+        "data",
+        "compliant",
+        "cloud"
+      ],
+      "score": 21.95
+    },
+    {
+      "pack_id": "pack_0009",
+      "title": "Offerings for Technologies",
+      "receiver_categories": [
+        "technologies"
+      ],
+      "sender_categories": [
+        "offerings"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00009",
+        "evidence_00025"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00001",
+        "evidence_00009"
+      ],
+      "receiver_terms": [
+        "data",
+        "security",
+        "information",
+        "cybersecurity",
+        "systems",
+        "strategy",
+        "personal",
+        "including",
+        "ensure",
+        "actions",
+        "without",
+        "sustainability",
+        "supported",
+        "suppliers",
+        "strict",
+        "store"
+      ],
+      "sender_terms": [
+        "times",
+        "successfactors",
+        "starting",
+        "start",
+        "services",
+        "retail",
+        "replenishment",
+        "replenishable",
+        "provides",
+        "products",
+        "predictive",
+        "planned",
+        "ordering",
+        "note",
+        "highly",
+        "help"
+      ],
+      "score": 21.7
+    },
+    {
+      "pack_id": "pack_0010",
+      "title": "Technologies for Technologies",
+      "receiver_categories": [
+        "technologies"
+      ],
+      "sender_categories": [
+        "technologies"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00009",
+        "evidence_00025"
+      ],
+      "sender_evidence_ids": [
+        "evidence_00004",
+        "evidence_00005"
+      ],
+      "receiver_terms": [
+        "data",
+        "security",
+        "information",
+        "cybersecurity",
+        "systems",
+        "strategy",
+        "personal",
+        "including",
+        "ensure",
+        "actions",
+        "without",
+        "sustainability",
+        "supported",
+        "suppliers",
+        "strict",
+        "store"
+      ],
+      "sender_terms": [
+        "provide",
+        "natural",
+        "language",
+        "analytics",
+        "trusted",
+        "services",
+        "ready",
+        "questions",
+        "queries",
+        "partner",
+        "integration",
+        "generative",
+        "enterprise",
+        "data",
+        "compliant",
+        "cloud"
+      ],
+      "score": 21.45
+    }
+  ],
+  "opportunity_topics": [
+    {
+      "topic_id": "topic_01_automate-replenishment-to-offset-labor-shortages",
+      "rank": 1,
+      "selected_for_article": true,
+      "title": "Automate Replenishment to Offset Labor Shortages",
+      "receiver_problem": "DHL faces labor shortages and tense market conditions, requiring scalable recruiting and operational efficiency.",
+      "sender_capability": "SAP Predictive Replenishment provides automatic ordering of replenishable products using forecasted demand and automation.",
+      "business_impact": "Reduces manual workload and dependency on scarce labor for routine supply chain tasks.",
+      "why_now": "Volatile economic times drive outsourcing of logistics to improve efficiency and reduce costs.",
+      "article_angle": "How SAP AI automates routine logistics tasks to mitigate DHL's labor shortage challenges.",
+      "sender_evidence_ids": [
+        "evidence_00001"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00012"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "brand_identification",
+          "reason": "Establishes SAP identity as the provider of the AI solution."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "brand_identification",
+          "reason": "Establishes DHL identity as the beneficiary of the solution."
+        }
+      ],
+      "score": {
+        "total": 25.95,
+        "receiver_need": 9.0,
+        "sender_fit": 8.0,
+        "evidence_strength": 8.95,
+        "asset_support": 0.0,
+        "rationale": "Direct link between labor shortage challenge and automation capability."
+      },
+      "confidence": "high",
+      "evidence_pack_id": "pack_0001"
+    },
+    {
+      "topic_id": "topic_02_optimize-freight-operations-with-predictive-serv",
+      "rank": 2,
+      "selected_for_article": true,
+      "title": "Optimize Freight Operations with Predictive Services",
+      "receiver_problem": "DHL's normal business operations include freight transport and supply chain management requiring efficiency.",
+      "sender_capability": "SAP Predictive Replenishment uses forecasted demand to automate ordering of replenishable products.",
+      "business_impact": "Enhances supply chain efficiency through automated, demand-driven ordering processes.",
+      "why_now": "Freight transport and supply chain management are core to DHL's revenue generation.",
+      "article_angle": "SAP AI optimizes DHL's freight and supply chain operations through predictive automation.",
+      "sender_evidence_ids": [
+        "evidence_00001"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00011"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00002",
+          "role": "sender",
+          "usage": "supporting_visual",
+          "reason": "Visualizes SAP Business AI context."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00002",
+          "role": "receiver",
+          "usage": "supporting_chart",
+          "reason": "Illustrates DHL's air freight network structure."
+        }
+      ],
+      "score": {
+        "total": 23.95,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 9.95,
+        "asset_support": 0.0,
+        "rationale": "Strong evidence link between predictive services and DHL's operational focus."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0002"
+    },
+    {
+      "topic_id": "topic_03_cut-delivery-note-costs-with-intelligent-receipt",
+      "rank": 3,
+      "selected_for_article": true,
+      "title": "Cut Delivery Note Costs with Intelligent Receipt Analysis",
+      "receiver_problem": "Complex supply chains and omnichannel growth increase operational complexity and processing costs.",
+      "sender_capability": "SAP Transportation Management uses intelligent goods receipt analysis to save up to 55% of delivery note processing costs.",
+      "business_impact": "Significant cost reduction in logistics processing, improving efficiency in volatile markets.",
+      "why_now": "Companies are increasing outsourcing of logistics processes to reduce costs and improve efficiency.",
+      "article_angle": "SAP AI reduces delivery processing costs, addressing DHL's need for agile logistics solutions.",
+      "sender_evidence_ids": [
+        "evidence_00003"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00002",
+          "role": "sender",
+          "usage": "supporting_visual",
+          "reason": "Visualizes SAP Business AI context."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00002",
+          "role": "receiver",
+          "usage": "supporting_chart",
+          "reason": "Illustrates DHL's global air freight network complexity."
+        }
+      ],
+      "score": {
+        "total": 23.7,
+        "receiver_need": 8.0,
+        "sender_fit": 8.0,
+        "evidence_strength": 7.7,
+        "asset_support": 0.0,
+        "rationale": "Strong value proposition linking cost savings to DHL's operational complexity."
+      },
+      "confidence": "high",
+      "evidence_pack_id": "pack_0003"
+    },
+    {
+      "topic_id": "topic_04_reduce-processing-costs-in-dhl-s-logistics-netwo",
+      "rank": 4,
+      "selected_for_article": true,
+      "title": "Reduce Processing Costs in DHL's Logistics Network",
+      "receiver_problem": "DHL invests heavily in warehouses, sorting facilities, and vehicle fleets for logistics operations.",
+      "sender_capability": "SAP Transportation Management saves up to 55% of delivery note processing costs with intelligent analysis.",
+      "business_impact": "Lowers operational costs in high-volume logistics processing areas.",
+      "why_now": "Investments in physical infrastructure require corresponding efficiency gains in processing.",
+      "article_angle": "SAP AI reduces processing costs, maximizing ROI on DHL's logistics infrastructure.",
+      "sender_evidence_ids": [
+        "evidence_00003"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00039"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00002",
+          "role": "sender",
+          "usage": "supporting_visual",
+          "reason": "Supports the visual narrative of SAP Business AI capabilities."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00004",
+          "role": "receiver",
+          "usage": "supporting_chart",
+          "reason": "Highlights DHL's financial scale and operational investments."
+        }
+      ],
+      "score": {
+        "total": 23.45,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 8.45,
+        "asset_support": 0.0,
+        "rationale": "Connects cost-saving AI to DHL's significant infrastructure investments."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0004"
+    },
+    {
+      "topic_id": "topic_05_unlock-value-through-reliable-and-responsible-ai",
+      "rank": 5,
+      "selected_for_article": true,
+      "title": "Unlock Value Through Reliable and Responsible AI",
+      "receiver_problem": "DHL seeks sustainable success and growth while managing volatile economic situations and labor challenges.",
+      "sender_capability": "SAP Business AI helps customers unlock value in a relevant, reliable, and responsible manner for better performance.",
+      "business_impact": "Enables sustainable growth and improved performance through trusted AI integration.",
+      "why_now": "Sustainable success requires addressing demographic changes and tense labor markets effectively.",
+      "article_angle": "SAP's responsible AI approach supports DHL's Strategy 2030 for sustainable growth.",
+      "sender_evidence_ids": [
+        "evidence_00002"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00012"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "brand_identification",
+          "reason": "Reinforces SAP brand presence in the conversation."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00003",
+          "role": "receiver",
+          "usage": "supporting_chart",
+          "reason": "Shows DHL's strategic framework for sustainable growth."
+        }
+      ],
+      "score": {
+        "total": 23.2,
+        "receiver_need": 8.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 8.2,
+        "asset_support": 0.0,
+        "rationale": "Aligns SAP's value proposition with DHL's sustainability and labor goals."
+      },
+      "confidence": "high",
+      "evidence_pack_id": "pack_0005"
+    },
+    {
+      "topic_id": "topic_06_answer-business-questions-with-natural-language",
+      "rank": 6,
+      "selected_for_article": false,
+      "title": "Answer Business Questions with Natural Language Analytics",
+      "receiver_problem": "DHL needs flexible and agile logistics solutions to handle complex supply chains and market volatility.",
+      "sender_capability": "SAP Analytics Cloud provides AI-powered queries for analytics in natural language to get business answers.",
+      "business_impact": "Accelerates decision-making and agility by simplifying access to critical business data.",
+      "why_now": "Ongoing complexity of supply chains demands faster, more flexible insights.",
+      "article_angle": "Natural language analytics empowers DHL to respond flexibly to fluctuating demand.",
+      "sender_evidence_ids": [
+        "evidence_00004"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00006"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00002",
+          "role": "sender",
+          "usage": "supporting_visual",
+          "reason": "Supports the visual narrative of SAP Business AI capabilities."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00002",
+          "role": "receiver",
+          "usage": "supporting_chart",
+          "reason": "Depicts DHL's flexible freight capacity organization."
+        }
+      ],
+      "score": {
+        "total": 22.2,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 8.2,
+        "asset_support": 0.0,
+        "rationale": "Connects DHL's need for agility with SAP's natural language analytics."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0006"
+    },
+    {
+      "topic_id": "topic_07_support-strategy-2030-with-automated-replenishme",
+      "rank": 7,
+      "selected_for_article": false,
+      "title": "Support Strategy 2030 with Automated Replenishment",
+      "receiver_problem": "DHL's Strategy 2030 focuses on profitable core business, digitalization, and operational efficiency.",
+      "sender_capability": "SAP Predictive Replenishment provides automatic ordering using forecasted demand and automated services.",
+      "business_impact": "Drives operational efficiency and supports digitalization goals through automation.",
+      "why_now": "Digitalization is a central plank of DHL's strategy for future agility.",
+      "article_angle": "SAP AI supports DHL's Strategy 2030 by automating key supply chain processes.",
+      "sender_evidence_ids": [
+        "evidence_00001"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00015"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "brand_identification",
+          "reason": "Establishes SAP identity as the provider of the AI solution."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00003",
+          "role": "receiver",
+          "usage": "supporting_chart",
+          "reason": "Shows DHL's strategic framework for sustainable growth."
+        }
+      ],
+      "score": {
+        "total": 22.2,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 8.2,
+        "asset_support": 0.0,
+        "rationale": "Aligns SAP's automation with DHL's strategic digitalization and efficiency goals."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0007"
+    },
+    {
+      "topic_id": "topic_08_integrate-trusted-ai-into-dhl-s-operations",
+      "rank": 8,
+      "selected_for_article": false,
+      "title": "Integrate Trusted AI into DHL's Operations",
+      "receiver_problem": "DHL's operations involve significant investments in warehouses, sorting facilities, and vehicle fleets.",
+      "sender_capability": "SAP provides trusted, compliant, and enterprise-ready integration into Generative AI partner services.",
+      "business_impact": "Ensures secure and compliant AI adoption across DHL's extensive operational infrastructure.",
+      "why_now": "Digitalization and automation are central to DHL's strategy for operational efficiency.",
+      "article_angle": "SAP's trusted AI integration supports DHL's digital transformation and operational investments.",
+      "sender_evidence_ids": [
+        "evidence_00005"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00039"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "brand_identification",
+          "reason": "Identifies SAP as the trusted partner for AI integration."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00004",
+          "role": "receiver",
+          "usage": "supporting_chart",
+          "reason": "Highlights DHL's financial scale and operational investments."
+        }
+      ],
+      "score": {
+        "total": 21.95,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 7.95,
+        "asset_support": 0.0,
+        "rationale": "Links SAP's secure AI integration to DHL's operational scale and digital strategy."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0008"
+    },
+    {
+      "topic_id": "topic_09_secure-data-with-sap-s-compliant-ai-integration",
+      "rank": 9,
+      "selected_for_article": false,
+      "title": "Secure Data with SAP's Compliant AI Integration",
+      "receiver_problem": "DHL must ensure confidentiality, integrity, and availability of data, including personal data, for cybersecurity.",
+      "sender_capability": "SAP provides trusted, compliant, and enterprise-ready integration into Generative AI partner services.",
+      "business_impact": "Ensures secure and compliant AI adoption, protecting DHL's data and systems.",
+      "why_now": "Strict compliance and robust cybersecurity actions are critical for DHL's growth strategy.",
+      "article_angle": "SAP's compliant AI integration supports DHL's cybersecurity and data protection goals.",
+      "sender_evidence_ids": [
+        "evidence_00005"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00009"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "sender",
+          "usage": "brand_identification",
+          "reason": "Identifies SAP as the trusted partner for AI integration."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "brand_identification",
+          "reason": "Establishes DHL identity as the beneficiary of the solution."
+        }
+      ],
+      "score": {
+        "total": 21.7,
+        "receiver_need": 7.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 7.7,
+        "asset_support": 0.0,
+        "rationale": "Links SAP's secure AI integration to DHL's cybersecurity and data protection needs."
+      },
+      "confidence": "medium",
+      "evidence_pack_id": "pack_0009"
+    },
+    {
+      "topic_id": "topic_10_enable-natural-language-queries-for-cybersecurit",
+      "rank": 10,
+      "selected_for_article": false,
+      "title": "Enable Natural Language Queries for Cybersecurity Insights",
+      "receiver_problem": "DHL's IT Board manages cybersecurity strategy and actions for protection of systems and data.",
+      "sender_capability": "SAP Analytics Cloud provides AI-powered queries for analytics in natural language to get business answers.",
+      "business_impact": "Simplifies access to cybersecurity insights, enabling faster and more informed decisions.",
+      "why_now": "Cybersecurity strategy requires agile and informed responses to emerging threats.",
+      "article_angle": "Natural language analytics empowers DHL's IT Board with faster cybersecurity insights.",
+      "sender_evidence_ids": [
+        "evidence_00004"
+      ],
+      "receiver_evidence_ids": [
+        "evidence_00025"
+      ],
+      "recommended_sender_assets": [
+        {
+          "asset_id": "asset_00002",
+          "role": "sender",
+          "usage": "supporting_visual",
+          "reason": "Supports the visual narrative of SAP Business AI capabilities."
+        }
+      ],
+      "recommended_receiver_assets": [
+        {
+          "asset_id": "asset_00001",
+          "role": "receiver",
+          "usage": "brand_identification",
+          "reason": "Establishes DHL identity as the beneficiary of the solution."
+        }
+      ],
+      "score": {
+        "total": 21.45,
+        "receiver_need": 6.0,
+        "sender_fit": 7.0,
+        "evidence_strength": 8.45,
+        "asset_support": 0.0,
+        "rationale": "Connects SAP's natural language analytics to DHL's cybersecurity management needs."
+      },
+      "confidence": "low",
+      "evidence_pack_id": "pack_0010"
+    }
+  ],
+  "warnings": [],
+  "schema_name": "pair_opportunity_report_v1"
+}

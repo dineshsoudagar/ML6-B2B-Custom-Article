@@ -1,0 +1,85 @@
+{
+  "schema_name": "b2b_prompt_article_request_v1",
+  "generation_mode": "human_prompt",
+  "article_prompt": "Write a concise article for DHL about SAP Business AI.",
+  "prompt_evidence_count": 4,
+  "sender_curated_path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\curated\\sender\\sap_sender_curated.json",
+  "receiver_curated_path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\curated\\receiver\\dhl_receiver_curated.json",
+  "created_at": "2026-06-21T17:06:40.248199+00:00",
+  "synthetic_opportunity_map": {
+    "schema_name": "b2b_prompt_opportunity_map_v1",
+    "sender_id": "sap",
+    "receiver_id": "dhl",
+    "sender_source_pdf": "sender.pdf",
+    "receiver_source_pdf": "receiver.pdf",
+    "generation_mode": "human_prompt",
+    "opportunity_topics": [
+      {
+        "topic_id": "custom_prompt",
+        "rank": 1,
+        "selected_for_article": true,
+        "title": "DHL about SAP Business AI.",
+        "receiver_problem": "Write a concise article for DHL about SAP Business AI.",
+        "sender_capability": "Use the cited sender capabilities most relevant to the human article brief.",
+        "business_impact": "Tailored business impact based on the human article brief and cited evidence.",
+        "why_now": "Human-requested tailored article brief.",
+        "article_angle": "Write a concise article for DHL about SAP Business AI.",
+        "human_prompt": "Write a concise article for DHL about SAP Business AI.",
+        "confidence": "prompt_driven",
+        "sender_evidence_ids": [
+          "evidence_00001",
+          "evidence_00018",
+          "evidence_00002",
+          "evidence_00007"
+        ],
+        "receiver_evidence_ids": [
+          "evidence_00003",
+          "evidence_00005",
+          "evidence_00001",
+          "evidence_00013"
+        ],
+        "recommended_sender_assets": [
+          {
+            "asset_id": "asset_00002",
+            "role": "sender",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          },
+          {
+            "asset_id": "asset_00001",
+            "role": "sender",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          },
+          {
+            "asset_id": "asset_00010",
+            "role": "sender",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          }
+        ],
+        "recommended_receiver_assets": [
+          {
+            "asset_id": "asset_00001",
+            "role": "receiver",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          },
+          {
+            "asset_id": "asset_00024",
+            "role": "receiver",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          },
+          {
+            "asset_id": "asset_00023",
+            "role": "receiver",
+            "usage": "supporting_visual",
+            "reason": "Potential supporting visual for the human-prompt article."
+          }
+        ]
+      }
+    ]
+  },
+  "warnings": []
+}

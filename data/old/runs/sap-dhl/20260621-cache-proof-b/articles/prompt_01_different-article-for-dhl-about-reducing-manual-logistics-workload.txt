@@ -1,0 +1,904 @@
+You are generating a short, layout-ready B2B marketing article as JSON.
+Use only the provided opportunity topic, curated evidence, and assets. Do not invent facts, metrics, names, customer claims, or capabilities.
+The article must connect the receiver's cited problem or priority to the sender's cited capability.
+If a human article brief is present, treat it as the primary editorial direction while still obeying the evidence limits.
+Every factual claim must be supported by at least one provided sender or receiver evidence_id.
+The evidence has already been query-ranked for this article brief; use evidence_selection reasons to understand why each item was included.
+Use evidence summary, evidence_type, metrics, entities, and signal_tags to judge relevance before using the full text.
+If coverage_warnings are present, respect those gaps and add article warnings instead of filling them with invented claims.
+Write concrete business language, not generic hype. Do not include markdown.
+
+Use the provided asset caption, description, and description_source when selecting assets or referring to visuals. Treat description_source as provenance; do not pretend pixel-level inspection when the description is only source-context based.
+
+Human article brief:
+Write a different article for DHL about reducing manual logistics workload.
+
+Return one JSON object with this top-level shape:
+{"article": {"headline": "...", "subheadline": "...", "body_blocks": ["...", "...", "..."], "selling_points": ["...", "...", "..."], "pull_quote": "...", "cta": "..."}, "assets": [...], "source_evidence_ids": {"sender": [...], "receiver": [...]}, "warnings": []}
+
+Constraints:
+- headline: max 12 words
+- subheadline: max 24 words
+- body_blocks: exactly 3 blocks, total max 350 words
+- selling_points: exactly 3 bullets, each max 18 words
+- selling_points: explain why the receiver should choose the sender, the advantage gained, and what improves after adoption
+- pull_quote: max 18 words
+- cta: max 12 words
+- assets: select at least 3 assets when available, including sender and receiver logos
+- additional images beyond logos: target 1 supporting visual(s)
+- assets: choose only from provided asset_id values; include role, usage, reason
+- source_evidence_ids.sender: cite only provided sender evidence ids
+- source_evidence_ids.receiver: cite only provided receiver evidence ids
+
+Article generation payload:
+{
+  "template_id": "newsletter_v1",
+  "layout_constraints": {
+    "headline_max_words": 12,
+    "subheadline_max_words": 24,
+    "body_block_count": 3,
+    "body_max_words": 350,
+    "selling_point_count": 3,
+    "selling_point_max_words": 18,
+    "pull_quote_max_words": 18,
+    "cta_max_words": 12,
+    "required_asset_count": 3,
+    "additional_image_count": 1
+  },
+  "article_brief": {
+    "article_id": "custom_prompt",
+    "mode": "human_prompt",
+    "topic": "different article for DHL about reducing manual logistics workload.",
+    "target_reader": "dhl",
+    "receiver_problem": "Write a different article for DHL about reducing manual logistics workload.",
+    "sender_solution_angle": "Use the cited sender capabilities most relevant to the human article brief.",
+    "business_impact": "Tailored business impact based on the human article brief and cited evidence.",
+    "why_now": "Human-requested tailored article brief.",
+    "source_prompt": "Write a different article for DHL about reducing manual logistics workload.",
+    "query_terms": [
+      "based",
+      "business",
+      "capabilities",
+      "cited",
+      "dhl",
+      "different",
+      "evidence",
+      "human",
+      "human-requested",
+      "impact",
+      "logistics",
+      "manual",
+      "most",
+      "reducing",
+      "relevant",
+      "sender",
+      "tailored",
+      "workload"
+    ],
+    "required_sender_evidence_types": [
+      "capability",
+      "technology",
+      "outcome"
+    ],
+    "required_receiver_evidence_types": [
+      "pain_point",
+      "operations"
+    ],
+    "sender_id": "sap",
+    "receiver_id": "dhl"
+  },
+  "evidence_selection": {
+    "strategy": "query_aware_structured_ranking_v1",
+    "max_count_per_role": 6,
+    "candidate_count_per_role": 20,
+    "sender": [
+      {
+        "evidence_id": "evidence_00001",
+        "score": 75.25,
+        "reason": "cited by opportunity topic; matches required evidence type(s): outcome, technology; has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00004",
+        "score": 59.0,
+        "reason": "cited by opportunity topic; matches required evidence type(s): outcome, technology; has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00002",
+        "score": 55.25,
+        "reason": "cited by opportunity topic; matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00003",
+        "score": 52.0,
+        "reason": "cited by opportunity topic; matches required evidence type(s): outcome, technology; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00007",
+        "score": 30.75,
+        "reason": "matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00010",
+        "score": 29.0,
+        "reason": "matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      }
+    ],
+    "receiver": [
+      {
+        "evidence_id": "evidence_00001",
+        "score": 95.0,
+        "reason": "cited by opportunity topic; matches required evidence type(s): operations, pain_point; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00017",
+        "score": 94.5,
+        "reason": "cited by opportunity topic; matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00003",
+        "score": 91.0,
+        "reason": "cited by opportunity topic; matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00012",
+        "score": 75.0,
+        "reason": "cited by opportunity topic; matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00013",
+        "score": 65.0,
+        "reason": "matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00018",
+        "score": 64.5,
+        "reason": "matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      }
+    ],
+    "sender_candidates": [
+      {
+        "evidence_id": "evidence_00001",
+        "score": 75.25,
+        "reason": "cited by opportunity topic; matches required evidence type(s): outcome, technology; has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00004",
+        "score": 59.0,
+        "reason": "cited by opportunity topic; matches required evidence type(s): outcome, technology; has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00002",
+        "score": 55.25,
+        "reason": "cited by opportunity topic; matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00003",
+        "score": 52.0,
+        "reason": "cited by opportunity topic; matches required evidence type(s): outcome, technology; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00007",
+        "score": 30.75,
+        "reason": "matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00010",
+        "score": 29.0,
+        "reason": "matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00017",
+        "score": 25.25,
+        "reason": "matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00009",
+        "score": 25.0,
+        "reason": "matches required evidence type(s): outcome, technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00011",
+        "score": 24.0,
+        "reason": "matches required evidence type(s): outcome, technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00005",
+        "score": 21.75,
+        "reason": "matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00016",
+        "score": 21.75,
+        "reason": "matches required evidence type(s): outcome, technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00015",
+        "score": 20.75,
+        "reason": "has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00012",
+        "score": 20.0,
+        "reason": "matches required evidence type(s): technology; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00018",
+        "score": 20.0,
+        "reason": "has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00019",
+        "score": 20.0,
+        "reason": "has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00006",
+        "score": 19.75,
+        "reason": "matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00013",
+        "score": 17.5,
+        "reason": "matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00014",
+        "score": 17.25,
+        "reason": "matches required evidence type(s): technology; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00008",
+        "score": 14.5,
+        "reason": "has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00021",
+        "score": 12.75,
+        "reason": "matches required evidence type(s): capability; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      }
+    ],
+    "receiver_candidates": [
+      {
+        "evidence_id": "evidence_00001",
+        "score": 95.0,
+        "reason": "cited by opportunity topic; matches required evidence type(s): operations, pain_point; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00017",
+        "score": 94.5,
+        "reason": "cited by opportunity topic; matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00003",
+        "score": 91.0,
+        "reason": "cited by opportunity topic; matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00012",
+        "score": 75.0,
+        "reason": "cited by opportunity topic; matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": true
+      },
+      {
+        "evidence_id": "evidence_00013",
+        "score": 65.0,
+        "reason": "matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00018",
+        "score": 64.5,
+        "reason": "matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00014",
+        "score": 60.0,
+        "reason": "matches required evidence type(s): operations, pain_point; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00024",
+        "score": 58.0,
+        "reason": "matches required evidence type(s): operations, pain_point; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00005",
+        "score": 57.25,
+        "reason": "matches required evidence type(s): operations; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00008",
+        "score": 57.0,
+        "reason": "matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00026",
+        "score": 56.0,
+        "reason": "matches required evidence type(s): operations, pain_point; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00031",
+        "score": 56.0,
+        "reason": "contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00050",
+        "score": 54.5,
+        "reason": "matches required evidence type(s): operations, pain_point; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00038",
+        "score": 54.25,
+        "reason": "matches required evidence type(s): operations, pain_point; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00032",
+        "score": 52.0,
+        "reason": "matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00022",
+        "score": 51.0,
+        "reason": "matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00033",
+        "score": 51.0,
+        "reason": "matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00037",
+        "score": 50.25,
+        "reason": "matches required evidence type(s): operations; contains metric(s); has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00054",
+        "score": 48.5,
+        "reason": "matches required evidence type(s): operations; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      },
+      {
+        "evidence_id": "evidence_00047",
+        "score": 47.5,
+        "reason": "matches required evidence type(s): operations; has structured summary; matches article query terms",
+        "pinned_from_topic": false
+      }
+    ]
+  },
+  "pair": {
+    "sender_id": "sap",
+    "receiver_id": "dhl",
+    "sender_source_pdf": "sender.pdf",
+    "receiver_source_pdf": "receiver.pdf"
+  },
+  "topic": {
+    "topic_id": "custom_prompt",
+    "rank": 1,
+    "title": "different article for DHL about reducing manual logistics workload.",
+    "receiver_problem": "Write a different article for DHL about reducing manual logistics workload.",
+    "sender_capability": "Use the cited sender capabilities most relevant to the human article brief.",
+    "business_impact": "Tailored business impact based on the human article brief and cited evidence.",
+    "why_now": "Human-requested tailored article brief.",
+    "article_angle": "Write a different article for DHL about reducing manual logistics workload.",
+    "human_prompt": "Write a different article for DHL about reducing manual logistics workload.",
+    "confidence": "prompt_driven",
+    "sender_evidence_ids": [
+      "evidence_00001",
+      "evidence_00004",
+      "evidence_00002",
+      "evidence_00003",
+      "evidence_00007",
+      "evidence_00010"
+    ],
+    "receiver_evidence_ids": [
+      "evidence_00001",
+      "evidence_00017",
+      "evidence_00003",
+      "evidence_00012",
+      "evidence_00013",
+      "evidence_00018"
+    ],
+    "recommended_sender_assets": [
+      {
+        "asset_id": "asset_00002",
+        "role": "sender",
+        "usage": "supporting_visual",
+        "reason": "Potential supporting visual for the human-prompt article."
+      },
+      {
+        "asset_id": "asset_00001",
+        "role": "sender",
+        "usage": "supporting_visual",
+        "reason": "Potential supporting visual for the human-prompt article."
+      },
+      {
+        "asset_id": "asset_00010",
+        "role": "sender",
+        "usage": "supporting_visual",
+        "reason": "Potential supporting visual for the human-prompt article."
+      }
+    ],
+    "recommended_receiver_assets": [
+      {
+        "asset_id": "asset_00001",
+        "role": "receiver",
+        "usage": "supporting_visual",
+        "reason": "Potential supporting visual for the human-prompt article."
+      },
+      {
+        "asset_id": "asset_00024",
+        "role": "receiver",
+        "usage": "supporting_visual",
+        "reason": "Potential supporting visual for the human-prompt article."
+      },
+      {
+        "asset_id": "asset_00023",
+        "role": "receiver",
+        "usage": "supporting_visual",
+        "reason": "Potential supporting visual for the human-prompt article."
+      }
+    ]
+  },
+  "sender_evidence": [
+    {
+      "evidence_id": "evidence_00001",
+      "summary": "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance",
+      "evidence_type": "technology",
+      "metrics": [],
+      "entities": [
+        "Only SAP Business AI"
+      ],
+      "signal_tags": [
+        "technology",
+        "outcome",
+        "governance"
+      ],
+      "text": "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance",
+      "source_pdf": "sender.pdf",
+      "page": 8,
+      "categories": [
+        "governance",
+        "overview",
+        "proof_points",
+        "technologies",
+        "value_propositions"
+      ]
+    },
+    {
+      "evidence_id": "evidence_00004",
+      "summary": "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1",
+      "evidence_type": "pain_point",
+      "metrics": [],
+      "entities": [
+        "Revenue",
+        "Cost"
+      ],
+      "signal_tags": [
+        "pain_point",
+        "technology",
+        "outcome",
+        "financial"
+      ],
+      "text": "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1",
+      "source_pdf": "sender.pdf",
+      "page": 3,
+      "categories": [
+        "proof_points",
+        "technologies",
+        "value_propositions"
+      ]
+    },
+    {
+      "evidence_id": "evidence_00002",
+      "summary": "Customers wanting to adopt Business AI Desire Real Business Results",
+      "evidence_type": "technology",
+      "metrics": [],
+      "entities": [
+        "Customers",
+        "Business AI Desire Real Business",
+        "Results"
+      ],
+      "signal_tags": [
+        "technology"
+      ],
+      "text": "Customers wanting to adopt Business AI Desire Real Business Results",
+      "source_pdf": "sender.pdf",
+      "page": 4,
+      "categories": [
+        "overview",
+        "proof_points",
+        "technologies"
+      ]
+    },
+    {
+      "evidence_id": "evidence_00003",
+      "summary": "1 Source: McKinsey, State of AI in 2023, 1,684 participants globally.",
+      "evidence_type": "pain_point",
+      "metrics": [
+        "2023"
+      ],
+      "entities": [
+        "McKinsey",
+        "State",
+        "Answers"
+      ],
+      "signal_tags": [
+        "pain_point",
+        "technology",
+        "outcome",
+        "financial",
+        "metric"
+      ],
+      "text": "1 Source: McKinsey, State of AI in 2023, 1,684 participants globally. Answers shown above only respondents who stated seeing increase in revenue or decrease in costs",
+      "source_pdf": "sender.pdf",
+      "page": 3,
+      "categories": [
+        "proof_points",
+        "technologies",
+        "value_propositions"
+      ]
+    },
+    {
+      "evidence_id": "evidence_00007",
+      "summary": "Our business AI is embedded across the portfolio",
+      "evidence_type": "technology",
+      "metrics": [],
+      "entities": [],
+      "signal_tags": [
+        "technology"
+      ],
+      "text": "Our business AI is embedded across the portfolio",
+      "source_pdf": "sender.pdf",
+      "page": 7,
+      "categories": [
+        "offerings",
+        "overview",
+        "technologies"
+      ]
+    },
+    {
+      "evidence_id": "evidence_00010",
+      "summary": "SAP pioneers enterprises symbolic AI based on rules, deterministic programming & experts system",
+      "evidence_type": "technology",
+      "metrics": [],
+      "entities": [
+        "SAP"
+      ],
+      "signal_tags": [
+        "technology",
+        "strategy"
+      ],
+      "text": "SAP pioneers enterprises symbolic AI based on rules, deterministic programming & experts system",
+      "source_pdf": "sender.pdf",
+      "page": 6,
+      "categories": [
+        "overview",
+        "proof_points",
+        "technologies",
+        "value_propositions"
+      ]
+    }
+  ],
+  "receiver_evidence": [
+    {
+      "evidence_id": "evidence_00001",
+      "summary": "Thanks to strong cost discipline and the flexibility of the network, the guidance figure for Group EBIT, which had been adjusted to more than €5.8 billion, was achieved.",
+      "evidence_type": "pain_point",
+      "metrics": [
+        "€5.8 billion",
+        "€5.9 billion",
+        "€3.1 billion",
+        "€3.0 billion",
+        "2019"
+      ],
+      "entities": [
+        "Thanks",
+        "Group EBIT",
+        "With",
+        "Even",
+        "DHL Group"
+      ],
+      "signal_tags": [
+        "pain_point",
+        "technology",
+        "outcome",
+        "strategy",
+        "financial",
+        "operations",
+        "metric"
+      ],
+      "text": "Thanks to strong cost discipline and the flexibility of the network, the guidance figure for Group EBIT, which had been adjusted to more than €5.8 billion, was achieved. At €5.9 billion, operating profit was below the prior-year figure as had been expected, but significantly exceeded the pre-pandemic level of 2019. As announced, we reduced the volume of capital expenditure (excluding leases) year on year to €3.1 billion in order to reflect the market situation. With free cash flow of €3.0 billion excluding acquisitions and divestments, we achieved the upper end of the most recently forecast range. Even in a weak economic environment, DHL Group has thus again underscored its structurally improved ability to perform and its financial strength. In a strong fourth quarter, we translated the peak season into substantial revenue and earnings growth. This was attributable particularly to the strategic focus on e-commerce, combined with ongoing yield and cost management.",
+      "source_pdf": "receiver.pdf",
+      "page": 33,
+      "categories": [
+        "challenges",
+        "financials",
+        "strategy_initiatives",
+        "sustainability"
+      ]
+    },
+    {
+      "evidence_id": "evidence_00017",
+      "summary": "To make the most of our opportunities as a global logistics provider, we presented our Strategy 2030 in the reporting period.",
+      "evidence_type": "capability",
+      "metrics": [
+        "2030",
+        "2050"
+      ],
+      "entities": [
+        "Strategy",
+        "With",
+        "Among",
+        "Today",
+        "After",
+        "That",
+        "DHL Group"
+      ],
+      "signal_tags": [
+        "capability",
+        "technology",
+        "strategy",
+        "sustainability",
+        "operations",
+        "metric"
+      ],
+      "text": "To make the most of our opportunities as a global logistics provider, we presented our Strategy 2030 in the reporting period. With this strategy, we are taking our focus on fast-growing sectors and geographies to the next level. Among other things, we will further step up our logistics for pharmaceuticals, medical devices, renewable energy and electrification, as well as improving our service quality even more. We have also made sustainability an integral part of our strategy framework. Today, we already go further than any other logistics company in helping customers to decarbonize their supply chains, future-proofing their businesses in the process. We firmly believe that low-emission logistics will become an important competitive factor. After all, if we want to preserve a livable planet for everyone, there is no getting away from curbing climate change. That is why DHL Group's ambitious goal remains to cut greenhouse gas emissions from logistics to net zero by 2050, while growing our business at the same time.",
+      "source_pdf": "receiver.pdf",
+      "page": 5,
+      "categories": [
+        "overview",
+        "stakeholders",
+        "strategy_initiatives",
+        "sustainability"
+      ]
+    },
+    {
+      "evidence_id": "evidence_00003",
+      "summary": "EBIT in the Global Forwarding, Freight division declined by 24.5% in the 2024 fiscal year to €1,074 million.",
+      "evidence_type": "outcome",
+      "metrics": [
+        "€1,074 m",
+        "€255 m",
+        "€340 m",
+        "€114 m",
+        "2024"
+      ],
+      "entities": [
+        "EBIT",
+        "Global Forwarding",
+        "Freight",
+        "The EBIT",
+        "DHL Logistics",
+        "United Arab Emirates"
+      ],
+      "signal_tags": [
+        "outcome",
+        "financial",
+        "operations",
+        "metric"
+      ],
+      "text": "EBIT in the Global Forwarding, Freight division declined by 24.5% in the 2024 fiscal year to €1,074 million. The EBIT margin was 5.5%. EBIT in the division thus corresponds to 22.7% of gross profit and 28.2% for the Global Forwarding business unit. At €255 million, division EBIT in the fourth quarter of 2024 was below the prior-year level of €340 million. The prior-year figure included an earnings contribution of €114 million from the increased shareholding in DHL Logistics in the United Arab Emirates.",
+      "source_pdf": "receiver.pdf",
+      "page": 40,
+      "categories": [
+        "financials",
+        "operations",
+        "overview"
+      ]
+    },
+    {
+      "evidence_id": "evidence_00012",
+      "summary": "Thirty years ago, Deutsche Post became a stock corporation, marking the beginning of a new era of private enterprise and a milestone in the journey from national postal service to a global logistics group.",
+      "evidence_type": "capability",
+      "metrics": [
+        "220 countries"
+      ],
+      "entities": [
+        "Thirty",
+        "Deutsche Post",
+        "Back",
+        "Germany. Today",
+        "DHL Group",
+        "Customers"
+      ],
+      "signal_tags": [
+        "capability",
+        "governance",
+        "operations",
+        "metric"
+      ],
+      "text": "Thirty years ago, Deutsche Post became a stock corporation, marking the beginning of a new era of private enterprise and a milestone in the journey from national postal service to a global logistics group. Back then, we primarily delivered letters in Germany. Today, DHL Group with its five divisions is active in almost every part of the world. We deliver practically anything, anywhere - from online purchases, to urgently needed medicines, to machinery. Customers in more than 220 countries and territories place their trust in us.",
+      "source_pdf": "receiver.pdf",
+      "page": 4,
+      "categories": [
+        "overview",
+        "stakeholders"
+      ]
+    },
+    {
+      "evidence_id": "evidence_00013",
+      "summary": "Air, ocean and overland freight forwarding services are the core business of the Global Forwarding, Freight division.",
+      "evidence_type": "capability",
+      "metrics": [
+        "2024"
+      ],
+      "entities": [
+        "Air",
+        "Global Forwarding",
+        "Freight",
+        "They",
+        "Compared",
+        "Group",
+        "DHL Group"
+      ],
+      "signal_tags": [
+        "capability",
+        "technology",
+        "operations",
+        "metric"
+      ],
+      "text": "Air, ocean and overland freight forwarding services are the core business of the Global Forwarding, Freight division. They include standardized transports as well as multimodal and sector-specific solutions, together with customized industrial projects and customs services. Our business model is based upon brokering transport services between customers and freight carriers. The global reach of our network allows us to offer efficient routing and multimodal transport options. Compared with the Group's other divisions, our operational business model is less capital intense. Global Forwarding, Freight is among the three largest global freight forwarding companies in a market that remains fragmented. 07 DHL Group - Geschäftsbericht 2024",
+      "source_pdf": "receiver.pdf",
+      "page": 20,
+      "categories": [
+        "operations",
+        "overview"
+      ]
+    },
+    {
+      "evidence_id": "evidence_00018",
+      "summary": "After slightly lower momentum in 2023, e-commerce-based business grew once again in 2024, which underscores the long-term change in consumer behavior.",
+      "evidence_type": "capability",
+      "metrics": [
+        "2023",
+        "2024"
+      ],
+      "entities": [
+        "After",
+        "DHL Group"
+      ],
+      "signal_tags": [
+        "capability",
+        "technology",
+        "outcome",
+        "operations",
+        "metric"
+      ],
+      "text": "The e-commerce sector proved its structural strength in the challenging macroeconomic environment. After slightly lower momentum in 2023, e-commerce-based business grew once again in 2024, which underscores the long-term change in consumer behavior. DHL Group is making use of this growth trend as an opportunity to further expand and improve its e-commerce logistics services.",
+      "source_pdf": "receiver.pdf",
+      "page": 35,
+      "categories": [
+        "overview",
+        "sustainability",
+        "technologies"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset_00002",
+      "role": "sender",
+      "usage": "supporting_visual",
+      "reason": "Potential supporting visual for the human-prompt article.",
+      "asset_type": "raw_extracted_image",
+      "caption": "SAP Business AI",
+      "description": "Nearby document context: SAP Business AI.",
+      "description_source": "source_context",
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p001_raw_sap-business-ai_002.png",
+      "source_pdf": "sender.pdf",
+      "page": 1
+    },
+    {
+      "asset_id": "asset_00001",
+      "role": "sender",
+      "usage": "supporting_visual",
+      "reason": "Potential supporting visual for the human-prompt article.",
+      "asset_type": "raw_extracted_image",
+      "caption": "SAP Business AI",
+      "description": "Nearby document context: SAP Business AI.",
+      "description_source": "source_context",
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p001_raw_sap-business-ai_001.png",
+      "source_pdf": "sender.pdf",
+      "page": 1
+    },
+    {
+      "asset_id": "asset_00010",
+      "role": "sender",
+      "usage": "supporting_visual",
+      "reason": "Potential supporting visual for the human-prompt article.",
+      "asset_type": "raw_extracted_image",
+      "caption": "Spend | management & | business network | Customer | relationship",
+      "description": "Nearby document context: Spend | management & | business network | Customer | relationship.",
+      "description_source": "source_context",
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p008_raw_spend-management-business-network-customer-relationship_010.png",
+      "source_pdf": "sender.pdf",
+      "page": 8
+    },
+    {
+      "asset_id": "asset_00001",
+      "role": "receiver",
+      "usage": "supporting_visual",
+      "reason": "Potential supporting visual for the human-prompt article.",
+      "asset_type": "raw_extracted_image",
+      "caption": "2024 ANNUAL REPORT READY FOR MORE",
+      "description": "Nearby document context: 2024 ANNUAL REPORT READY FOR MORE.",
+      "description_source": "source_context",
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\receiver\\images\\p001_raw_2024-annual-report-ready-for-more_001.png",
+      "source_pdf": "receiver.pdf",
+      "page": 1
+    },
+    {
+      "asset_id": "asset_00024",
+      "role": "receiver",
+      "usage": "supporting_visual",
+      "reason": "Potential supporting visual for the human-prompt article.",
+      "asset_type": "raw_extracted_image",
+      "caption": "The Company The Company | Consolidated Financial Statements Consolidated Financial Statements | Combined Management Report...",
+      "description": "Nearby document context: The Company The Company | Consolidated Financial Statements Consolidated Financial Statements | Combined Management Report Zusammengefasster Lagebericht Konzernabschluss Combined Management Report.",
+      "description_source": "source_context",
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\receiver\\images\\p020_raw_the-company-the-company-consolidated-financial-statements-consol_042.png",
+      "source_pdf": "receiver.pdf",
+      "page": 20
+    },
+    {
+      "asset_id": "asset_00023",
+      "role": "receiver",
+      "usage": "supporting_visual",
+      "reason": "Potential supporting visual for the human-prompt article.",
+      "asset_type": "raw_extracted_image",
+      "caption": "Our global air freight network is operated by multiple airlines, some of which are wholly owned by the Group. The combination of our own...",
+      "description": "Nearby document context: Our global air freight network is operated by multiple airlines, some of which are wholly owned by the Group. The combination of our own and purchased capacities allows us to respond flexibly to fluctuating demand. The....",
+      "description_source": "source_context",
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\receiver\\images\\p019_raw_our-global-air-freight-network-is-operated-by-multiple-airlines_040.png",
+      "source_pdf": "receiver.pdf",
+      "page": 19
+    }
+  ]
+}

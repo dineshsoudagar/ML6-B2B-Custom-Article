@@ -1,0 +1,265 @@
+{
+  "schema_name": "b2b_pipeline_manifest_v1",
+  "status": "completed",
+  "started_at": "2026-06-21T12:49:47.132641+00:00",
+  "completed_at": "2026-06-21T12:54:41.116048+00:00",
+  "timing": {
+    "total_seconds": 293.983,
+    "total_duration": "4m 54.0s",
+    "completed_stage_seconds": 293.977,
+    "stages": [
+      {
+        "name": "parse_sender",
+        "status": "completed",
+        "duration_seconds": 41.85,
+        "duration": "41.9s"
+      },
+      {
+        "name": "parse_receiver",
+        "status": "completed",
+        "duration_seconds": 214.728,
+        "duration": "3m 34.7s"
+      },
+      {
+        "name": "curate_sender",
+        "status": "completed",
+        "duration_seconds": 0.02,
+        "duration": "0.0s"
+      },
+      {
+        "name": "curate_receiver",
+        "status": "completed",
+        "duration_seconds": 19.607,
+        "duration": "19.6s"
+      },
+      {
+        "name": "generate_prompt_article",
+        "status": "completed",
+        "duration_seconds": 17.772,
+        "duration": "17.8s"
+      }
+    ]
+  },
+  "inputs": {
+    "sender_pdf": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\uploads\\sap-dhl\\20260621-124947\\sender.pdf",
+    "receiver_pdf": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\uploads\\sap-dhl\\20260621-124947\\receiver.pdf",
+    "sender_id": "sap",
+    "receiver_id": "dhl"
+  },
+  "config": {
+    "sender_pdf": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\uploads\\sap-dhl\\20260621-124947\\sender.pdf",
+    "receiver_pdf": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\uploads\\sap-dhl\\20260621-124947\\receiver.pdf",
+    "sender_id": "sap",
+    "receiver_id": "dhl",
+    "out_dir": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs",
+    "run_id": "20260621-124947",
+    "force": false,
+    "ocr": false,
+    "extract_images": true,
+    "image_scale": 2.0,
+    "batch_size": 25,
+    "sender_pages": null,
+    "receiver_pages": null,
+    "vlm": true,
+    "vlm_model": "Salesforce/blip-image-captioning-base",
+    "vlm_classifier_model": "openai/clip-vit-base-patch32",
+    "vlm_no_classifier": false,
+    "vlm_max_images": null,
+    "vlm_device": "auto",
+    "vlm_use_fp16": true,
+    "max_evidence_per_section": 20,
+    "max_assets": 24,
+    "opportunity_provider": "unsloth",
+    "article_provider": "unsloth",
+    "base_url": "http://localhost:8888/v1",
+    "model": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+    "api_key_env": "UNSLOTH_API_KEY",
+    "timeout": 600.0,
+    "opportunity_temperature": 0.1,
+    "article_temperature": 0.2,
+    "opportunity_max_completion_tokens": 8192,
+    "article_max_completion_tokens": 4096,
+    "max_evidence_per_pack": 4,
+    "max_assets_per_role": 4,
+    "candidate_count": 10,
+    "template_id": "newsletter_v1",
+    "headline_max_words": 12,
+    "subheadline_max_words": 24,
+    "body_block_count": 3,
+    "body_max_words": 350,
+    "selling_point_count": 3,
+    "selling_point_max_words": 18,
+    "pull_quote_max_words": 18,
+    "cta_max_words": 12,
+    "required_asset_count": 3,
+    "additional_image_count": 1,
+    "asset_catalog_limit": 20,
+    "asset_catalog_provider": "auto",
+    "asset_catalog_timeout": 120.0,
+    "asset_catalog_temperature": 0.0,
+    "asset_catalog_max_completion_tokens": 2048,
+    "topic_ids": [],
+    "ranks": [],
+    "top_n": null,
+    "all_articles": false,
+    "article_prompt": "Write a concise article for DHL about using SAP Business AI to reduce manual logistics workload.",
+    "prompt_evidence_count": 4,
+    "write_prompts": true,
+    "verbose": false
+  },
+  "outputs": {
+    "run_dir": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947",
+    "manifest": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\manifest.json",
+    "parse_sender": {
+      "json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\sender\\sap_sender_parsed.json",
+      "markdown": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\sender\\sap_sender_parsed.md",
+      "images_dir": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\sender\\images",
+      "images_json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\sender\\images.json",
+      "run_images_json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\images\\sender_images.json",
+      "chunks": 605,
+      "images": 46
+    },
+    "parse_receiver": {
+      "json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\receiver\\dhl_receiver_parsed.json",
+      "markdown": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\receiver\\dhl_receiver_parsed.md",
+      "images_dir": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\receiver\\images",
+      "images_json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\receiver\\images.json",
+      "run_images_json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\images\\receiver_images.json",
+      "chunks": 4640,
+      "images": 535
+    },
+    "curate_sender": {
+      "json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\curated\\sender\\sap_sender_curated.json",
+      "markdown": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\curated\\sender\\sap_sender_curated.md",
+      "top_asset_catalog": "",
+      "top_asset_catalog_provider": "",
+      "evidence": 87,
+      "assets": 24
+    },
+    "curate_receiver": {
+      "json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\curated\\receiver\\dhl_receiver_curated.json",
+      "markdown": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\curated\\receiver\\dhl_receiver_curated.md",
+      "top_asset_catalog": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\images\\top_assets.json",
+      "top_asset_catalog_provider": "unsloth",
+      "evidence": 144,
+      "assets": 24
+    },
+    "generate_prompt_article": {
+      "prompt_request": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\articles\\prompt_request.json",
+      "prompt": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\articles\\prompt_01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload.txt",
+      "index": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\articles\\article_index.json",
+      "articles": [
+        {
+          "json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\articles\\01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload_article.json",
+          "markdown": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\articles\\01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload_article.md"
+        }
+      ],
+      "article_count": 1,
+      "generation_mode": "human_prompt"
+    }
+  },
+  "warnings": [
+    "Asset asset_00001 for sender role captioned 'sbb cffss logo' appears to be a mismatch for SAP. However, it is the only sender logo asset provided in the list with role 'sender'.",
+    "Asset asset_00010 and asset_00012 are also sender logos but were not selected to meet the minimum asset count and role requirements efficiently.",
+    "Used placeholder article contact information because sender email or phone was not found in curated evidence."
+  ],
+  "error": "",
+  "stages": [
+    {
+      "name": "parse_sender",
+      "status": "completed",
+      "started_at": "2026-06-21T12:49:47.133640+00:00",
+      "completed_at": "2026-06-21T12:50:28.983538+00:00",
+      "duration_seconds": 41.85,
+      "outputs": {
+        "json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\sender\\sap_sender_parsed.json",
+        "markdown": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\sender\\sap_sender_parsed.md",
+        "images_dir": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\sender\\images",
+        "images_json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\sender\\images.json",
+        "run_images_json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\images\\sender_images.json",
+        "chunks": 605,
+        "images": 46
+      },
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "name": "parse_receiver",
+      "status": "completed",
+      "started_at": "2026-06-21T12:50:28.984290+00:00",
+      "completed_at": "2026-06-21T12:54:03.712708+00:00",
+      "duration_seconds": 214.728,
+      "outputs": {
+        "json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\receiver\\dhl_receiver_parsed.json",
+        "markdown": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\receiver\\dhl_receiver_parsed.md",
+        "images_dir": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\receiver\\images",
+        "images_json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\parsed\\receiver\\images.json",
+        "run_images_json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\images\\receiver_images.json",
+        "chunks": 4640,
+        "images": 535
+      },
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "name": "curate_sender",
+      "status": "completed",
+      "started_at": "2026-06-21T12:54:03.713710+00:00",
+      "completed_at": "2026-06-21T12:54:03.733710+00:00",
+      "duration_seconds": 0.02,
+      "outputs": {
+        "json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\curated\\sender\\sap_sender_curated.json",
+        "markdown": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\curated\\sender\\sap_sender_curated.md",
+        "top_asset_catalog": "",
+        "top_asset_catalog_provider": "",
+        "evidence": 87,
+        "assets": 24
+      },
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "name": "curate_receiver",
+      "status": "completed",
+      "started_at": "2026-06-21T12:54:03.734710+00:00",
+      "completed_at": "2026-06-21T12:54:23.341878+00:00",
+      "duration_seconds": 19.607,
+      "outputs": {
+        "json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\curated\\receiver\\dhl_receiver_curated.json",
+        "markdown": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\curated\\receiver\\dhl_receiver_curated.md",
+        "top_asset_catalog": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\images\\top_assets.json",
+        "top_asset_catalog_provider": "unsloth",
+        "evidence": 144,
+        "assets": 24
+      },
+      "warnings": [],
+      "error": ""
+    },
+    {
+      "name": "generate_prompt_article",
+      "status": "completed",
+      "started_at": "2026-06-21T12:54:23.342879+00:00",
+      "completed_at": "2026-06-21T12:54:41.115047+00:00",
+      "duration_seconds": 17.772,
+      "outputs": {
+        "prompt_request": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\articles\\prompt_request.json",
+        "prompt": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\articles\\prompt_01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload.txt",
+        "index": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\articles\\article_index.json",
+        "articles": [
+          {
+            "json": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\articles\\01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload_article.json",
+            "markdown": "C:\\Others\\Projects\\ml6_interview_challenge\\ML6-Clustering-sensor-data\\auto-genai-marketing\\data\\runs\\sap-dhl\\20260621-124947\\articles\\01_dhl-about-using-sap-business-ai-to-reduce-manual-logistics-workload_article.md"
+          }
+        ],
+        "article_count": 1,
+        "generation_mode": "human_prompt"
+      },
+      "warnings": [
+        "Asset asset_00001 for sender role captioned 'sbb cffss logo' appears to be a mismatch for SAP. However, it is the only sender logo asset provided in the list with role 'sender'.",
+        "Asset asset_00010 and asset_00012 are also sender logos but were not selected to meet the minimum asset count and role requirements efficiently.",
+        "Used placeholder article contact information because sender email or phone was not found in curated evidence."
+      ],
+      "error": ""
+    }
+  ]
+}

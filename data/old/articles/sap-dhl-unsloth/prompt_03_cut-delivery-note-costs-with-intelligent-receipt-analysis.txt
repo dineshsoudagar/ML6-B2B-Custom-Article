@@ -1,0 +1,106 @@
+You are generating a short, layout-ready B2B marketing article as JSON.
+Use only the provided opportunity topic, curated evidence, and assets. Do not invent facts, metrics, names, customer claims, or capabilities.
+The article must connect the receiver's cited problem or priority to the sender's cited capability.
+Every factual claim must be supported by at least one provided sender or receiver evidence_id.
+Write concrete business language, not generic hype. Do not include markdown.
+
+Return one JSON object with this top-level shape:
+{"article": {"headline": "...", "subheadline": "...", "body_blocks": ["...", "...", "..."], "pull_quote": "...", "cta": "..."}, "assets": [...], "source_evidence_ids": {"sender": [...], "receiver": [...]}, "warnings": []}
+
+Constraints:
+- headline: max 12 words
+- subheadline: max 24 words
+- body_blocks: exactly 3 blocks, total max 350 words
+- pull_quote: max 18 words
+- cta: max 12 words
+- assets: choose only from provided asset_id values; include role, usage, reason
+- source_evidence_ids.sender: cite only provided sender evidence ids
+- source_evidence_ids.receiver: cite only provided receiver evidence ids
+
+Article generation payload:
+{
+  "template_id": "newsletter_v1",
+  "layout_constraints": {
+    "headline_max_words": 12,
+    "subheadline_max_words": 24,
+    "body_block_count": 3,
+    "body_max_words": 350,
+    "pull_quote_max_words": 18,
+    "cta_max_words": 12
+  },
+  "pair": {
+    "sender_id": "sap",
+    "receiver_id": "dhl",
+    "sender_source_pdf": "01_sap_business_ai_jx_202403.pdf",
+    "receiver_source_pdf": "DHL-Group-2024-Annual-Report.pdf"
+  },
+  "topic": {
+    "topic_id": "topic_03_cut-delivery-note-costs-with-intelligent-receipt",
+    "rank": 3,
+    "title": "Cut Delivery Note Costs with Intelligent Receipt Analysis",
+    "receiver_problem": "Complex supply chains and omnichannel growth increase operational complexity and processing costs.",
+    "sender_capability": "SAP Transportation Management uses intelligent goods receipt analysis to save up to 55% of delivery note processing costs.",
+    "business_impact": "Significant cost reduction in logistics processing, improving efficiency in volatile markets.",
+    "why_now": "Companies are increasing outsourcing of logistics processes to reduce costs and improve efficiency.",
+    "article_angle": "SAP AI reduces delivery processing costs, addressing DHL's need for agile logistics solutions.",
+    "confidence": "high",
+    "sender_evidence_ids": [
+      "evidence_00003"
+    ],
+    "receiver_evidence_ids": [
+      "evidence_00006"
+    ]
+  },
+  "sender_evidence": [
+    {
+      "evidence_id": "evidence_00003",
+      "text": "Save up to 55% of delivery note processing costs with SAP Transportation Management Intelligent goods receipt analysis",
+      "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+      "page": 10,
+      "categories": [
+        "offerings",
+        "overview",
+        "proof_points",
+        "use_cases",
+        "value_propositions"
+      ]
+    }
+  ],
+  "receiver_evidence": [
+    {
+      "evidence_id": "evidence_00006",
+      "text": "The contract logistics market is expected to continue its growth in 2025. The main drivers include the ongoing complexity of supply chains, the expansion of omnichannel e-commerce, and the need for flexible and agile logistics solutions. In volatile economic times, companies increase their outsourcing of logistics processes in order to reduce costs and improve efficiency. Inflation, the general economic situation and labor shortages present challenges and opportunities in equal measure for the contract logistics market.",
+      "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+      "page": 123,
+      "categories": [
+        "challenges"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset_00002",
+      "role": "sender",
+      "usage": "supporting_visual",
+      "reason": "Visualizes SAP Business AI context.",
+      "asset_type": "raw_extracted_image",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 1. Image size 1915x634 px. Nearby text: SAP Business AI Docling label: picture.",
+      "path": "data\\parsed\\senders\\sap\\01-sap-business-ai-jx-202403\\images\\p001_raw_sap-business-ai_002.png",
+      "source_pdf": "01_sap_business_ai_jx_202403.pdf",
+      "page": 1
+    },
+    {
+      "asset_id": "asset_00002",
+      "role": "receiver",
+      "usage": "supporting_chart",
+      "reason": "Illustrates DHL's global air freight network complexity.",
+      "asset_type": "chart_or_diagram",
+      "caption": "a diagram of an airplane with the names and abbreviations",
+      "description": "VLM caption: a diagram of an airplane with the names and abbreviations VLM asset type: chart_or_diagram. VLM classifier label: a chart diagram infographic or presentation visual (0.992). Source page 19. Image size 384x194 px. Nearby text: Our global air freight network is operated by multiple airlines, some of which are wholly owned by the Group. The combination of our own and purchased capacities allows us to respond flexibly to fluctuating demand. The following graphic illustrates how our available freight capacity is organized and offered on the market. Most of the freight capacity is used for TDI, our main product. If any cargo space remains on our own flights, we sell it to customers in the air freight sector. The largest bu",
+      "path": "data\\parsed\\receivers\\dhl\\dhl-group-2024-annual-report\\images\\p019_chart_or_diagram_a-diagram-of-an-airplane-with-the-names-and-abbreviations_040.png",
+      "source_pdf": "DHL-Group-2024-Annual-Report.pdf",
+      "page": 19
+    }
+  ]
+}

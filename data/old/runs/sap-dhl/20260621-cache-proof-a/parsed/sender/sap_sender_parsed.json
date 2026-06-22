@@ -1,0 +1,5477 @@
+{
+  "company_id": "sap",
+  "role": "sender",
+  "source_pdf": "sender.pdf",
+  "parsed_at": "2026-06-21T17:06:19.966806+00:00",
+  "markdown": "<!-- image -->\n\n<!-- image -->\n\n## AI represents a huge value creation potential across industries, many organizations are actively looking into expanding their adoption\n\nGenerative AI could add\n\n## $ 2.6 to $ 4.4 trillion\n\nincremental value annually to the global Economy\n\nExisting productivity value from previous generation of AI and analytics\n\n## Widespread adoption, despite early days\n\n33%\n\ncompanies globally are using gen AI regularly in at least one business function\n\n40%\n\n60%\n\norganizations will increase their investment in AI overall because of advances in gen AI\n\norganizations with AI adoption are using gen AI\n\n## Organizations are seeing both top and bottom line growth improvement by leveraging AI across functional areas\n\n## Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1\n\n<!-- image -->\n\n55%\n\n## Customers wanting to adopt Business AI Desire Real Business Results\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\n<!-- image -->\n\nPUBLIC\n\n5\n\n## Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers\n\n<!-- image -->\n\n## Our business AI is embedded across the portfolio\n\n<!-- image -->\n\nPUBLIC\n\n7\n\n## Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance\n\n<!-- image -->",
+  "chunks": [
+    {
+      "chunk_id": "chunk_00001_92663c262856",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "SAP Business AI",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 1,
+        "bbox": [
+          186.29,
+          456.45112,
+          531.60764,
+          416.95040309392266
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/0",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00002_811251024247",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "1",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 1,
+        "bbox": [
+          915.5,
+          22.991999999999962,
+          920.504,
+          14.919646408839753
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/1",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00003_b08a7f366f4b",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "PUBLIC",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 1,
+        "bbox": [
+          221.66,
+          21.864000000000033,
+          243.25400000000002,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/2",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00004_7419e3090f6f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "© 2023 SAP SE or an SAP affiliate company. All rights reserved. ǀ",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 1,
+        "bbox": [
+          39.696,
+          21.864000000000033,
+          216.96,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/3",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00005_0576aaf3edc1",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "PUBLIC © 2023 SAP SE or an SAP affiliate company. All rights reserved. ǀ",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 1,
+        "bbox": [
+          19.968,
+          10.200000000000045,
+          223.50400000000002,
+          4.818430939226573
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/4",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00006_192e816c0df8",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "AI represents a huge value creation potential across industries, many organizations are actively looking into expanding their adoption",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          40.752,
+          497.63912,
+          877.7827200000004,
+          455.6646793370166
+        ]
+      },
+      "section_path": [
+        "AI represents a huge value creation potential across industries, many organizations are actively looking into expanding their adoption"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/5",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00007_18e0f31a2d34",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Generative AI could add",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          192.46,
+          378.57887999999997,
+          377.15688,
+          364.26390629834253
+        ]
+      },
+      "section_path": [
+        "AI represents a huge value creation potential across industries, many organizations are actively looking into expanding their adoption"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/6",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00008_fc28402202d9",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "$ 2.6 to $ 4.4 trillion",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          161.28,
+          353.57007999999996,
+          405.2242400000003,
+          323.00754121546964
+        ]
+      },
+      "section_path": [
+        "$ 2.6 to $ 4.4 trillion"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/7",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00009_f06a8bae6acc",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "incremental value annually to the global Economy",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          180.38,
+          316.79888,
+          388.89739999999983,
+          283.2839062983426
+        ]
+      },
+      "section_path": [
+        "$ 2.6 to $ 4.4 trillion"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/8",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00010_2b9877e16d30",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Existing productivity value from previous generation of AI and analytics",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          165.19,
+          181.77147200000002,
+          418.264984,
+          122.37929281767958
+        ]
+      },
+      "section_path": [
+        "$ 2.6 to $ 4.4 trillion"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/9",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00011_8545af1c8a4e",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "Widespread adoption, despite early days",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          562.97,
+          370.07887999999997,
+          872.8333999999994,
+          355.76390629834253
+        ]
+      },
+      "section_path": [
+        "Widespread adoption, despite early days"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/10",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00012_8812ff8df325",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "33%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          561.67,
+          306.71799999999996,
+          633.274,
+          274.4285856353591
+        ]
+      },
+      "section_path": [
+        "Widespread adoption, despite early days"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/11",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00013_36bfdc656b02",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "companies globally are using gen AI regularly in at least one business function",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          665.64,
+          311.97112,
+          893.0599199999997,
+          269.13824839779005
+        ]
+      },
+      "section_path": [
+        "Widespread adoption, despite early days"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/12",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00014_91caaeea5634",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "40%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          561.67,
+          227.13800000000003,
+          633.274,
+          194.8485856353591
+        ]
+      },
+      "section_path": [
+        "Widespread adoption, despite early days"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/13",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00015_40b7ff79d26a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "60%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          561.67,
+          147.548,
+          633.274,
+          115.25858563535911
+        ]
+      },
+      "section_path": [
+        "Widespread adoption, despite early days"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/14",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00016_26555c7955fc",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "organizations will increase their investment in AI overall because of advances in gen AI",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          665.64,
+          232.77112,
+          885.3098399999997,
+          189.93824839779006
+        ]
+      },
+      "section_path": [
+        "Widespread adoption, despite early days"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/15",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00017_03f15c593c8a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "organizations with AI adoption are using gen AI",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          665.64,
+          145.99112000000002,
+          855.3484799999998,
+          118.2782483977901
+        ]
+      },
+      "section_path": [
+        "Widespread adoption, despite early days"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/16",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00018_39cbff4bc27f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Source: McKinsey, State of AI in 2023, 1,684 participants globally",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          39.888,
+          35.591999999999985,
+          215.68800000000027,
+          30.210430939226512
+        ]
+      },
+      "section_path": [
+        "Widespread adoption, despite early days"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/17",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00019_9adda364ed5a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "PUBLIC © 2023 SAP SE or an SAP affiliate company. All rights reserved. ǀ EXTERNAL © 2023 SAP SE or an SAP affiliate company. All rights reserved. ǀ",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          39.696,
+          21.864000000000033,
+          253.19000000000003,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "Widespread adoption, despite early days"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/18",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00020_637befa914b7",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "2 2",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 2,
+        "bbox": [
+          915.5,
+          22.991999999999962,
+          920.504,
+          14.919646408839753
+        ]
+      },
+      "section_path": [
+        "Widespread adoption, despite early days"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/19",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00021_26abcc45542c",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "Organizations are seeing both top and bottom line growth improvement by leveraging AI across functional areas",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          40.752,
+          497.63912,
+          885.8187600000002,
+          455.6646793370166
+        ]
+      },
+      "section_path": [
+        "Organizations are seeing both top and bottom line growth improvement by leveraging AI across functional areas"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/20",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00022_cbdf183123b3",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          238.85,
+          425.35112,
+          841.14312,
+          412.75824839779006
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/21",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00023_008f01835cf7",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "1 Source: McKinsey, State of AI in 2023, 1,684 participants globally. Answers shown above only respondents who stated seeing increase in revenue or decrease in costs",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          48.6,
+          37.416,
+          502.4599999999997,
+          32.034430939226525
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/22",
+        "label": "footnote",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00024_f2c3d0ca166f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Revenue Increases",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          44.232,
+          375.836,
+          156.21599999999998,
+          365.07286187845307
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/23",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00025_c42e1e62219b",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "from AI adoption",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          44.232,
+          361.436,
+          132.408,
+          350.67286187845303
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/24",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00026_f898e5262a1a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Cost Decreases",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          44.232,
+          83.25599999999997,
+          137.508,
+          72.49286187845303
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/25",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00027_a82a592ad99a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "from AI adoption",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          44.232,
+          68.856,
+          132.408,
+          58.09286187845305
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/26",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00028_1d1f619be18c",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "4%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          197.95,
+          213.05088,
+          212.3244,
+          204.11747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/27",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00029_da636eee9c1d",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "9%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          282.0,
+          205.85087999999996,
+          296.3744,
+          196.917475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/28",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00030_c5769533c0e5",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "7%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          366.05,
+          208.73087999999996,
+          380.4244,
+          199.797475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/29",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00031_fa6eb64bbc8a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "8%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          450.1,
+          207.29088000000002,
+          464.4744,
+          198.35747535911605
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/30",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00032_17f1dd521967",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "5%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          534.14,
+          211.73087999999996,
+          548.5144,
+          202.797475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/31",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00033_e5e0352a8b57",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "4%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          618.19,
+          213.05088,
+          632.5644000000001,
+          204.11747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/32",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00034_9f1d6e1e1ced",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "4%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          702.24,
+          213.05088,
+          716.6144,
+          204.11747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/33",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00035_cf58548bfb1b",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "14%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          783.53,
+          198.75088,
+          803.4243600000001,
+          189.81747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/34",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00036_4a59646efeb6",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "4%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          870.36,
+          213.05088,
+          884.7344,
+          204.11747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/35",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00037_237e875eabaa",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "10%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          195.17,
+          192.99088,
+          215.06436,
+          184.05747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/36",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00038_627414346f7a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "24%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          279.22,
+          158.38088,
+          299.11436,
+          149.44747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/37",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00039_a7e4602d72ec",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "5%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          366.05,
+          191.43088,
+          380.4244,
+          182.49747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/38",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00040_06c006628e6a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "12%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          447.31,
+          178.44088,
+          467.20435999999995,
+          169.50747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/39",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00041_cf29cdde5067",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "13%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          531.36,
+          185.64087999999998,
+          551.2543600000001,
+          176.70747535911602
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/40",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00042_afe4d2bff6b0",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "9%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          618.19,
+          194.31088,
+          632.5644000000001,
+          185.37747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/41",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00043_88a8ad74af45",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "11%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          699.48,
+          191.43088,
+          719.3743600000001,
+          182.49747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/42",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00044_af157ffa5dc6",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "41%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          783.53,
+          119.31088,
+          803.4243600000001,
+          110.37747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/43",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00045_4173325f1596",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "10%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          867.58,
+          192.99088,
+          887.4743600000002,
+          184.05747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/44",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00046_f22ec724122e",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "28%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          195.17,
+          138.05088,
+          215.06436,
+          129.11747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/45",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00047_1a5c90f90f95",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "19%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          363.26,
+          156.79088000000002,
+          383.15435999999994,
+          147.85747535911605
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/46",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00048_dc7cf060ec63",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "34%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          447.31,
+          112.23088000000001,
+          467.20435999999995,
+          103.29747535911599
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/47",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00049_963710c83bf4",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "26%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          531.36,
+          129.41088000000002,
+          551.2543600000001,
+          120.477475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/48",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00050_0fbc18bdeca4",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "18%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          615.41,
+          155.50088,
+          635.3043600000001,
+          146.56747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/49",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00051_d074c10b215c",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "26%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          699.48,
+          138.05088,
+          719.3743600000001,
+          129.11747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/50",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00052_54508d808f2a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "26%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          867.58,
+          140.93088,
+          887.4743600000002,
+          131.99747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/51",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00053_60e843a4dae6",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Average across",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          170.5,
+          240.10087999999996,
+          242.46099999999984,
+          231.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/52",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00054_b154a2e194c2",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Function",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          186.1,
+          228.10087999999996,
+          224.26671999999994,
+          219.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/53",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00055_e6dfd70db5fc",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Supply Chain",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          259.63,
+          240.10087999999996,
+          321.44175999999993,
+          231.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/54",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00056_567dfc84b8f6",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Management",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          260.11,
+          228.10087999999996,
+          318.29631999999987,
+          219.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/55",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00057_22fcdb475a47",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Strategy and",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          345.22,
+          240.10087999999996,
+          404.26288000000005,
+          231.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/56",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00058_f59754c51d3d",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Corporate Finance",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          332.14,
+          228.10087999999996,
+          414.5589999999999,
+          219.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/57",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00059_09a69d6050f1",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Services",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          438.31,
+          240.10087999999996,
+          479.22568000000007,
+          231.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/58",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00060_1c0350fd77e9",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Operations",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          433.03,
+          228.10087999999996,
+          481.65471999999994,
+          219.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/59",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00061_aa1043ffa0bb",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Risk",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          530.16,
+          240.10087999999996,
+          552.50888,
+          231.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/60",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00062_e3ac47ae5977",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Management",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          512.16,
+          228.10087999999996,
+          570.3463200000002,
+          219.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/61",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00063_908ea962947a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "R&D / Product",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          593.66,
+          240.10087999999996,
+          660.12308,
+          231.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/62",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00064_cfc9d206f6ba",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "& Services",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          601.7,
+          228.10087999999996,
+          649.1793200000002,
+          219.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/63",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00065_adf04e993ebb",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Marketing",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          687.55,
+          240.10087999999996,
+          734.0930800000001,
+          231.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/64",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00066_ca0c702359d4",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "and Sales",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          687.43,
+          228.10087999999996,
+          731.4233200000002,
+          219.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/65",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00067_ff1e3fdcdf5f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Manufacturing",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          761.83,
+          234.10087999999996,
+          824.9664400000004,
+          225.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/66",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00068_428147d2dff1",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Human",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          860.18,
+          240.10087999999996,
+          895.21928,
+          231.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/67",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00069_26872c2bc419",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Resources",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          853.7,
+          228.10087999999996,
+          901.3785200000003,
+          219.167475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/68",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00070_ee7dfc60d595",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "42%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          195.34,
+          89.57087999999999,
+          215.23436,
+          80.63747535911602
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/69",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00071_05a5a47a415a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "33%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          279.34,
+          115.56088,
+          299.2343599999999,
+          106.62747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/70",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00072_bfbbf5a99089",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "31%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          363.48,
+          121.32087999999999,
+          383.37435999999997,
+          112.38747535911602
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/71",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00073_72b780f0f277",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "54%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          447.48,
+          54.93887999999998,
+          467.37435999999997,
+          46.00547535911602
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/72",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00074_c8442d03959d",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "44%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          531.5,
+          83.81088,
+          551.3943600000001,
+          74.87747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/73",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00075_4fc158d90911",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "31%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          615.62,
+          121.32087999999999,
+          635.5143600000001,
+          112.38747535911602
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/74",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00076_ddf64e3ce129",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "41%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          699.65,
+          92.45087999999998,
+          719.5443600000001,
+          83.51747535911602
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/75",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00077_f283097c292a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "40%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          867.79,
+          95.30687999999998,
+          887.6843600000001,
+          86.37347535911601
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/76",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00078_735c840d68b0",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "35%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          195.17,
+          284.67088,
+          215.06436,
+          275.73747535911605
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/77",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00079_b3312ca85954",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "30%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          279.22,
+          279.77088,
+          299.11436,
+          270.837475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/78",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00080_89e1af98e4ae",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "32%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          363.26,
+          281.74088,
+          383.15435999999994,
+          272.80747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/79",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00081_be50877e2892",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "33%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          447.31,
+          282.72088,
+          467.20435999999995,
+          273.78747535911606
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/80",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00082_49b7242b0327",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "35%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          531.36,
+          284.67088,
+          551.2543600000001,
+          275.73747535911605
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/81",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00083_b72430732f85",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "24%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          615.41,
+          273.91088,
+          635.3043600000001,
+          264.97747535911606
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/82",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00084_1360c6493c60",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "38%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          699.48,
+          287.59087999999997,
+          719.3743600000001,
+          278.657475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/83",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00085_393a8882a946",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "34%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          783.53,
+          283.68088,
+          803.4243600000001,
+          274.74747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/84",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00086_34aec5a4d699",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "17%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          867.58,
+          267.07088,
+          887.4743600000002,
+          258.137475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/85",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00087_04e110dff293",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "18%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          195.17,
+          336.48088,
+          215.06436,
+          327.54747535911605
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/86",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00088_015340fbbfae",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "23%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          279.22,
+          331.59087999999997,
+          299.11436,
+          322.657475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/87",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00089_6ce90ab3ecbb",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "16%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          363.26,
+          328.78087999999997,
+          383.15435999999994,
+          319.847475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/88",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00090_5ec88d60fbd0",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "14%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          447.31,
+          328.78087999999997,
+          467.20435999999995,
+          319.847475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/89",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00091_ba855b089255",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "16%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          531.36,
+          334.51088,
+          551.2543600000001,
+          325.577475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/90",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00092_c889613a21d8",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "25%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          615.41,
+          321.82088,
+          635.3043600000001,
+          312.887475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/91",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00093_7f7a81c336d5",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "19%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          699.48,
+          343.32088,
+          719.3743600000001,
+          334.387475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/92",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00094_af0e4e01c86a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "16%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          783.53,
+          332.57088,
+          803.4243600000001,
+          323.637475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/93",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00095_71137c4c33a1",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "34%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          867.58,
+          316.92088,
+          887.4743600000002,
+          307.98747535911605
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/94",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00096_fa28b56ad5e3",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "6%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          197.95,
+          359.93088,
+          212.3244,
+          350.99747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/95",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00097_a0ab13129863",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "10%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          363.26,
+          354.07088,
+          383.15435999999994,
+          345.137475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/96",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00098_c870e8046da1",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "10%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          447.31,
+          352.11088,
+          467.20435999999995,
+          343.17747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/97",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00099_d0bafc6feb02",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "13%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          531.36,
+          362.86088,
+          551.2543600000001,
+          353.92747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/98",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00100_7c4596991ab2",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "12%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          615.41,
+          357.99088,
+          635.3043600000001,
+          349.05747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/99",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00101_4296f1eb0abb",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "8%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          702.24,
+          369.70088,
+          716.6144,
+          360.767475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/100",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00102_7fd15ae7c7d6",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "16%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          783.53,
+          363.84087999999997,
+          803.4243600000001,
+          354.907475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/101",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00103_ad5583312a2d",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "9%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          870.36,
+          358.95088,
+          884.7344,
+          350.017475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/102",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00104_d46ce9cced63",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "3%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          282.1,
+          357.00088,
+          296.4744,
+          348.06747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/103",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00105_a3f641d9ac04",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "59%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          195.34,
+          373.75088,
+          215.23436,
+          364.81747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/104",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00106_0ade1801a4f1",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "56%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          279.34,
+          369.00088,
+          299.2343599999999,
+          360.06747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/105",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00107_e61f5c42d70a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "58%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          363.48,
+          371.74088,
+          383.37435999999997,
+          362.80747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/106",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00108_08158d3a118c",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "57%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          447.48,
+          369.75088,
+          467.37435999999997,
+          360.81747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/107",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00109_5330e156f65e",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "64%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          531.5,
+          383.50088,
+          551.3943600000001,
+          374.56747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/108",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00110_d01e6b187048",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "61%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          615.62,
+          377.62088,
+          635.5143600000001,
+          368.68747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/109",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00111_487f5fc807fe",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "65%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          699.65,
+          385.37088,
+          719.5443600000001,
+          376.43747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/110",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00112_f0170a9e3189",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "66%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          783.65,
+          387.36088,
+          803.5443600000001,
+          378.42747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/111",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00113_545eccdc70fe",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "60%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          867.79,
+          375.63088,
+          887.6843600000001,
+          366.697475359116
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/112",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00114_471a122ab8f8",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": ">20%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          71.136,
+          167.95087999999998,
+          96.78300000000002,
+          159.01747535911602
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/113",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00115_46f7c3ecff9f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "10-19%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          71.136,
+          151.95087999999998,
+          105.43036000000002,
+          143.01747535911602
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/114",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00116_024c573de714",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "<10%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          71.136,
+          135.94088,
+          96.78300000000002,
+          127.00747535911603
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/115",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00117_232b2045074a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": ">10%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          74.76,
+          338.35088,
+          100.40700000000002,
+          329.41747535911605
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/116",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00118_558115cbd96b",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "6-10%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          74.76,
+          322.37088,
+          103.53436000000002,
+          313.43747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/117",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00119_b444e77b7284",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "<5%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          74.76,
+          306.36088,
+          94.90908000000002,
+          297.42747535911604
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/118",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00120_c8e7f1512ce7",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "55%",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          783.65,
+          52.05887999999999,
+          803.5443600000001,
+          43.125475359116024
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/119",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00121_d01e4a7c9c6e",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "PUBLIC © 2023 SAP SE or an SAP affiliate company. All rights reserved. ǀ",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          39.696,
+          21.864000000000033,
+          243.25400000000002,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/120",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00122_b664bc2b2e37",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "3",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          915.5,
+          22.991999999999962,
+          920.504,
+          14.919646408839753
+        ]
+      },
+      "section_path": [
+        "Revenue and/or Cost improvements from AI adoption in the function using AI capabilities 1"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/121",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00123_f10e3587659a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "Customers wanting to adopt Business AI Desire Real Business Results",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 4,
+        "bbox": [
+          40.752,
+          497.63912,
+          716.5208400000001,
+          479.6646793370166
+        ]
+      },
+      "section_path": [
+        "Customers wanting to adopt Business AI Desire Real Business Results"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/122",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00124_ae559625dba6",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "PUBLIC © 2023 SAP SE or an SAP affiliate company. All rights reserved. ǀ",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 4,
+        "bbox": [
+          39.696,
+          21.864000000000033,
+          243.25400000000002,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "Customers wanting to adopt Business AI Desire Real Business Results"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/123",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00125_0b06017425a4",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "4",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 4,
+        "bbox": [
+          915.5,
+          22.991999999999962,
+          920.504,
+          14.919646408839753
+        ]
+      },
+      "section_path": [
+        "Customers wanting to adopt Business AI Desire Real Business Results"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/124",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00126_391eedaa4b90",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "SAP Business AI",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          310.15,
+          438.49,
+          596.0576799999999,
+          394.45
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/125",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00127_0b7f32c47688",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Relevant",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          209.23,
+          287.98,
+          339.80199999999996,
+          251.98000000000002
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/126",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00128_c4667e3e480f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Reliable",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          419.78,
+          287.98,
+          539.4799999999999,
+          251.98000000000002
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/127",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00129_a1d8e245903f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Responsible",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          626.3,
+          287.98,
+          806.12,
+          251.98000000000002
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/128",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00130_aefeadca8e85",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "PUBLIC",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          221.66,
+          21.864000000000033,
+          243.25400000000002,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/129",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00131_34d85ea76608",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "5",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          915.5,
+          22.991999999999962,
+          920.504,
+          14.919646408839753
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/130",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00132_193644d005f3",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "© 2023 SAP SE or an SAP affiliate company. All rights reserved. ǀ © 2024 SAP SE or an SAP affiliate company. All rights reserved.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          39.696,
+          21.864000000000033,
+          216.96,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "SAP Business AI"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/131",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00133_44a93383fd6b",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          40.752,
+          497.63912,
+          886.2396,
+          455.6646793370166
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/132",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00134_b69bf143b58f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Business value",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          795.77,
+          437.85112,
+          897.4055599999999,
+          425.25824839779006
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/133",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00135_2fed5597a29f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Statistics",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          800.5,
+          66.57888000000003,
+          868.7449600000001,
+          52.26390629834253
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/134",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00136_dcd9af43a98e",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Machine Learning",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          770.23,
+          110.23487999999998,
+          905.1239199999998,
+          95.91990629834254
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/135",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00137_23a78fe034f1",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Generative AI",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          783.22,
+          166.96888,
+          885.9225999999998,
+          152.65390629834258
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/136",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00138_778cc63f3f04",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "SAP R/2",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          168.62,
+          413.276,
+          214.13600000000002,
+          402.51286187845307
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/137",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00139_8992f214477f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "SAP R/1",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          67.752,
+          413.276,
+          113.26799999999999,
+          402.51286187845307
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/138",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00140_597bf552fab3",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "SAP R/3",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          269.5,
+          413.276,
+          315.0160000000001,
+          402.51286187845307
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/139",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00141_3a640c160b91",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "SAP pioneers enterprises symbolic AI based on rules, deterministic programming & experts system",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          101.4,
+          309.70088,
+          338.2886399999999,
+          288.767475359116
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/140",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00142_a15a5fd23e6e",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Advanced and predictive analytics, forecasting, operations research",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          390.05,
+          309.70088,
+          545.4758,
+          288.767475359116
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/141",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00143_02ea115918ef",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "SAP Business Suite Internet and mobile",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          370.34,
+          413.276,
+          451.74800000000005,
+          360.27503292817676
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/142",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00144_b99b01f491a1",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "SAP S/4HANA",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          471.22,
+          413.276,
+          553.5040000000001,
+          402.51286187845307
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/143",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00145_e25d7348bf8a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "+ Cloud LoB",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          471.22,
+          398.876,
+          541.3839999999999,
+          388.11286187845303
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/144",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00146_a62b549b446c",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Narrow AI based on deep learning",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          570.74,
+          309.70088,
+          660.4596799999998,
+          288.767475359116
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/145",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00147_76fcf162b8d2",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "The Intelligent Enterprise",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          572.09,
+          413.276,
+          714.7460000000002,
+          402.51286187845307
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/146",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00148_125c876a2762",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Foundation models, large language models and generative AI",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          672.96,
+          309.70088,
+          885.18768,
+          288.767475359116
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/147",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00149_a8e5b950cdb0",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "1970s",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          67.68,
+          337.17112,
+          105.85788,
+          324.57824839779005
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/148",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00150_7e54cfe813b8",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "1980s",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          169.13,
+          337.17112,
+          207.30788000000004,
+          324.57824839779005
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/149",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00151_d4d66dbce9d8",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "1990s",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          269.4,
+          337.17112,
+          307.6740400000001,
+          324.57824839779005
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/150",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00152_73644782ac6b",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "2000s",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          371.78,
+          337.17112,
+          409.95788000000005,
+          324.57824839779005
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/151",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00153_f963ed27b96c",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "2010s",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          471.1,
+          337.17112,
+          509.2778800000001,
+          324.57824839779005
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/152",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00154_e5a88cc97831",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "late 2010s",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          570.07,
+          337.17112,
+          636.4651600000002,
+          324.57824839779005
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/153",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00155_271fbe87af9b",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "2023+",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          672.53,
+          337.17112,
+          711.9293599999997,
+          324.57824839779005
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/154",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00156_8768e366ad81",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Technology Trends",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          47.99711631483985,
+          395.0336400740311,
+          56.930524640883974,
+          311.2799996809612
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/155",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00157_3f0d8a773150",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "From batch to interaction",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          67.752,
+          383.37712,
+          138.10991999999996,
+          360.27503292817676
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/156",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00158_b1baa80f26f2",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Real time software",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          169.2,
+          383.37712,
+          218.18448,
+          360.27503292817676
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/157",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00159_723cb0a0dfb4",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Client server architecture",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          269.5,
+          383.37712,
+          333.78591999999986,
+          360.27503292817676
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/158",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00160_9ae5b4b32ba7",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "In-memory",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          471.17,
+          383.37712,
+          526.76648,
+          373.47503292817674
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/159",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00161_f02debb195d8",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "computing",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          471.17,
+          370.17712,
+          522.19688,
+          360.27503292817676
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/160",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00162_22eff5cf39de",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Digital network & intelligence",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          570.46,
+          383.37712,
+          645.8190399999999,
+          360.27503292817676
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/161",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00163_0e2f262a1e81",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Generative AI",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          673.25,
+          383.75712000000004,
+          739.1477599999998,
+          373.8550329281768
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/162",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00164_f57183768568",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "PUBLIC © 2023 SAP SE or an SAP affiliate company. All rights reserved. ǀ",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          39.696,
+          21.864000000000033,
+          243.25400000000002,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/163",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00165_95038335a2a0",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "6",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          915.5,
+          22.991999999999962,
+          920.504,
+          14.919646408839753
+        ]
+      },
+      "section_path": [
+        "Recent technology advancements mark a paradigm shift in how SAP will deliver value to customers"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/164",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00166_404042b96132",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "Our business AI is embedded across the portfolio",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          171.94,
+          496.28,
+          788.8935600000007,
+          464.24
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/165",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00167_70075d11392d",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Cloud ERP",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          115.39,
+          271.15,
+          164.662,
+          259.15
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/166",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00168_32bb0b563fce",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "A copilot that truly understands your business",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          359.76,
+          348.46,
+          582.9959999999996,
+          336.46
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/167",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00169_1778e4af4ad2",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Joule",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          443.57,
+          367.70000000000005,
+          477.9478399999999,
+          351.74
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/168",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00170_525132e65e37",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Supply Chain Management",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          243.26,
+          278.35,
+          308.912,
+          251.95
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/169",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00171_008f883aa4f6",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Business Technology Platform",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          770.33,
+          278.95,
+          870.1459999999997,
+          252.54399999999998
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/170",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00172_40e70156616a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Human Capital Management",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          376.18,
+          278.35,
+          448.012,
+          251.95
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/171",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00173_7e60e61b5453",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Customer Relationship Management",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          629.04,
+          278.35,
+          739.3079999999997,
+          251.95
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/172",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00174_6c4984080c72",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Spend Management & Business Network",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          492.53,
+          278.95,
+          591.0379999999999,
+          252.54399999999998
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/173",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00175_0d7d96f43d31",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "PUBLIC",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          221.66,
+          21.864000000000033,
+          243.25400000000002,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/174",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00176_1ebefc3b468d",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "7",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          915.5,
+          22.991999999999962,
+          920.504,
+          14.919646408839753
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/175",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00177_34e7b0bb2065",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "© 2023 SAP SE or an SAP affiliate company. All rights reserved. ǀ © 2024 SAP SE or an SAP affiliate company. All rights reserved.",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          39.696,
+          21.864000000000033,
+          216.96,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "Our business AI is embedded across the portfolio"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/176",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00178_5f0457c59cae",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          40.752,
+          497.63912,
+          923.5540800000003,
+          455.6646793370166
+        ]
+      },
+      "section_path": [
+        "Only SAP Business AI can help customers unlock three sources of value in relevant, reliable and responsible manner for better performance"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/177",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00179_32e9c1f2cea5",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "AI ecosystem partnerships and investments",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          142.87,
+          173.993472,
+          393.9551679999997,
+          163.20880760220996
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/178",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00180_c1e710c15947",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Embedded AI capabilities",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          196.63,
+          297.116,
+          340.3420000000001,
+          286.35286187845304
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/179",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00181_1f4c1b2c4c97",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "AI-powered insights and assistance",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          166.87,
+          335.32599999999996,
+          369.98200000000014,
+          324.562861878453
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/180",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00182_445d85daca80",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Cloud ERP",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          79.224,
+          263.51312,
+          118.54784,
+          256.30181745856356
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/181",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00183_8448ab9a84f9",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Spend",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          256.32,
+          272.27312,
+          281.70228000000003,
+          265.06181745856355
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/182",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00184_36a6f4043e1f",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "management &",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          240.6,
+          263.75311999999997,
+          297.40260000000006,
+          256.5418174585635
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/183",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00185_a95f0f281404",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "business network",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          236.88,
+          255.23311999999999,
+          298.68348,
+          248.02181745856353
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/184",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00186_ff6e1c1ad3d4",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Customer",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          337.08,
+          272.27312,
+          374.20068000000003,
+          265.06181745856355
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/185",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00187_9c0fe5d08f79",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "relationship",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          333.96,
+          263.75311999999997,
+          377.22323999999986,
+          256.5418174585635
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/186",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00188_a2f19895208c",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "management",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          330.96,
+          255.23311999999999,
+          377.9296800000001,
+          248.02181745856353
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/187",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00189_cb6cee0d4307",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Human capital",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          157.1,
+          267.98312,
+          210.63835999999986,
+          260.77181745856353
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/188",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00190_b825d254114a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "management",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          159.26,
+          258.38312,
+          206.2296799999999,
+          251.1718174585635
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/189",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00191_28511830b237",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Business",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          423.62,
+          272.27312,
+          458.56987999999996,
+          265.06181745856355
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/190",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00192_45ea9fd7425a",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Technology",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          419.3,
+          263.75311999999997,
+          462.9250399999999,
+          256.5418174585635
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/191",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00193_ffc9a9c8489e",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Platform",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          424.94,
+          255.23311999999999,
+          454.89703999999995,
+          248.02181745856353
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/192",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00194_1cfd4f809bd3",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Responsible",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          354.02,
+          378.69888,
+          447.6573199999999,
+          364.38390629834254
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/193",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00195_12110cb8ca38",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Reliable",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          228.58,
+          378.69888,
+          288.95668,
+          364.38390629834254
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/194",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00196_9ed0e738a463",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Relevant",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          97.272,
+          378.69888,
+          162.73992000000004,
+          364.38390629834254
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/195",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00197_7205274509ee",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "AI Foundation",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          228.79,
+          221.25599999999997,
+          308.10999999999996,
+          210.49286187845303
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/196",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00198_77e4b59b12d1",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "on Business Technology Platform",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          189.07,
+          207.35712,
+          346.81431999999995,
+          197.45503292817682
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/197",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00199_5f377d96e1b8",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "NATURAL USER EXPERIENCE",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          570.24,
+          361.216352,
+          800.8939039999998,
+          346.87985202209944
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/198",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00200_3fd5e2e7da01",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Facilitates human-machine interaction",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          570.24,
+          341.97888,
+          837.5020399999997,
+          327.66390629834257
+        ]
+      },
+      "section_path": [
+        "AI ecosystem partnerships and investments"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/199",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00201_038edce57073",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "AUTOMATION",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          570.24,
+          284.87888,
+          675.5759999999997,
+          270.56390629834254
+        ]
+      },
+      "section_path": [
+        "AUTOMATION"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/200",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00202_1619c4483443",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Enable machines to complete repetitive tasks",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          570.24,
+          266.27888,
+          894.52688,
+          251.96390629834252
+        ]
+      },
+      "section_path": [
+        "AUTOMATION"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/201",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00203_da8f0af30dc1",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "like humans",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          570.24,
+          246.35888,
+          654.7870799999997,
+          232.04390629834256
+        ]
+      },
+      "section_path": [
+        "AUTOMATION"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/202",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00204_f34c19126e12",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "heading",
+      "text": "INSIGHTS, OPTIMIZATION, & PREDICTIONS",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          570.24,
+          189.69888000000003,
+          901.3176799999995,
+          175.3839062983426
+        ]
+      },
+      "section_path": [
+        "INSIGHTS, OPTIMIZATION, & PREDICTIONS"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/203",
+        "label": "section_header",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00205_6b2dbc46acec",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "Augment human decisions and cognition",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          570.24,
+          171.116352,
+          855.9808159999999,
+          156.77985202209948
+        ]
+      },
+      "section_path": [
+        "INSIGHTS, OPTIMIZATION, & PREDICTIONS"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/204",
+        "label": "text",
+        "content_layer": "body"
+      }
+    },
+    {
+      "chunk_id": "chunk_00206_d2c8eac01e36",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "PUBLIC © 2023 SAP SE or an SAP affiliate company. All rights reserved. ǀ",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          39.696,
+          21.864000000000033,
+          243.25400000000002,
+          16.48243093922656
+        ]
+      },
+      "section_path": [
+        "INSIGHTS, OPTIMIZATION, & PREDICTIONS"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/205",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    },
+    {
+      "chunk_id": "chunk_00207_c6c4cb4c0480",
+      "company_id": "sap",
+      "role": "sender",
+      "kind": "text",
+      "text": "8",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          915.5,
+          22.991999999999962,
+          920.504,
+          14.919646408839753
+        ]
+      },
+      "section_path": [
+        "INSIGHTS, OPTIMIZATION, & PREDICTIONS"
+      ],
+      "metadata": {
+        "self_ref": "#/texts/206",
+        "label": "page_footer",
+        "content_layer": "furniture"
+      }
+    }
+  ],
+  "images": [
+    {
+      "image_id": "chunk_00001_9a947a4995d9",
+      "company_id": "sap",
+      "role": "sender",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 1,
+        "bbox": [
+          44.51863098144531,
+          482.0246353149414,
+          530.865234375,
+          413.8595428466797
+        ]
+      },
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p001_raw_sap-business-ai_001.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 1. Image size 973x136 px. Nearby text: SAP Business AI Docling label: picture.",
+      "asset_type": "raw_extracted_image",
+      "vlm_caption": "",
+      "classification_source": "raw_extraction",
+      "width": 973,
+      "height": 136,
+      "metadata": {
+        "self_ref": "#/pictures/0",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "SAP Business AI"
+      }
+    },
+    {
+      "image_id": "chunk_00002_ec380f25be81",
+      "company_id": "sap",
+      "role": "sender",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 1,
+        "bbox": [
+          0.26444435119628906,
+          317.4010009765625,
+          958.2015380859375,
+          0.37762451171875
+        ]
+      },
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p001_raw_sap-business-ai_002.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 1. Image size 1915x634 px. Nearby text: SAP Business AI Docling label: picture.",
+      "asset_type": "raw_extracted_image",
+      "vlm_caption": "",
+      "classification_source": "raw_extraction",
+      "width": 1915,
+      "height": 634,
+      "metadata": {
+        "self_ref": "#/pictures/1",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "SAP Business AI"
+      }
+    },
+    {
+      "image_id": "chunk_00003_b67bae7c391a",
+      "company_id": "sap",
+      "role": "sender",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 3,
+        "bbox": [
+          21.356992721557617,
+          394.3355255126953,
+          910.376220703125,
+          45.21380615234375
+        ]
+      },
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p003_raw_26-average-across-function-supply-chain-management_003.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 3. Image size 1778x699 px. Nearby text: 26% | Average across | Function | Supply Chain | Management Docling label: picture.",
+      "asset_type": "raw_extracted_image",
+      "vlm_caption": "",
+      "classification_source": "raw_extraction",
+      "width": 1778,
+      "height": 699,
+      "metadata": {
+        "self_ref": "#/pictures/2",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "26% | Average across | Function | Supply Chain | Management"
+      }
+    },
+    {
+      "image_id": "chunk_00004_f79228200176",
+      "company_id": "sap",
+      "role": "sender",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 4,
+        "bbox": [
+          53.81784439086914,
+          297.25294494628906,
+          294.4193420410156,
+          57.42041015625
+        ]
+      },
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p004_raw_customers-wanting-to-adopt-business-ai-desire-real-business-resu_004.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 4. Image size 481x480 px. Nearby text: Customers wanting to adopt Business AI Desire Real Business Results Docling label: picture.",
+      "asset_type": "raw_extracted_image",
+      "vlm_caption": "",
+      "classification_source": "raw_extraction",
+      "width": 481,
+      "height": 480,
+      "metadata": {
+        "self_ref": "#/pictures/3",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Customers wanting to adopt Business AI Desire Real Business Results"
+      }
+    },
+    {
+      "image_id": "chunk_00005_6587f8771b97",
+      "company_id": "sap",
+      "role": "sender",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 4,
+        "bbox": [
+          361.5968017578125,
+          375.29124450683594,
+          602.1688842773438,
+          136.97369384765625
+        ]
+      },
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p004_raw_customers-wanting-to-adopt-business-ai-desire-real-business-resu_005.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 4. Image size 481x477 px. Nearby text: Customers wanting to adopt Business AI Desire Real Business Results Docling label: picture.",
+      "asset_type": "raw_extracted_image",
+      "vlm_caption": "",
+      "classification_source": "raw_extraction",
+      "width": 481,
+      "height": 477,
+      "metadata": {
+        "self_ref": "#/pictures/4",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Customers wanting to adopt Business AI Desire Real Business Results"
+      }
+    },
+    {
+      "image_id": "chunk_00006_ad04fff28d7d",
+      "company_id": "sap",
+      "role": "sender",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 4,
+        "bbox": [
+          668.358642578125,
+          308.1243591308594,
+          907.8267211914062,
+          67.9593505859375
+        ]
+      },
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p004_raw_customers-wanting-to-adopt-business-ai-desire-real-business-resu_006.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 4. Image size 479x480 px. Nearby text: Customers wanting to adopt Business AI Desire Real Business Results Docling label: picture.",
+      "asset_type": "raw_extracted_image",
+      "vlm_caption": "",
+      "classification_source": "raw_extraction",
+      "width": 479,
+      "height": 480,
+      "metadata": {
+        "self_ref": "#/pictures/5",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Customers wanting to adopt Business AI Desire Real Business Results"
+      }
+    },
+    {
+      "image_id": "chunk_00007_d2c3c9ebbc9e",
+      "company_id": "sap",
+      "role": "sender",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 5,
+        "bbox": [
+          180.00735473632812,
+          436.5216827392578,
+          812.0151977539062,
+          45.9354248046875
+        ]
+      },
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p005_raw_sap-business-ai-relevant-reliable-responsible_007.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 5. Image size 1264x781 px. Nearby text: SAP Business AI | Relevant | Reliable | Responsible Docling label: picture.",
+      "asset_type": "raw_extracted_image",
+      "vlm_caption": "",
+      "classification_source": "raw_extraction",
+      "width": 1264,
+      "height": 781,
+      "metadata": {
+        "self_ref": "#/pictures/6",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "SAP Business AI | Relevant | Reliable | Responsible"
+      }
+    },
+    {
+      "image_id": "chunk_00008_e6fedff8b717",
+      "company_id": "sap",
+      "role": "sender",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 6,
+        "bbox": [
+          37.27898406982422,
+          472.6805953979492,
+          925.9261474609375,
+          40.547882080078125
+        ]
+      },
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p006_raw_sap-r-1-sap-r-3-sap-pioneers-enterprises-symbolic-ai-based-on-ru_008.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 6. Image size 1777x864 px. Nearby text: SAP R/1 | SAP R/3 | SAP pioneers enterprises symbolic AI based on rules, deterministic programming & experts system | Advanced and predictive analytics, forecasting, operations research | SAP Business Suite Internet and mobile Docling label: picture.",
+      "asset_type": "raw_extracted_image",
+      "vlm_caption": "",
+      "classification_source": "raw_extraction",
+      "width": 1777,
+      "height": 864,
+      "metadata": {
+        "self_ref": "#/pictures/7",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "SAP R/1 | SAP R/3 | SAP pioneers enterprises symbolic AI based on rules, deterministic programming & experts system | Advanced and predictive analytics, forecasting, operations research | SAP Business Suite Internet and mobile"
+      }
+    },
+    {
+      "image_id": "chunk_00009_ad3463bb6864",
+      "company_id": "sap",
+      "role": "sender",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 7,
+        "bbox": [
+          45.878135681152344,
+          418.90899658203125,
+          915.8472900390625,
+          60.287017822265625
+        ]
+      },
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p007_raw_our-business-ai-is-embedded-across-the-portfolio-cloud-erp-a-cop_009.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 7. Image size 1740x717 px. Nearby text: Our business AI is embedded across the portfolio | Cloud ERP | A copilot that truly understands your business | Joule Docling label: picture.",
+      "asset_type": "raw_extracted_image",
+      "vlm_caption": "",
+      "classification_source": "raw_extraction",
+      "width": 1740,
+      "height": 717,
+      "metadata": {
+        "self_ref": "#/pictures/8",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Our business AI is embedded across the portfolio | Cloud ERP | A copilot that truly understands your business | Joule"
+      }
+    },
+    {
+      "image_id": "chunk_00010_cbe61704a538",
+      "company_id": "sap",
+      "role": "sender",
+      "source": {
+        "source_pdf": "sender.pdf",
+        "page_number": 8,
+        "bbox": [
+          39.13747787475586,
+          401.3546142578125,
+          898.0822143554688,
+          101.351318359375
+        ]
+      },
+      "path": "data\\runs\\sap-dhl\\20260621-cache-proof-a\\parsed\\sender\\images\\p008_raw_spend-management-business-network-customer-relationship_010.png",
+      "caption": "",
+      "description": "Raw image extracted from the PDF. No VLM classification applied. Source page 8. Image size 1718x600 px. Nearby text: Spend | management & | business network | Customer | relationship Docling label: picture.",
+      "asset_type": "raw_extracted_image",
+      "vlm_caption": "",
+      "classification_source": "raw_extraction",
+      "width": 1718,
+      "height": 600,
+      "metadata": {
+        "self_ref": "#/pictures/9",
+        "label": "picture",
+        "content_layer": "body",
+        "nearby_text": "Spend | management & | business network | Customer | relationship"
+      }
+    }
+  ],
+  "parser_name": "docling"
+}
