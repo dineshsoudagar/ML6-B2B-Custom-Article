@@ -1,3 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated pipeline artifacts
 data/generated/
 data/parsed/
 data/curated/
@@ -7,6 +16,10 @@ data/articles/
 data/runs/
 data/uploads/
 data/logs/
-.venv/
-__pycache__/
-*.py[cod]
+data/old/
+
+# Local scratch and logs
+*.log
+*.tmp
+*.bak
+tmp*/
