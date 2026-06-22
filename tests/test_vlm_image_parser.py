@@ -19,6 +19,8 @@ from app.services.vlm_image_parser import (
     classify_asset_from_vlm_caption,
     is_florence2_model,
     parse_florence_task_result,
+    patch_florence2_loaded_model_config,
+    patch_florence2_pretrained_config_compatibility,
     rename_image_file,
     resolve_vlm_runtime,
 )
@@ -41,6 +43,22 @@ class FakeTorch:
 
     def __init__(self, *, cuda_available: bool, cuda_count: int = 0) -> None:
         self.cuda = FakeCuda(cuda_available, cuda_count)
+
+
+class FakeConfigWithoutForcedBos:
+    pass
+
+
+class FakeLanguageModel:
+    def __init__(self) -> None:
+        self.config = FakeConfigWithoutForcedBos()
+
+
+class FakeFlorenceModel:
+    def __init__(self) -> None:
+        self.config = FakeConfigWithoutForcedBos()
+        self.config.text_config = FakeConfigWithoutForcedBos()
+        self.language_model = FakeLanguageModel()
 
 
 class VlmImageParserTests(unittest.TestCase):
@@ -77,6 +95,25 @@ class VlmImageParserTests(unittest.TestCase):
             parse_florence_task_result({"<OD>": {"labels": ["truck", "logo"]}}, "<OD>"),
             "truck | logo",
         )
+
+    def test_patch_florence2_pretrained_config_adds_forced_bos_fallback(self) -> None:
+        class LocalConfig:
+            pass
+
+        self.assertFalse(hasattr(LocalConfig(), "forced_bos_token_id"))
+
+        patch_florence2_pretrained_config_compatibility(LocalConfig)
+
+        self.assertIsNone(LocalConfig().forced_bos_token_id)
+
+    def test_patch_florence2_loaded_model_config_adds_forced_bos_to_nested_configs(self) -> None:
+        model = FakeFlorenceModel()
+
+        patch_florence2_loaded_model_config(model)
+
+        self.assertIsNone(model.config.forced_bos_token_id)
+        self.assertIsNone(model.config.text_config.forced_bos_token_id)
+        self.assertIsNone(model.language_model.config.forced_bos_token_id)
 
     def test_unified_description_includes_vlm_and_ocr(self) -> None:
         image = ParsedPdfImage(

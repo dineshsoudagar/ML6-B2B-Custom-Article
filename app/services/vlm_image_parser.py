@@ -15,6 +15,9 @@ DEFAULT_VLM_CLASSIFIER_MODEL = "openai/clip-vit-base-patch32"
 FLORENCE_DETAILED_CAPTION_TASK = "<DETAILED_CAPTION>"
 FLORENCE_CAPTION_TASK = "<CAPTION>"
 FLORENCE_OCR_TASK = "<OCR>"
+FLORENCE2_CONFIG_COMPAT_DEFAULTS = {
+    "forced_bos_token_id": None,
+}
 
 ASSET_CLASSIFICATION_LABELS = {
     "logo": "a company logo or brand mark",
@@ -66,8 +69,8 @@ class HuggingFaceVlmImageAnalyzer:
             from transformers import pipeline
         except ImportError as exc:
             raise VlmDependencyError(
-                "Transformers is not installed. Install project dependencies with: "
-                "python -m pip install -r requirements.txt"
+                "Torch and Transformers are not installed. Run .\\launch-local.ps1 so it installs the pinned "
+                "CUDA PyTorch wheels plus project requirements."
             ) from exc
 
         self.model_name = model_name
@@ -85,18 +88,20 @@ class HuggingFaceVlmImageAnalyzer:
             # Eager attention is slower, but avoids model-load failures.
             model_kwargs["attn_implementation"] = "eager"
             try:
-                from transformers import AutoModelForCausalLM, AutoProcessor
+                from transformers import AutoModelForCausalLM, AutoProcessor, PretrainedConfig
             except ImportError as exc:
                 raise VlmDependencyError(
-                    "Florence-2 requires AutoProcessor and AutoModelForCausalLM from transformers. "
-                    "Install project dependencies with: python -m pip install -r requirements.txt"
+                    "Florence-2 requires AutoProcessor and AutoModelForCausalLM from Transformers. "
+                    "Run .\\launch-local.ps1 so it installs the pinned VLM dependencies."
                 ) from exc
+            patch_florence2_pretrained_config_compatibility(PretrainedConfig)
             self.processor = AutoProcessor.from_pretrained(model_name, trust_remote_code=True)
             self.model = AutoModelForCausalLM.from_pretrained(
                 model_name,
                 trust_remote_code=True,
                 **model_kwargs,
             ).to(self.device)
+            patch_florence2_loaded_model_config(self.model)
         else:
             try:
                 from transformers import BlipForConditionalGeneration, BlipProcessor
@@ -296,6 +301,26 @@ def clean_ocr_text(value: str, *, max_length: int = 500) -> str:
 
 def is_florence2_model(model_name: str) -> bool:
     return "florence-2" in str(model_name or "").lower()
+
+
+def patch_florence2_pretrained_config_compatibility(pretrained_config_class: Any) -> None:
+    for attr, default_value in FLORENCE2_CONFIG_COMPAT_DEFAULTS.items():
+        if not hasattr(pretrained_config_class, attr):
+            setattr(pretrained_config_class, attr, default_value)
+
+
+def patch_florence2_loaded_model_config(model: Any) -> None:
+    configs = [getattr(model, "config", None)]
+    text_config = getattr(configs[0], "text_config", None) if configs[0] is not None else None
+    configs.append(text_config)
+    language_model = getattr(model, "language_model", None)
+    configs.append(getattr(language_model, "config", None))
+    for config in configs:
+        if config is None:
+            continue
+        for attr, default_value in FLORENCE2_CONFIG_COMPAT_DEFAULTS.items():
+            if not hasattr(config, attr):
+                setattr(config, attr, default_value)
 
 
 def parse_florence_task_result(parsed: Any, task_prompt: str) -> str:

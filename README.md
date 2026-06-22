@@ -40,6 +40,7 @@ Use Python 3.11-3.13.
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
+python -m pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
 python -m pip install -r requirements.txt
 ```
 
@@ -69,6 +70,12 @@ The launcher creates or reuses `.venv`, installs dependencies, starts the FastAP
 
 ```text
 http://127.0.0.1:8888/v1
+```
+
+The launcher pins the VLM stack to CUDA 12.8 PyTorch wheels:
+
+```powershell
+python -m pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
 ```
 
 You can also start only the API/UI:

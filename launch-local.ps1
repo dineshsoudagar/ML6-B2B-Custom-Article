@@ -180,6 +180,12 @@ $AppUrl = "http://{0}:{1}/" -f $ApiHost, $ApiPort
 $ModelSpec = if ($MockOnly -and (-not $Model) -and (-not $ModelVariant)) { "mock-only" } else { "{0}:{1}" -f $Model, $ModelVariant }
 $LogDir = Join-Path $ProjectRoot "data\logs"
 $VenvPython = Join-Path $ProjectRoot (Join-Path $VenvPath "Scripts\python.exe")
+$TorchCudaIndexUrl = "https://download.pytorch.org/whl/cu128"
+$TorchPackages = @(
+    "torch==2.8.0",
+    "torchvision==0.23.0",
+    "torchaudio==2.8.0"
+)
 
 Write-Step "Local B2B article UI launcher"
 Write-Host "Project: $ProjectRoot"
@@ -209,6 +215,11 @@ if (-not $SkipDependencyInstall) {
     & $VenvPython -m pip install --upgrade pip
     if ($LASTEXITCODE -ne 0) {
         throw "pip upgrade failed."
+    }
+    Write-Step "Installing CUDA-enabled PyTorch dependencies"
+    & $VenvPython -m pip install @TorchPackages --index-url $TorchCudaIndexUrl
+    if ($LASTEXITCODE -ne 0) {
+        throw "CUDA PyTorch install failed."
     }
     & $VenvPython -m pip install -r requirements.txt
     if ($LASTEXITCODE -ne 0) {
