@@ -44,6 +44,14 @@ def healthz() -> dict[str, str]:
     return {"status": "ok"}
 
 
+@app.get("/api/config")
+def get_config() -> dict[str, str]:
+    return {
+        "base_url": DEFAULT_UNSLOTH_BASE_URL,
+        "model": DEFAULT_UNSLOTH_MODEL,
+    }
+
+
 @app.post("/api/generate-article", response_model=GenerateArticleResponse)
 async def generate_article(
     sender_pdf: Annotated[UploadFile, File(...)],

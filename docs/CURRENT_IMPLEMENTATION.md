@@ -153,7 +153,7 @@ The main architectural principle is: do not let the LLM freely browse or summari
 Relevant files:
 
 ```text
-auto-genai-marketing/
+./
   app/
     schemas/
       pdf_context.py

@@ -22,8 +22,8 @@ from app.schemas.b2b_opportunity import (
 
 OpportunityProvider = Literal["mock", "unsloth"]
 
-DEFAULT_UNSLOTH_BASE_URL = "http://localhost:8888/v1"
-DEFAULT_UNSLOTH_MODEL = "unsloth/Qwen3.6-35B-A3B-MTP-GGUF"
+DEFAULT_UNSLOTH_BASE_URL = os.environ.get("UNSLOTH_BASE_URL", "http://localhost:8888/v1")
+DEFAULT_UNSLOTH_MODEL = os.environ.get("UNSLOTH_MODEL", "unsloth/Qwen3.6-35B-A3B-MTP-GGUF")
 DEFAULT_UNSLOTH_API_KEY_ENV = "UNSLOTH_API_KEY"
 DEFAULT_MAX_COMPLETION_TOKENS = 8192
 TARGET_TOPIC_COUNT = 10

@@ -17,6 +17,7 @@ const savedTheme = localStorage.getItem("b2b-theme");
 const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
 setTheme(savedTheme || preferredTheme);
 syncArticleMode();
+loadDefaultConfig();
 
 themeToggle.addEventListener("click", () => {
   const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
@@ -64,6 +65,18 @@ form.addEventListener("submit", async (event) => {
     setBusy(false);
   }
 });
+
+async function loadDefaultConfig() {
+  try {
+    const response = await fetch("/api/config");
+    if (!response.ok) return;
+    const config = await response.json();
+    if (config.base_url) form.elements.base_url.value = config.base_url;
+    if (config.model) form.elements.model.value = config.model;
+  } catch (_error) {
+    // Keep static defaults when the config endpoint is unavailable.
+  }
+}
 
 function setBusy(isBusy) {
   submitButton.disabled = isBusy;
